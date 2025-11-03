@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotlin Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free Kotlin Course.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> Kotlin Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> Variables & Data Types
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> Control Flow
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> Functions
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> OOP in Kotlin
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-kotlin kotlin-icon"></i> Collections & Lambdas
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-kotlin kotlin-icon"></i> Kotlin & Android
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-java java-icon"></i> Java
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 1: Kotlin Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 2: Variables & Data Types</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 3: Control Flow</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 4: Functions</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 5: OOP in Kotlin</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-kotlin kotlin-icon"></i>
+            <span>Module 6: Collections & Lambdas</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>KOTLIN BASICS</h1>
+                    <h3>Learn the fundamental structure of Kotlin programs</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Kotlin Program Structure</span></h1>
+                    <p>Kotlin is a modern, statically-typed programming language that runs on the Java Virtual Machine (JVM). It's concise, safe, and interoperable with Java. Every Kotlin program has a basic structure that the compiler uses to execute code correctly.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Kotlin</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">// Kotlin Hello World Program
+fun main() {
+    println("Hello, World!")
+    println("Welcome to Kotlin programming!")
+    
+    // Basic arithmetic operations
+    val x = 10
+    val y = 5
+    println("$x + $y = ${x + y}")
+    println("$x - $y = ${x - y}")
+    
+    // String interpolation
+    val name = "SkillMynte"
+    println("Learning with $name is fun!")
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>fun main()</code> is the entry point of every Kotlin program</li>
+                                <li><code>println()</code> prints text to the console with a new line</li>
+                                <li><code>val</code> declares a read-only (immutable) variable</li>
+                                <li>Kotlin supports type inference - you don't always need to specify the type</li>
+                                <li>String interpolation allows embedding variables directly in strings using <code>${}</code></li>
+                                <li>Comments start with <code>//</code> for single-line or <code>/* */</code> for multi-line</li>
+                                <li>Kotlin code doesn't require semicolons at the end of statements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>VARIABLES & DATA TYPES</h1>
+                    <h3>Learn to work with variables and different data types</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Variables and Data Types</span></h1>
+                    <p>Kotlin provides several basic data types and two types of variable declarations: <code>val</code> for immutable (read-only) variables and <code>var</code> for mutable variables. Understanding data types is crucial for writing type-safe Kotlin code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Kotlin</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">fun main() {
+    // Immutable variables (val - value)
+    val name = "Alice"  // Type inferred as String
+    val age = 25        // Type inferred as Int
+    val height = 5.7    // Type inferred as Double
+    
+    // Mutable variables (var - variable)
+    var score = 0
+    score = 10  // This is allowed
+    // name = "Bob"  // This would cause an error - val cannot be reassigned
+    
+    // Explicit type declarations
+    val message: String = "Hello, Kotlin!"
+    val temperature: Double = 23.5
+    val isStudent: Boolean = true
+    
+    // Different data types
+    val byteValue: Byte = 127
+    val shortValue: Short = 32767
+    val intValue: Int = 2147483647
+    val longValue: Long = 9223372036854775807L
+    val floatValue: Float = 3.14f
+    val doubleValue: Double = 3.1415926535
+    val charValue: Char = 'A'
+    val booleanValue: Boolean = true
+    val stringValue: String = "Kotlin is awesome!"
+    
+    // Printing variables
+    println("Name: $name")
+    println("Age: $age, Height: $height")
+    println("Score: $score")
+    println("Message: $message")
+    println("Is student: $isStudent")
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>val</code> for variables that won't change (immutable)</li>
+                                <li>Use <code>var</code> for variables that can change (mutable)</li>
+                                <li>Kotlin has strong type inference - the compiler often knows the type</li>
+                                <li>Basic data types: <code>Int</code>, <code>Double</code>, <code>Float</code>, <code>Long</code>, <code>Short</code>, <code>Byte</code>, <code>Char</code>, <code>Boolean</code>, <code>String</code></li>
+                                <li>You can explicitly specify types using <code>: Type</code> after the variable name</li>
+                                <li>Strings support interpolation with <code>$variable</code> or <code>${expression}</code></li>
+                                <li>Kotlin doesn't have primitive types - all types are objects</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CONTROL FLOW</h1>
+                    <h3>Learn to control program flow with conditionals and loops</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Control Flow Statements</span></h1>
+                    <p>Control flow statements allow your program to make decisions and repeat actions. Kotlin provides <code>if-else</code> expressions, <code>when</code> expressions (similar to switch), and various loop constructs like <code>for</code> and <code>while</code>.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Kotlin</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">fun main() {
+    // If-else expressions
+    val number = 10
+    val result = if (number > 0) {
+        "Positive"
+    } else if (number < 0) {
+        "Negative"
+    } else {
+        "Zero"
+    }
+    println("The number is $result")
+    
+    // When expression (like switch in other languages)
+    val day = 3
+    val dayName = when (day) {
+        1 -> "Monday"
+        2 -> "Tuesday"
+        3 -> "Wednesday"
+        4 -> "Thursday"
+        5 -> "Friday"
+        6, 7 -> "Weekend"
+        else -> "Invalid day"
+    }
+    println("Day $day is $dayName")
+    
+    // For loops
+    println("Counting from 1 to 5:")
+    for (i in 1..5) {
+        print("$i ")
+    }
+    println()
+    
+    println("Even numbers from 2 to 10:")
+    for (i in 2..10 step 2) {
+        print("$i ")
+    }
+    println()
+    
+    // While loop
+    var count = 5
+    println("Countdown:")
+    while (count > 0) {
+        print("$count ")
+        count--
+    }
+    println("Liftoff!")
+    
+    // Do-while loop
+    var x = 1
+    println("Numbers from 1 to 3:")
+    do {
+        print("$x ")
+        x++
+    } while (x <= 3)
+    println()
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>In Kotlin, <code>if-else</code> is an expression that returns a value</li>
+                                <li><code>when</code> is more powerful than traditional switch statements</li>
+                                <li>Ranges are created with <code>..</code> operator (e.g., <code>1..5</code>)</li>
+                                <li>Use <code>step</code> to skip values in a range</li>
+                                <li><code>for</code> loops can iterate over ranges, arrays, collections, etc.</li>
+                                <li><code>while</code> checks condition before execution</li>
+                                <li><code>do-while</code> executes at least once before checking condition</li>
+                                <li>Control flow statements can be nested for complex logic</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FUNCTIONS</h1>
+                    <h3>Learn to create and use functions in Kotlin</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Functions in Kotlin</span></h1>
+                    <p>Functions are the building blocks of Kotlin programs. They allow you to organize code into reusable units. Kotlin functions can have parameters, return values, default arguments, and can be defined in various ways including as expressions.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Kotlin</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">// Basic function with return type
+fun greet(name: String): String {
+    return "Hello, $name!"
+}
+
+// Single-expression function
+fun square(x: Int): Int = x * x
+
+// Function with default parameters
+fun createMessage(name: String, age: Int = 18, city: String = "Unknown"): String {
+    return "$name is $age years old and lives in $city"
+}
+
+// Function without return value (Unit return type)
+fun printInfo(info: String) {
+    println("Information: $info")
+}
+
+// Function with named arguments
+fun calculate(a: Int, b: Int, operation: String): Int {
+    return when (operation) {
+        "add" -> a + b
+        "subtract" -> a - b
+        "multiply" -> a * b
+        "divide" -> a / b
+        else -> throw IllegalArgumentException("Unknown operation: $operation")
+    }
+}
+
+fun main() {
+    // Using basic function
+    println(greet("SkillMynte"))
+    
+    // Using single-expression function
+    println("Square of 5 is ${square(5)}")
+    
+    // Using function with default parameters
+    println(createMessage("Alice"))
+    println(createMessage("Bob", 25))
+    println(createMessage("Charlie", 30, "London"))
+    
+    // Using function without return value
+    printInfo("Kotlin functions are powerful!")
+    
+    // Using function with named arguments
+    println("10 + 5 = ${calculate(10, 5, "add")}")
+    println("10 * 5 = ${calculate(a = 10, b = 5, operation = "multiply")}")
+    
+    // Lambda function (anonymous function)
+    val multiply = { a: Int, b: Int -> a * b }
+    println("Lambda result: ${multiply(4, 7)}")
+    
+    // Higher-order function (function that takes another function as parameter)
+    fun operateOnNumbers(a: Int, b: Int, operation: (Int, Int) -> Int): Int {
+        return operation(a, b)
+    }
+    
+    val result = operateOnNumbers(8, 3) { x, y -> x + y }
+    println("Higher-order function result: $result")
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Functions are declared with the <code>fun</code> keyword</li>
+                                <li>Return type is specified after the parameter list with <code>: Type</code></li>
+                                <li>Single-expression functions use <code>=</code> instead of a block</li>
+                                <li>Default parameters allow calling functions with fewer arguments</li>
+                                <li>Named arguments make function calls more readable</li>
+                                <li>Functions without explicit return type return <code>Unit</code> (similar to void)</li>
+                                <li>Lambda functions are anonymous functions defined with <code>{}</code></li>
+                                <li>Higher-order functions can take functions as parameters or return them</li>
+                                <li>Kotlin supports extension functions to add functionality to existing classes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>OOP IN KOTLIN</h1>
+                    <h3>Learn Object-Oriented Programming concepts in Kotlin</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Object-Oriented Programming</span></h1>
+                    <p>Kotlin is a fully object-oriented language that supports classes, objects, inheritance, interfaces, and other OOP concepts. It improves upon Java's OOP model with features like data classes, sealed classes, and properties.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Kotlin</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">// Basic class with properties
+class Person(val name: String, var age: Int) {
+    // Secondary constructor
+    constructor(name: String) : this(name, 0)
+    
+    // Method
+    fun introduce() {
+        println("Hello, I'm $name and I'm $age years old.")
+    }
+}
+
+// Data class (automatically generates equals(), hashCode(), toString(), etc.)
+data class Book(val title: String, val author: String, val year: Int)
+
+// Inheritance
+open class Animal(val name: String) {
+    open fun makeSound() {
+        println("$name makes a sound")
+    }
+}
+
+class Dog(name: String) : Animal(name) {
+    override fun makeSound() {
+        println("$name barks")
+    }
+}
+
+// Interface
+interface Drawable {
+    fun draw()
+}
+
+class Circle : Drawable {
+    override fun draw() {
+        println("Drawing a circle")
+    }
+}
+
+// Companion object (similar to static in Java)
+class MathUtils {
+    companion object {
+        fun square(x: Int): Int = x * x
+        const val PI = 3.14159
+    }
+}
+
+fun main() {
+    // Using basic class
+    val person = Person("Alice", 25)
+    person.introduce()
+    person.age = 26  // Can modify var property
+    // person.name = "Bob"  // Error: val property is read-only
+    
+    // Using data class
+    val book = Book("Kotlin in Action", "Dmitry Jemerov", 2017)
+    println(book)  // Automatically uses toString()
+    
+    val book2 = book.copy(year = 2020)  // Copy with modification
+    println(book2)
+    
+    // Using inheritance
+    val animal = Animal("Generic Animal")
+    animal.makeSound()
+    
+    val dog = Dog("Rex")
+    dog.makeSound()
+    
+    // Using interface
+    val circle = Circle()
+    circle.draw()
+    
+    // Using companion object
+    println("Square of 4 is ${MathUtils.square(4)}")
+    println("Value of PI is ${MathUtils.PI}")
+    
+    // Object expression (anonymous object)
+    val anonymousObject = object : Drawable {
+        override fun draw() {
+            println("Drawing anonymously")
+        }
+    }
+    anonymousObject.draw()
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Classes are declared with the <code>class</code> keyword</li>
+                                <li>Primary constructor is part of the class header</li>
+                                <li><code>val</code> properties are read-only, <code>var</code> properties are mutable</li>
+                                <li>Data classes automatically implement useful methods</li>
+                                <li>Inheritance uses <code>:</code> symbol (e.g., <code>class Child : Parent()</code>)</li>
+                                <li>Methods are open for overriding by default in Kotlin (unlike Java)</li>
+                                <li>Interfaces define contracts that classes can implement</li>
+                                <li>Companion objects provide static-like functionality</li>
+                                <li>Object expressions create anonymous objects on the fly</li>
+                                <li>Kotlin has null safety built into the type system</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>COLLECTIONS & LAMBDAS</h1>
+        <h3>Learn to work with collections and functional programming concepts</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Kotlin Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Collections and Functional Programming</span></h1>
+        <p>Kotlin provides a rich set of collection types and powerful functional programming capabilities. Collections can be mutable or immutable, and lambda expressions enable concise and expressive code for processing data.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Kotlin</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false">fun main() {
+    // Lists (immutable by default)
+    val fruits = listOf("Apple", "Banana", "Orange", "Mango")
+    println("Fruits: $fruits")
+    println("First fruit: ${fruits[0]}")
+    println("Fruits size: ${fruits.size}")
+    
+    // Mutable list
+    val mutableFruits = mutableListOf("Apple", "Banana")
+    mutableFruits.add("Orange")
+    mutableFruits.remove("Banana")
+    println("Mutable fruits: $mutableFruits")
+    
+    // Sets (unique elements)
+    val uniqueNumbers = setOf(1, 2, 3, 2, 1)
+    println("Unique numbers: $uniqueNumbers")
+    
+    // Maps (key-value pairs)
+    val ages = mapOf("Alice" to 25, "Bob" to 30, "Charlie" to 35)
+    println("Ages: $ages")
+    println("Alice's age: ${ages["Alice"]}")
+    
+    // Functional operations on collections
+    val numbers = listOf(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+    
+    // Filter even numbers
+    val evenNumbers = numbers.filter { it % 2 == 0 }
+    println("Even numbers: $evenNumbers")
+    
+    // Map (transform each element)
+    val squaredNumbers = numbers.map { it * it }
+    println("Squared numbers: $squaredNumbers")
+    
+    // Reduce (combine all elements)
+    val sum = numbers.reduce { acc, num -> acc + num }
+    println("Sum of numbers: $sum")
+    
+    // Find first element matching condition
+    val firstEven = numbers.find { it % 2 == 0 }
+    println("First even number: $firstEven")
+    
+    // Group by condition
+    val grouped = numbers.groupBy { if (it % 2 == 0) "even" else "odd" }
+    println("Grouped numbers: $grouped")
+    
+    // Sorting
+    val unsorted = listOf(5, 2, 8, 1, 9)
+    val sorted = unsorted.sorted()
+    println("Sorted: $sorted")
+    
+    // Chaining operations
+    val result = numbers
+        .filter { it > 5 }
+        .map { it * 2 }
+        .take(3)
+    println("Filtered, mapped, and taken: $result")
+    
+    // Lambda expressions
+    val add: (Int, Int) -> Int = { a, b -> a + b }
+    println("5 + 3 = ${add(5, 3)}")
+    
+    // Higher-order function with lambda
+    fun processNumbers(numbers: List<Int>, operation: (Int) -> Int): List<Int> {
+        return numbers.map(operation)
+    }
+    
+    val doubled = processNumbers(listOf(1, 2, 3)) { it * 2 }
+    println("Doubled numbers: $doubled")
+    
+    // Collection builders
+    val builtList = buildList {
+        add("First")
+        addAll(listOf("Second", "Third"))
+        if (size > 1) {
+            removeAt(0)
+        }
+    }
+    println("Built list: $builtList")
+}</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Output
+            </div>
+            <div class="preview-container" id="output-6"></div>
+            
+            <div class="course-five">
+                <h3>Key Points:</h3>
+                <ul>
+                    <li>Kotlin distinguishes between mutable and immutable collections</li>
+                    <li><code>listOf()</code> creates immutable lists, <code>mutableListOf()</code> creates mutable ones</li>
+                    <li>Sets store unique elements and don't preserve order</li>
+                    <li>Maps store key-value pairs for efficient lookups</li>
+                    <li>Functional operations like <code>filter</code>, <code>map</code>, <code>reduce</code> process collections</li>
+                    <li>Lambda expressions <code>{ parameters -> body }</code> enable concise code</li>
+                    <li>The <code>it</code> keyword refers to the single parameter in a lambda</li>
+                    <li>Operations can be chained for complex data transformations</li>
+                    <li>Higher-order functions take functions as parameters</li>
+                    <li>Collection builders provide a DSL for creating collections</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with what you've learned</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Coding Playground: <span>Try Your Own Kotlin Code</span></h1>
+        <p>Use this space to experiment with everything you've learned. Try combining different Kotlin concepts and see the results in real-time! This is your sandbox to practice and explore.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Kotlin</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false">// Your Kotlin code here
+fun main() {
+    println("Welcome to the Kotlin Playground!")
+    println("Try writing your own Kotlin code below:")
+    
+    // Example: Simple calculator function
+    fun calculate(a: Int, b: Int, operation: String): Int {
+        return when (operation) {
+            "add" -> a + b
+            "subtract" -> a - b
+            "multiply" -> a * b
+            "divide" -> if (b != 0) a / b else 0
+            else -> throw IllegalArgumentException("Unknown operation: $operation")
+        }
+    }
+    
+    // Test the calculator
+    println("5 + 3 = ${calculate(5, 3, "add")}")
+    println("10 - 4 = ${calculate(10, 4, "subtract")}")
+    
+    // Example: Working with collections
+    val numbers = listOf(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+    
+    val evenSquares = numbers
+        .filter { it % 2 == 0 }
+        .map { it * it }
+    
+    println("Even numbers squared: $evenSquares")
+    
+    // Example: Simple class
+    data class Person(val name: String, val age: Int) {
+        fun isAdult() = age >= 18
+    }
+    
+    val people = listOf(
+        Person("Alice", 25),
+        Person("Bob", 17),
+        Person("Charlie", 30)
+    )
+    
+    val adults = people.filter { it.isAdult() }
+    println("Adults: $adults")
+    
+    // Try adding your own code below!
+}</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Output
+            </div>
+            <div class="preview-container" id="playground-output"></div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Challenge Exercises:</h3>
+            <ol>
+                <li>Create a function that:
+                    <ul>
+                        <li>Takes a list of numbers and returns their sum</li>
+                        <li>Filters out negative numbers</li>
+                        <li>Uses a lambda expression</li>
+                    </ul>
+                </li>
+                <li>Build a simple class hierarchy with:
+                    <ul>
+                        <li>A base class <code>Shape</code> with an <code>area()</code> function</li>
+                        <li>Subclasses <code>Circle</code> and <code>Rectangle</code></li>
+                        <li>Override the <code>area()</code> function in each subclass</li>
+                    </ul>
+                </li>
+                <li>Create a program that:
+                    <ul>
+                        <li>Reads user input</li>
+                        <li>Processes it with collection operations</li>
+                        <li>Outputs meaningful results</li>
+                    </ul>
+                </li>
+                <li>Implement a simple calculator that:
+                    <ul>
+                        <li>Supports basic operations (+, -, *, /)</li>
+                        <li>Uses a <code>when</code> expression</li>
+                        <li>Handles division by zero gracefully</li>
+                    </ul>
+                </li>
+                <li>Combine all concepts into a complete mini-application</li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Use the Kotlin standard library functions for common operations</li>
+                <li>Experiment with different collection types (List, Set, Map)</li>
+                <li>Try using extension functions to add functionality to existing classes</li>
+                <li>Practice error handling with try-catch blocks</li>
+                <li>Explore Kotlin's null safety features</li>
+                <li>For more practice, try solving coding challenges on platforms like LeetCode or HackerRank</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Courses</h3>
+            <p>Access our entire library of advanced courses and exclusive content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized certificates to showcase your skills</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Mentorship</h3>
+            <p>Get personalized guidance from industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master programming technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Kotlin Fundamentals</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Android Development with Kotlin</a></li>
+                <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> React.js Development</a></li>
+                <li><a href="free python course.html"><i class="fas fa-chevron-right"></i> Python for Beginners</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For Kotlin code, we'll display it as formatted text since we can't execute it in browser
+            const code = editor.value;
+            output.innerHTML = `
+                <div style="background: #f5f5f5; padding: 1rem; border-radius: 4px; margin-bottom: 1rem;">
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Kotlin Code:</h4>
+                    <pre style="background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px; overflow-x: auto;">${escapeHtml(code)}</pre>
+                </div>
+                <div style="background: var(--primary-extra-light); padding: 1rem; border-radius: 4px;">
+                    <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Note:</h4>
+                    <p>Kotlin code cannot be executed directly in the browser. To run this code, use a Kotlin compiler or an online Kotlin playground like <a href="https://play.kotlinlang.org" target="_blank">play.kotlinlang.org</a>.</p>
+                </div>
+            `;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Helper function to escape HTML
+    function escapeHtml(unsafe) {
+        return unsafe
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#039;");
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

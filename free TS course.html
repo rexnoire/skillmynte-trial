@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript Expert | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free TS course.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> TS Fundamentals
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> Advanced Types
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> Generics
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> Decorators
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> Utility Types
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-js-square js-icon"></i> Advanced Patterns
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> TypeScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-react react-icon"></i> React with TS
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-node-js node-icon"></i> Node.js with TS
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-angular angular-icon"></i> Angular
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 1: TS Fundamentals</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 2: Advanced Types</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 3: Generics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 4: Decorators</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 5: Utility Types</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-js-square js-icon"></i>
+            <span>Module 6: Advanced Patterns</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>TS FUNDAMENTALS</h1>
+                    <h3>Master TypeScript's core concepts and type system</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>TypeScript Fundamentals</span></h1>
+                    <p>TypeScript is a statically typed superset of JavaScript that compiles to plain JavaScript. It adds optional types, classes, and modules to JavaScript, helping you write more robust and maintainable code. Understanding TypeScript's type system is fundamental to leveraging its full power.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">// Basic Types
+let username: string = "TypeScript Expert";
+let userAge: number = 25;
+let isActive: boolean = true;
+let skills: string[] = ["JavaScript", "TypeScript", "React"];
+let user: { name: string; age: number } = { name: "Alice", age: 30 };
+
+// Function with type annotations
+function greetUser(name: string, age: number): string {
+    return `Hello, ${name}! You are ${age} years old.`;
+}
+
+// Interface definition
+interface Person {
+    name: string;
+    age: number;
+    email?: string; // Optional property
+}
+
+// Using the interface
+const person: Person = {
+    name: "Bob",
+    age: 28,
+    email: "bob@example.com"
+};
+
+// Union types
+let id: string | number;
+id = "ABC123";
+id = 12345;
+
+// Type aliases
+type UserID = string | number;
+let userId: UserID = "user-123";
+
+console.log(greetUser(username, userAge));
+console.log("User skills:", skills);
+console.log("Person object:", person);
+console.log("User ID:", userId);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>string</code>, <code>number</code>, and <code>boolean</code> are TypeScript's basic types</li>
+                                <li>Arrays can be typed using <code>type[]</code> or <code>Array&lt;type&gt;</code></li>
+                                <li>Interfaces define the structure of objects</li>
+                                <li>Optional properties are marked with <code>?</code></li>
+                                <li>Union types (<code>|</code>) allow variables to hold multiple types</li>
+                                <li>Type aliases (<code>type</code>) create custom type names</li>
+                                <li>Function parameters and return types can be explicitly typed</li>
+                                <li>TypeScript catches type errors at compile time, not runtime</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ADVANCED TYPES</h1>
+                    <h3>Explore TypeScript's powerful type system features</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Advanced Type System</span></h1>
+                    <p>TypeScript's type system goes far beyond basic types. Advanced features like intersection types, conditional types, mapped types, and template literal types provide powerful tools for creating complex, type-safe applications. Mastering these concepts will elevate your TypeScript skills to expert level.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">// Intersection Types
+interface Business {
+    name: string;
+    revenue: number;
+}
+
+interface Contact {
+    email: string;
+    phone: string;
+}
+
+type BusinessContact = Business & Contact;
+
+const client: BusinessContact = {
+    name: "Tech Corp",
+    revenue: 1000000,
+    email: "contact@techcorp.com",
+    phone: "+1234567890"
+};
+
+// Conditional Types
+type IsString<T> = T extends string ? true : false;
+type A = IsString<string>; // true
+type B = IsString<number>; // false
+
+// Mapped Types
+type Optional<T> = {
+    [P in keyof T]?: T[P];
+};
+
+type Readonly<T> = {
+    readonly [P in keyof T]: T[P];
+};
+
+interface User {
+    id: number;
+    name: string;
+    email: string;
+}
+
+type PartialUser = Optional<User>;
+type ReadonlyUser = Readonly<User>;
+
+// Template Literal Types
+type EventName = "click" | "scroll" | "keypress";
+type HandlerName = `on${Capitalize<EventName>}`;
+// "onClick" | "onScroll" | "onKeypress"
+
+// Type guards
+function isString(value: any): value is string {
+    return typeof value === "string";
+}
+
+function processValue(value: string | number) {
+    if (isString(value)) {
+        console.log("String length:", value.length);
+    } else {
+        console.log("Number squared:", value * value);
+    }
+}
+
+console.log("Client:", client);
+processValue("Hello");
+processValue(5);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Intersection types (<code>&</code>) combine multiple types into one</li>
+                                <li>Conditional types use ternary operators for type logic</li>
+                                <li>Mapped types transform existing types by modifying properties</li>
+                                <li>Template literal types manipulate string literal types</li>
+                                <li>Type guards (<code>value is Type</code>) help TypeScript narrow types</li>
+                                <li><code>keyof</code> operator gets keys of an object type</li>
+                                <li><code>in</code> operator iterates over keys in mapped types</li>
+                                <li>Advanced types enable sophisticated type transformations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>GENERICS</h1>
+                    <h3>Create reusable and type-safe components with generics</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Generic Programming</span></h1>
+                    <p>Generics are TypeScript's way of creating reusable components that work with multiple types while maintaining type safety. They allow you to write flexible, type-safe functions, classes, and interfaces without sacrificing the benefits of static typing.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">// Basic Generic Function
+function identity<T>(arg: T): T {
+    return arg;
+}
+
+let output1 = identity<string>("Hello");
+let output2 = identity<number>(42);
+
+// Generic Interfaces
+interface KeyValuePair<K, V> {
+    key: K;
+    value: V;
+}
+
+let pair1: KeyValuePair<number, string> = { key: 1, value: "TypeScript" };
+let pair2: KeyValuePair<string, boolean> = { key: "isAwesome", value: true };
+
+// Generic Classes
+class DataStorage<T> {
+    private data: T[] = [];
+
+    addItem(item: T) {
+        this.data.push(item);
+    }
+
+    getItem(index: number): T {
+        return this.data[index];
+    }
+
+    getAllItems(): T[] {
+        return [...this.data];
+    }
+}
+
+const stringStorage = new DataStorage<string>();
+stringStorage.addItem("Hello");
+stringStorage.addItem("World");
+
+const numberStorage = new DataStorage<number>();
+numberStorage.addItem(1);
+numberStorage.addItem(2);
+
+// Generic Constraints
+interface HasLength {
+    length: number;
+}
+
+function logLength<T extends HasLength>(arg: T): void {
+    console.log(`Length: ${arg.length}`);
+}
+
+// Using multiple type parameters
+function mergeObjects<T, U>(obj1: T, obj2: U): T & U {
+    return { ...obj1, ...obj2 };
+}
+
+const obj1 = { name: "Alice" };
+const obj2 = { age: 30 };
+const merged = mergeObjects(obj1, obj2);
+
+console.log("Identity:", output1, output2);
+console.log("KeyValue pairs:", pair1, pair2);
+console.log("String storage:", stringStorage.getAllItems());
+console.log("Number storage:", numberStorage.getAllItems());
+logLength("Hello");
+logLength([1, 2, 3]);
+console.log("Merged objects:", merged);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Generics use type parameters (<code>&lt;T&gt;</code>) to create reusable code</li>
+                                <li>Generic functions work with multiple types while maintaining type safety</li>
+                                <li>Generic interfaces and classes create type-safe data structures</li>
+                                <li>Constraints (<code>extends</code>) limit the types that can be used with generics</li>
+                                <li>Multiple type parameters can be used for complex scenarios</li>
+                                <li>Generic types are inferred when possible, reducing boilerplate</li>
+                                <li>Default type parameters provide fallback types</li>
+                                <li>Generics enable code reuse without sacrificing type safety</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DECORATORS</h1>
+                    <h3>Learn metaprogramming with TypeScript decorators</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Decorators and Metaprogramming</span></h1>
+                    <p>Decorators are a powerful TypeScript feature that allows you to add metadata and modify the behavior of classes, methods, properties, and parameters. They enable advanced patterns like dependency injection, logging, validation, and more through a declarative approach.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">// Class Decorator
+function sealed(constructor: Function) {
+    Object.seal(constructor);
+    Object.seal(constructor.prototype);
+}
+
+// Method Decorator
+function log(target: any, propertyName: string, descriptor: PropertyDescriptor) {
+    const originalMethod = descriptor.value;
+    
+    descriptor.value = function(...args: any[]) {
+        console.log(`Calling ${propertyName} with args:`, args);
+        const result = originalMethod.apply(this, args);
+        console.log(`Method ${propertyName} returned:`, result);
+        return result;
+    };
+    
+    return descriptor;
+}
+
+// Property Decorator
+function format(formatString: string) {
+    return function(target: any, propertyName: string) {
+        let value: string;
+        
+        const getter = function() {
+            return value;
+        };
+        
+        const setter = function(newVal: string) {
+            value = newVal.replace(/(\d{3})(\d{3})(\d{4})/, formatString);
+        };
+        
+        Object.defineProperty(target, propertyName, {
+            get: getter,
+            set: setter,
+            enumerable: true,
+            configurable: true
+        });
+    };
+}
+
+// Parameter Decorator
+function validate(min: number, max: number) {
+    return function(target: any, propertyName: string, parameterIndex: number) {
+        const existingValidations: any[] = Reflect.getOwnMetadata("validations", target, propertyName) || [];
+        existingValidations.push({ parameterIndex, min, max });
+        Reflect.defineMetadata("validations", existingValidations, target, propertyName);
+    };
+}
+
+// Using Decorators
+@sealed
+class User {
+    @format("($1) $2-$3")
+    phoneNumber: string;
+    
+    constructor(phoneNumber: string) {
+        this.phoneNumber = phoneNumber;
+    }
+    
+    @log
+    greet(@validate(1, 100) times: number): string {
+        return `Hello! `.repeat(times);
+    }
+}
+
+const user = new User("1234567890");
+console.log("Formatted phone:", user.phoneNumber);
+console.log("Greeting:", user.greet(3));
+
+// Accessing metadata
+const validations = Reflect.getMetadata("validations", user, "greet");
+console.log("Method validations:", validations);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Decorators are functions that modify classes and their members</li>
+                                <li>Class decorators receive the constructor function</li>
+                                <li>Method decorators can modify or replace method implementations</li>
+                                <li>Property decorators can transform property access</li>
+                                <li>Parameter decorators can add metadata about parameters</li>
+                                <li>Decorators execute when classes are defined, not when instantiated</li>
+                                <li>Reflect Metadata API stores and retrieves decorator metadata</li>
+                                <li>Decorator factories allow parameterized decorators</li>
+                                <li>Decorators enable Aspect-Oriented Programming (AOP) patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>UTILITY TYPES</h1>
+                    <h3>Master TypeScript's built-in utility types</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Utility Types Mastery</span></h1>
+                    <p>TypeScript provides a rich set of utility types that help transform existing types into new types. These utilities are essential for advanced type manipulation, enabling you to create precise, flexible type definitions without duplicating code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">interface User {
+    id: number;
+    name: string;
+    email: string;
+    age: number;
+    isActive: boolean;
+}
+
+// Partial - makes all properties optional
+type PartialUser = Partial<User>;
+
+// Required - makes all properties required
+type RequiredUser = Required<PartialUser>;
+
+// Readonly - makes all properties readonly
+type ReadonlyUser = Readonly<User>;
+
+// Pick - selects specific properties
+type UserBasicInfo = Pick<User, "id" | "name" | "email">;
+
+// Omit - removes specific properties
+type UserWithoutId = Omit<User, "id">;
+
+// Record - creates object type with specific key type and value type
+type UserMap = Record<string, User>;
+
+// Exclude - excludes types from union
+type NonString = Exclude<string | number | boolean, string>;
+
+// Extract - extracts types from union
+type StringOnly = Extract<string | number | boolean, string>;
+
+// NonNullable - removes null and undefined
+type NoNulls = NonNullable<string | null | undefined>;
+
+// Parameters - gets function parameters as tuple type
+type FuncParams = Parameters<(name: string, age: number) => void>;
+
+// ReturnType - gets function return type
+type FuncReturn = ReturnType<() => User>;
+
+// InstanceType - gets constructor instance type
+class Animal {
+    constructor(public name: string) {}
+}
+type AnimalInstance = InstanceType<typeof Animal>;
+
+// Custom utility type example
+type DeepPartial<T> = {
+    [P in keyof T]?: T[P] extends object ? DeepPartial<T[P]> : T[P];
+};
+
+// Usage examples
+const partialUser: PartialUser = { name: "Alice" };
+const userBasic: UserBasicInfo = { id: 1, name: "Bob", email: "bob@example.com" };
+const userMap: UserMap = {
+    "user1": { id: 1, name: "Alice", email: "alice@example.com", age: 25, isActive: true }
+};
+
+console.log("Partial User:", partialUser);
+console.log("User Basic Info:", userBasic);
+console.log("User Map:", userMap);
+console.log("Function Parameters type:", {} as FuncParams);
+console.log("Function Return type:", {} as FuncReturn);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>Partial&lt;T&gt;</code> makes all properties of T optional</li>
+                                <li><code>Required&lt;T&gt;</code> makes all properties of T required</li>
+                                <li><code>Readonly&lt;T&gt;</code> makes all properties of T readonly</li>
+                                <li><code>Pick&lt;T, K&gt;</code> selects specific properties from T</li>
+                                <li><code>Omit&lt;T, K&gt;</code> removes specific properties from T</li>
+                                <li><code>Record&lt;K, T&gt;</code> creates an object type with keys K and values T</li>
+                                <li><code>Exclude&lt;T, U&gt;</code> excludes types from T that are assignable to U</li>
+                                <li><code>Extract&lt;T, U&gt;</code> extracts types from T that are assignable to U</li>
+                                <li><code>NonNullable&lt;T&gt;</code> removes null and undefined from T</li>
+                                <li>Utility types can be combined for complex type transformations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ADVANCED PATTERNS</h1>
+                    <h3>Master advanced TypeScript patterns and techniques</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="module-icon" alt="TypeScript Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Advanced TypeScript Patterns</span></h1>
+                    <p>Advanced TypeScript patterns leverage the full power of the type system to create robust, maintainable, and type-safe applications. These patterns include conditional type inference, recursive types, branded types, and advanced generic patterns that solve complex real-world problems.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">// Conditional Type Inference
+type ArrayElement<T> = T extends (infer U)[] ? U : T;
+
+type StringArrayElement = ArrayElement<string[]>; // string
+type NumberElement = ArrayElement<number>; // number
+
+// Recursive Types
+type JsonValue = 
+    | string 
+    | number 
+    | boolean 
+    | null 
+    | JsonValue[] 
+    | { [key: string]: JsonValue };
+
+const jsonData: JsonValue = {
+    name: "Alice",
+    age: 30,
+    scores: [95, 87, 92],
+    metadata: {
+        active: true,
+        tags: ["typescript", "expert"]
+    }
+};
+
+// Branded Types for nominal typing
+type Brand<K, T> = K & { __brand: T };
+type UserId = Brand<number, "UserId">;
+type ProductId = Brand<number, "ProductId">;
+
+function createUserId(id: number): UserId {
+    return id as UserId;
+}
+
+function createProductId(id: number): ProductId {
+    return id as ProductId;
+}
+
+const userId = createUserId(123);
+const productId = createProductId(456);
+
+// This would cause a type error:
+// const invalid: UserId = productId;
+
+// Advanced Mapped Types with conditional logic
+type PropertiesOfType<T, U> = {
+    [K in keyof T]: T[K] extends U ? K : never;
+}[keyof T];
+
+interface Example {
+    name: string;
+    age: number;
+    email: string;
+    active: boolean;
+}
+
+type StringProperties = PropertiesOfType<Example, string>; // "name" | "email"
+
+// Function overloads with conditional types
+function processValue<T>(value: T): T extends string ? string[] : T extends number ? number[] : never;
+function processValue(value: any): any {
+    if (typeof value === "string") {
+        return value.split("");
+    }
+    if (typeof value === "number") {
+        return [value, value * 2, value * 3];
+    }
+    throw new Error("Unsupported type");
+}
+
+const stringResult = processValue("hello");
+const numberResult = processValue(5);
+
+console.log("JSON Data:", jsonData);
+console.log("User ID:", userId);
+console.log("Product ID:", productId);
+console.log("String properties of Example:", {} as StringProperties);
+console.log("String processing result:", stringResult);
+console.log("Number processing result:", numberResult);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Conditional types with <code>infer</code> can extract types from complex expressions</li>
+                                <li>Recursive types enable self-referential type definitions</li>
+                                <li>Branded types create nominal typing in TypeScript's structural type system</li>
+                                <li>Advanced mapped types can filter properties based on their types</li>
+                                <li>Function overloads with conditional types provide precise return type inference</li>
+                                <li>Template literal types can manipulate string types at compile time</li>
+                                <li>Variadic tuple types enable precise typing of function parameters</li>
+                                <li>These patterns solve complex type problems in enterprise applications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>PRACTICE PLAYGROUND</h1>
+                    <h3>Experiment with advanced TypeScript concepts</h3>
+                    <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your TypeScript Playground: <span>Try Advanced Patterns</span></h1>
+                    <p>Use this space to experiment with everything you've learned. Try implementing complex type transformations, creating utility types, or building type-safe APIs. This is your sandbox to practice and explore advanced TypeScript concepts.</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">TypeScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false">// Advanced TypeScript Playground
+// Try implementing complex type patterns here
+
+// Example: Type-safe API builder
+interface ApiEndpoints {
+    users: { id: number; name: string };
+    products: { id: number; title: string; price: number };
+}
+
+type ApiResponse<T extends keyof ApiEndpoints> = {
+    data: ApiEndpoints[T];
+    status: "success" | "error";
+};
+
+function createApi<T extends keyof ApiEndpoints>(endpoint: T): Promise<ApiResponse<T>> {
+    // Simulated API call
+    return Promise.resolve({
+        data: {} as ApiEndpoints[T],
+        status: "success"
+    });
+}
+
+// Usage with full type safety
+createApi("users").then(response => {
+    console.log("User data:", response.data); // TypeScript knows this is { id: number; name: string }
+});
+
+createApi("products").then(response => {
+    console.log("Product data:", response.data); // TypeScript knows this is { id: number; title: string; price: number }
+});
+
+// Advanced pattern: Type-safe event emitter
+type EventMap = {
+    login: { userId: number; username: string };
+    logout: { userId: number };
+    purchase: { userId: number; productId: number; amount: number };
+};
+
+class TypedEventEmitter<T extends Record<string, any>> {
+    private listeners: { [K in keyof T]?: ((data: T[K]) => void)[] } = {};
+
+    on<K extends keyof T>(event: K, listener: (data: T[K]) => void): void {
+        if (!this.listeners[event]) {
+            this.listeners[event] = [];
+        }
+        this.listeners[event]!.push(listener);
+    }
+
+    emit<K extends keyof T>(event: K, data: T[K]): void {
+        this.listeners[event]?.forEach(listener => listener(data));
+    }
+}
+
+const emitter = new TypedEventEmitter<EventMap>();
+emitter.on("login", data => {
+    console.log("User logged in:", data.username); // TypeScript knows data has username property
+});
+
+emitter.on("purchase", data => {
+    console.log("Purchase made:", data.amount); // TypeScript knows data has amount property
+});
+
+// These would cause TypeScript errors:
+// emitter.on("login", data => console.log(data.productId)); // Error: productId doesn't exist on login data
+// emitter.emit("logout", { userId: 1, productId: 2 }); // Error: productId doesn't exist on logout data
+
+console.log("TypeScript Playground Ready!");
+console.log("Try implementing your own advanced patterns above!");</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a type-safe validation library with:
+                                <ul>
+                                    <li>Chainable validation methods</li>
+                                    <li>Type inference for validated data</li>
+                                    <li>Custom validation rules</li>
+                                </ul>
+                            </li>
+                            <li>Build a type-safe ORM with:
+                                <ul>
+                                    <li>Autocompletion for table names and columns</li>
+                                    <li>Type-safe query results</li>
+                                    <li>Relationship typing</li>
+                                </ul>
+                            </li>
+                            <li>Implement a type-safe state management system:
+                                <ul>
+                                    <li>Immutability enforcement</li>
+                                    <li>Action type safety</li>
+                                    <li>Middleware typing</li>
+                                </ul>
+                            </li>
+                            <li>Create a type-safe form library:
+                                <ul>
+                                    <li>Field validation with precise error types</li>
+                                    <li>Form state management</li>
+                                    <li>Dynamic form generation</li>
+                                </ul>
+                            </li>
+                            <li>Build a type-safe API client:
+                                <ul>
+                                    <li>Endpoint autocompletion</li>
+                                    <li>Request/response type safety</li>
+                                    <li>Error handling with typed errors</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        
+                        <h3>Advanced Concepts to Explore:</h3>
+                        <ul>
+                            <li>Conditional type inference with complex constraints</li>
+                            <li>Recursive type definitions for nested data structures</li>
+                            <li>Template literal types for dynamic string manipulation</li>
+                            <li>Variadic tuple types for function parameter typing</li>
+                            <li>Branded types for nominal typing in structural systems</li>
+                            <li>Advanced mapped types with conditional logic</li>
+                            <li>Type-level programming techniques</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Premium Courses</h3>
+                        <p>Access our entire library of advanced courses and exclusive content</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized certificates to showcase your skills</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from industry experts</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SkillMynte</h3>
+                        <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master web technologies through interactive courses and hands-on practice.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Popular Courses</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> TypeScript Expert</a></li>
+                            <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> React with TypeScript</a></li>
+                            <li><a href="free node.js.html"><i class="fas fa-chevron-right"></i> Node.js Mastery</a></li>
+                            <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced JavaScript</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> System Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // Function to run code in preview
+        function runCode(editorId, outputId) {
+            const editor = document.getElementById(editorId);
+            const output = document.getElementById(outputId);
+            
+            try {
+                // Clear previous output
+                output.innerHTML = '';
+                
+                // Capture console.log output
+                const originalConsoleLog = console.log;
+                let consoleOutput = '';
+                
+                console.log = function(...args) {
+                    consoleOutput += args.map(arg => {
+                        if (typeof arg === 'object') {
+                            return JSON.stringify(arg, null, 2);
+                        }
+                        return String(arg);
+                    }).join(' ') + '\n';
+                    originalConsoleLog.apply(console, args);
+                };
+                
+                // Evaluate the TypeScript code (note: this is actually JavaScript)
+                eval(editor.value);
+                
+                // Restore original console.log
+                console.log = originalConsoleLog;
+                
+                // Display the output
+                if (consoleOutput) {
+                    output.innerHTML = '<pre style="font-family: \'Fira Code\', monospace; white-space: pre-wrap;">' + consoleOutput + '</pre>';
+                } else {
+                    output.innerHTML = '<p style="color: var(--text-light); font-style: italic;">Code executed successfully. No console output.</p>';
+                }
+            } catch (error) {
+                output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+            }
+        }
+        
+        // Initialize all editors with their default output
+        document.addEventListener('DOMContentLoaded', function() {
+            // Run all code editors on load
+            runCode('editor-1', 'output-1');
+            runCode('editor-2', 'output-2');
+            runCode('editor-3', 'output-3');
+            runCode('editor-4', 'output-4');
+            runCode('editor-5', 'output-5');
+            runCode('editor-6', 'output-6');
+            runCode('playground-editor', 'playground-output');
+            
+            // Add event listeners to all run buttons in editor headers
+            document.querySelectorAll('.run-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const output = editorContainer.querySelector('.preview-container');
+                    runCode(editor.id, output.id);
+                });
+            });
+            
+            // Add reset functionality
+            document.querySelectorAll('.reset-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const originalContent = editor.dataset.original || editor.defaultValue;
+                    editor.value = originalContent;
+                    runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                });
+            });
+            
+            // Store original content for reset functionality
+            document.querySelectorAll('.code-editor').forEach(editor => {
+                editor.dataset.original = editor.value;
+            });
+
+            // Handle navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // Handle mobile menu toggle
+            document.getElementById('menuToggle').addEventListener('click', function() {
+                const navMenu = document.querySelector('.nav-menu');
+                const sidebar = document.getElementById('sidebar');
+                navMenu.classList.toggle('active');
+                sidebar.classList.toggle('active');
+                
+                if (navMenu.classList.contains('active')) {
+                    this.innerHTML = '<i class="fas fa-times"></i>';
+                } else {
+                    this.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            // Handle preloader
+            window.addEventListener('load', function() {
+                const preloader = document.getElementById('preloader');
+                setTimeout(function() {
+                    preloader.classList.add('fade-out');
+                }, 1500);
+            });
+
+            // Level filtering functionality
+            const levelButtons = document.querySelectorAll('.level-btn');
+            const modules = document.querySelectorAll('.course-module');
+            
+            levelButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const level = this.getAttribute('data-level');
+                    
+                    // Remove active class from all buttons
+                    levelButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    if (level === 'all') {
+                        // Show all modules
+                        modules.forEach(module => {
+                            module.style.display = 'flex';
+                        });
+                    } else if (level === 'advanced') {
+                        // Show only advanced modules
+                        modules.forEach(module => {
+                            const difficulty = module.getAttribute('data-difficulty');
+                            if (difficulty === 'advanced') {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    } else {
+                        // Show modules with matching difficulty
+                        modules.forEach(module => {
+                            const difficulty = module.getAttribute('data-difficulty');
+                            if (difficulty === level) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    }
+                });
+            });
+
+            // Search functionality
+            const searchInput = document.getElementById('search-input');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                modules.forEach(module => {
+                    const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                    const moduleContent = module.textContent.toLowerCase();
+                    
+                    if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                        module.style.display = 'flex';
+                    } else {
+                        module.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Smooth scrolling for sidebar links
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all items
+                document.querySelectorAll('.sidebar-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                // Add active class to clicked item
+                this.classList.add('active');
+                
+                // Close mobile menu if open
+                if (window.innerWidth <= 1024) {
+                    document.querySelector('.nav-menu').classList.remove('active');
+                    document.querySelector('.sidebar').classList.remove('active');
+                    document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                }
+                
+                // Scroll to section
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free C course.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive C Programming Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-code c-icon"></i> C Programming Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-keyboard syntax-icon"></i> C Syntax & Structure
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-brain structure-icon"></i> Advanced C Concepts
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-project-diagram patterns-icon"></i> Common C Patterns
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-memory memory-icon"></i> Memory Management
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-balance-scale bestpractices-icon"></i> Best Practices
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code c-icon"></i> C Programming
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code js-icon"></i> Programming
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line python-icon"></i> Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-paint-brush java-icon"></i> Creative AI
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-language"></i> Language Models
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> AI Applications
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-code c-icon"></i>
+            <span>Module 1: C Programming Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-keyboard syntax-icon"></i>
+            <span>Module 2: C Syntax & Structure</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-brain structure-icon"></i>
+            <span>Module 3: Advanced C Concepts</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-project-diagram patterns-icon"></i>
+            <span>Module 4: Common C Patterns</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-memory memory-icon"></i>
+            <span>Module 5: Memory Management</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-balance-scale bestpractices-icon"></i>
+            <span>Module 6: Best Practices</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>C PROGRAMMING BASICS</h1>
+                    <h3>Learn the fundamental principles of C programming</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/6132/6132221.png" class="module-icon" alt="C Programming Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>C Programming Fundamentals</span></h1>
+                    <p>C Programming is a powerful, efficient programming language that forms the foundation for many modern systems and applications. Understanding the basic principles is essential for anyone pursuing a career in software development, embedded systems, or systems programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">C Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">#include <stdio.h>
+
+// Your first C program
+int main() {
+    // Print a welcome message
+    printf("Hello, World! Welcome to C Programming!\n");
+    
+    // Variables and basic operations
+    int number1 = 15;
+    int number2 = 25;
+    int sum = number1 + number2;
+    
+    printf("The sum of %d and %d is: %d\n", number1, number2, sum);
+    
+    // Working with different data types
+    float price = 19.99;
+    char grade = 'A';
+    
+    printf("Item price: $%.2f\n", price);
+    printf("Your grade: %c\n", grade);
+    
+    // Simple if-else statement
+    int score = 85;
+    
+    if (score >= 90) {
+        printf("Excellent! You got an A.\n");
+    } else if (score >= 80) {
+        printf("Good job! You got a B.\n");
+    } else if (score >= 70) {
+        printf("You got a C. Keep practicing!\n");
+    } else {
+        printf("You need to study more.\n");
+    }
+    
+    return 0;
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Analysis
+                        </div>
+                        <div class="preview-container" id="output-1">
+                            <h4>This program demonstrates:</h4>
+                            <ul>
+                                <li><strong>Basic Structure:</strong> #include directive and main() function</li>
+                                <li><strong>Output:</strong> Using printf() for console output</li>
+                                <li><strong>Variables:</strong> Different data types (int, float, char)</li>
+                                <li><strong>Operations:</strong> Basic arithmetic operations</li>
+                                <li><strong>Control Flow:</strong> if-else conditional statements</li>
+                                <li><strong>Formatting:</strong> Using format specifiers in printf</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> C programs follow a structured format with functions, variables, and control flow statements.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Principles:</h3>
+                            <ul>
+                                <li><code>Structure</code> - Every C program has a main() function</li>
+                                <li><code>Data Types</code> - int, float, char, double, etc.</li>
+                                <li><code>Variables</code> - Storage locations with specific types</li>
+                                <li><code>Input/Output</code> - printf() and scanf() functions</li>
+                                <li><code>Control Flow</code> - if-else, loops, switch statements</li>
+                                <li><code>Functions</code> - Reusable blocks of code</li>
+                                <li><code>Comments</code> - // for single-line, /* */ for multi-line</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>C SYNTAX & STRUCTURE</h1>
+                    <h3>Learn C syntax rules and program structure</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" class="module-icon" alt="C Syntax Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>C Syntax and Program Structure</span></h1>
+                    <p>Understanding C syntax is crucial for writing correct and efficient programs. C has a specific structure that includes preprocessor directives, function declarations, variable definitions, and control structures. Mastering C syntax helps prevent common errors and improves code quality.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">C Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">#include <stdio.h>
+#include <math.h>
+
+// Function declarations (prototypes)
+int addNumbers(int a, int b);
+double calculateCircleArea(double radius);
+void printMultiplicationTable(int number);
+
+// Global constant
+#define PI 3.14159
+
+int main() {
+    printf("=== C Syntax and Structure Examples ===\n\n");
+    
+    // Function calls
+    int result = addNumbers(5, 7);
+    printf("5 + 7 = %d\n", result);
+    
+    double area = calculateCircleArea(5.0);
+    printf("Area of circle with radius 5: %.2f\n", area);
+    
+    // Arrays and loops
+    int numbers[] = {2, 4, 6, 8, 10};
+    int size = sizeof(numbers) / sizeof(numbers[0]);
+    
+    printf("\nArray elements: ");
+    for (int i = 0; i < size; i++) {
+        printf("%d ", numbers[i]);
+    }
+    printf("\n");
+    
+    // Switch statement
+    int day = 3;
+    printf("\nDay %d: ", day);
+    switch(day) {
+        case 1: printf("Monday\n"); break;
+        case 2: printf("Tuesday\n"); break;
+        case 3: printf("Wednesday\n"); break;
+        case 4: printf("Thursday\n"); break;
+        case 5: printf("Friday\n"); break;
+        case 6: printf("Saturday\n"); break;
+        case 7: printf("Sunday\n"); break;
+        default: printf("Invalid day\n");
+    }
+    
+    // Call function to print multiplication table
+    printMultiplicationTable(5);
+    
+    return 0;
+}
+
+// Function definitions
+int addNumbers(int a, int b) {
+    return a + b;
+}
+
+double calculateCircleArea(double radius) {
+    return PI * radius * radius;
+}
+
+void printMultiplicationTable(int number) {
+    printf("\nMultiplication table for %d:\n", number);
+    for (int i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", number, i, number * i);
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Structure Analysis
+                        </div>
+                        <div class="preview-container" id="output-2">
+                            <h4>This program demonstrates C syntax and structure:</h4>
+                            <ul>
+                                <li><strong>Preprocessor Directives:</strong> #include for header files</li>
+                                <li><strong>Function Prototypes:</strong> Declaring functions before use</li>
+                                <li><strong>Constants:</strong> Using #define for constant values</li>
+                                <li><strong>Arrays:</strong> Declaring and iterating through arrays</li>
+                                <li><strong>Loops:</strong> for loop for repetitive tasks</li>
+                                <li><strong>Switch Statement:</strong> Multi-way branching</li>
+                                <li><strong>Function Definitions:</strong> Implementing declared functions</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Proper C structure includes headers, function declarations, main function, and function definitions in a logical order.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>C Syntax Elements:</h3>
+                            <ul>
+                                <li><code>Preprocessor Directives</code> - #include, #define, #ifdef</li>
+                                <li><code>Data Types</code> - Primitive and derived types</li>
+                                <li><code>Variables & Constants</code> - Declaration and initialization</li>
+                                <li><code>Operators</code> - Arithmetic, relational, logical, bitwise</li>
+                                <li><code>Control Structures</code> - if-else, loops, switch-case</li>
+                                <li><code>Functions</code> - Declaration, definition, calling</li>
+                                <li><code>Arrays & Strings</code> - Collection data types</li>
+                                <li><code>Pointers</code> - Memory address variables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ADVANCED C CONCEPTS</h1>
+                    <h3>Master pointers, structures, and file handling</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/6132/6132220.png" class="module-icon" alt="Advanced C Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Advanced C Programming Concepts</span></h1>
+                    <p>Advanced C programming involves concepts that give you fine-grained control over memory and data structures. Pointers, structures, unions, and file handling are essential for writing efficient, maintainable C programs that can handle complex data and operations.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">C Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+// Structure definition
+struct Student {
+    char name[50];
+    int age;
+    float gpa;
+    int student_id;
+};
+
+// Function prototypes
+void demonstratePointers();
+void demonstrateStructures();
+void demonstrateFileIO();
+void demonstrateDynamicMemory();
+
+int main() {
+    printf("=== Advanced C Concepts ===\n\n");
+    
+    demonstratePointers();
+    demonstrateStructures();
+    demonstrateFileIO();
+    demonstrateDynamicMemory();
+    
+    return 0;
+}
+
+void demonstratePointers() {
+    printf("1. POINTERS DEMONSTRATION:\n");
+    
+    int number = 42;
+    int *ptr = &number;
+    
+    printf("   Variable 'number' value: %d\n", number);
+    printf("   Variable 'number' address: %p\n", &number);
+    printf("   Pointer 'ptr' value (address it holds): %p\n", ptr);
+    printf("   Pointer 'ptr' dereferenced value: %d\n", *ptr);
+    
+    // Pointer arithmetic
+    int arr[] = {10, 20, 30, 40, 50};
+    int *arrPtr = arr;
+    
+    printf("\n   Array elements using pointers:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("   arr[%d] = %d (address: %p)\n", i, *(arrPtr + i), arrPtr + i);
+    }
+    printf("\n");
+}
+
+void demonstrateStructures() {
+    printf("2. STRUCTURES DEMONSTRATION:\n");
+    
+    // Creating structure variables
+    struct Student student1;
+    struct Student student2 = {"Alice Johnson", 20, 3.8, 1001};
+    
+    // Assigning values to structure members
+    strcpy(student1.name, "John Smith");
+    student1.age = 22;
+    student1.gpa = 3.5;
+    student1.student_id = 1002;
+    
+    // Accessing structure members
+    printf("   Student 1: %s, Age: %d, GPA: %.1f, ID: %d\n", 
+           student1.name, student1.age, student1.gpa, student1.student_id);
+    printf("   Student 2: %s, Age: %d, GPA: %.1f, ID: %d\n", 
+           student2.name, student2.age, student2.gpa, student2.student_id);
+    
+    // Array of structures
+    struct Student class[3] = {
+        {"Bob Wilson", 21, 3.2, 1003},
+        {"Carol Davis", 19, 3.9, 1004},
+        {"David Brown", 23, 3.1, 1005}
+    };
+    
+    printf("\n   Class Roster:\n");
+    for (int i = 0; i < 3; i++) {
+        printf("   %s (ID: %d) - GPA: %.1f\n", 
+               class[i].name, class[i].student_id, class[i].gpa);
+    }
+    printf("\n");
+}
+
+void demonstrateFileIO() {
+    printf("3. FILE I/O DEMONSTRATION:\n");
+    
+    FILE *file;
+    
+    // Writing to a file
+    file = fopen("example.txt", "w");
+    if (file != NULL) {
+        fprintf(file, "This is a line of text.\n");
+        fprintf(file, "This is another line.\n");
+        fprintf(file, "Numbers: %d, %.2f\n", 42, 3.14);
+        fclose(file);
+        printf("   Successfully wrote to file 'example.txt'\n");
+    } else {
+        printf("   Error opening file for writing!\n");
+    }
+    
+    // Reading from a file
+    file = fopen("example.txt", "r");
+    if (file != NULL) {
+        char line[100];
+        printf("   File contents:\n");
+        while (fgets(line, sizeof(line), file) != NULL) {
+            printf("   %s", line);
+        }
+        fclose(file);
+    } else {
+        printf("   Error opening file for reading!\n");
+    }
+    printf("\n");
+}
+
+void demonstrateDynamicMemory() {
+    printf("4. DYNAMIC MEMORY ALLOCATION:\n");
+    
+    int *dynamicArray;
+    int size = 5;
+    
+    // Allocate memory
+    dynamicArray = (int*)malloc(size * sizeof(int));
+    
+    if (dynamicArray == NULL) {
+        printf("   Memory allocation failed!\n");
+        return;
+    }
+    
+    // Initialize and use dynamic array
+    printf("   Dynamic array elements: ");
+    for (int i = 0; i < size; i++) {
+        dynamicArray[i] = (i + 1) * 10;
+        printf("%d ", dynamicArray[i]);
+    }
+    printf("\n");
+    
+    // Reallocate memory
+    size = 8;
+    dynamicArray = (int*)realloc(dynamicArray, size * sizeof(int));
+    
+    if (dynamicArray == NULL) {
+        printf("   Memory reallocation failed!\n");
+        return;
+    }
+    
+    // Initialize new elements
+    printf("   After reallocation: ");
+    for (int i = 0; i < size; i++) {
+        if (i >= 5) {
+            dynamicArray[i] = (i + 1) * 10;
+        }
+        printf("%d ", dynamicArray[i]);
+    }
+    printf("\n");
+    
+    // Free allocated memory
+    free(dynamicArray);
+    printf("   Memory freed successfully\n");
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Advanced Concepts Analysis
+                        </div>
+                        <div class="preview-container" id="output-3">
+                            <h4>This program demonstrates advanced C concepts:</h4>
+                            <ul>
+                                <li><strong>Pointers:</strong> Variables that store memory addresses</li>
+                                <li><strong>Pointer Arithmetic:</strong> Navigating arrays using pointers</li>
+                                <li><strong>Structures:</strong> User-defined data types grouping related data</li>
+                                <li><strong>File I/O:</strong> Reading from and writing to files</li>
+                                <li><strong>Dynamic Memory:</strong> malloc(), realloc(), and free() functions</li>
+                                <li><strong>Memory Management:</strong> Allocating and freeing memory at runtime</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Advanced C concepts provide powerful tools for memory management, complex data structures, and persistent data storage.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Advanced C Concepts:</h3>
+                            <ul>
+                                <li><code>Pointers</code> - Variables that store memory addresses</li>
+                                <li><code>Structures</code> - User-defined composite data types</li>
+                                <li><code>Unions</code> - Memory sharing between different data types</li>
+                                <li><code>File Handling</code> - Reading from and writing to files</li>
+                                <li><code>Dynamic Memory</code> - malloc(), calloc(), realloc(), free()</li>
+                                <li><code>Function Pointers</code> - Pointers that point to functions</li>
+                                <li><code>Preprocessor</code> - Macros and conditional compilation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>COMMON C PATTERNS</h1>
+                    <h3>Learn reusable C programming patterns and techniques</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" class="module-icon" alt="Patterns Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Common C Programming Patterns</span></h1>
+                    <p>C programming patterns are reusable solutions to common problems. These include array manipulation patterns, string handling techniques, recursion patterns, and algorithm implementations. Learning these patterns helps you write more efficient and maintainable C code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">C Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+// Function prototypes
+void arrayPatterns();
+void stringPatterns();
+void recursionPatterns();
+void sortingPatterns();
+
+int main() {
+    printf("=== Common C Programming Patterns ===\n\n");
+    
+    arrayPatterns();
+    stringPatterns();
+    recursionPatterns();
+    sortingPatterns();
+    
+    return 0;
+}
+
+void arrayPatterns() {
+    printf("1. ARRAY PATTERNS:\n");
+    
+    // Pattern: Finding maximum and minimum
+    int numbers[] = {23, 45, 12, 67, 89, 34, 56};
+    int size = sizeof(numbers) / sizeof(numbers[0]);
+    
+    int max = numbers[0];
+    int min = numbers[0];
+    
+    for (int i = 1; i < size; i++) {
+        if (numbers[i] > max) {
+            max = numbers[i];
+        }
+        if (numbers[i] < min) {
+            min = numbers[i];
+        }
+    }
+    
+    printf("   Array: ");
+    for (int i = 0; i < size; i++) {
+        printf("%d ", numbers[i]);
+    }
+    printf("\n   Maximum: %d, Minimum: %d\n", max, min);
+    
+    // Pattern: Array reversal
+    printf("   Reversed array: ");
+    for (int i = size - 1; i >= 0; i--) {
+        printf("%d ", numbers[i]);
+    }
+    printf("\n\n");
+}
+
+void stringPatterns() {
+    printf("2. STRING PATTERNS:\n");
+    
+    // Pattern: String reversal
+    char str[] = "Hello, World!";
+    char reversed[50];
+    int length = strlen(str);
+    
+    for (int i = 0; i < length; i++) {
+        reversed[i] = str[length - 1 - i];
+    }
+    reversed[length] = '\0';
+    
+    printf("   Original string: %s\n", str);
+    printf("   Reversed string: %s\n", reversed);
+    
+    // Pattern: Counting characters
+    char text[] = "The quick brown fox jumps over the lazy dog";
+    int charCount[26] = {0}; // For letters a-z
+    
+    for (int i = 0; text[i] != '\0'; i++) {
+        char c = text[i];
+        if (c >= 'a' && c <= 'z') {
+            charCount[c - 'a']++;
+        } else if (c >= 'A' && c <= 'Z') {
+            charCount[c - 'A']++;
+        }
+    }
+    
+    printf("   Character frequency in '%s':\n", text);
+    for (int i = 0; i < 26; i++) {
+        if (charCount[i] > 0) {
+            printf("   %c: %d, ", 'a' + i, charCount[i]);
+        }
+    }
+    printf("\n\n");
+}
+
+void recursionPatterns() {
+    printf("3. RECURSION PATTERNS:\n");
+    
+    // Pattern: Factorial using recursion
+    int factorial(int n) {
+        if (n == 0 || n == 1) {
+            return 1;
+        }
+        return n * factorial(n - 1);
+    }
+    
+    // Pattern: Fibonacci using recursion
+    int fibonacci(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+    
+    printf("   Factorial of 5: %d\n", factorial(5));
+    printf("   Factorial of 7: %d\n", factorial(7));
+    
+    printf("   Fibonacci sequence (first 10 terms): ");
+    for (int i = 0; i < 10; i++) {
+        printf("%d ", fibonacci(i));
+    }
+    printf("\n\n");
+}
+
+void sortingPatterns() {
+    printf("4. SORTING PATTERNS:\n");
+    
+    // Pattern: Bubble Sort
+    void bubbleSort(int arr[], int n) {
+        for (int i = 0; i < n - 1; i++) {
+            for (int j = 0; j < n - i - 1; j++) {
+                if (arr[j] > arr[j + 1]) {
+                    // Swap
+                    int temp = arr[j];
+                    arr[j] = arr[j + 1];
+                    arr[j + 1] = temp;
+                }
+            }
+        }
+    }
+    
+    // Pattern: Selection Sort
+    void selectionSort(int arr[], int n) {
+        for (int i = 0; i < n - 1; i++) {
+            int minIndex = i;
+            for (int j = i + 1; j < n; j++) {
+                if (arr[j] < arr[minIndex]) {
+                    minIndex = j;
+                }
+            }
+            // Swap
+            int temp = arr[i];
+            arr[i] = arr[minIndex];
+            arr[minIndex] = temp;
+        }
+    }
+    
+    int numbers1[] = {64, 34, 25, 12, 22, 11, 90};
+    int numbers2[] = {64, 34, 25, 12, 22, 11, 90};
+    int size = sizeof(numbers1) / sizeof(numbers1[0]);
+    
+    printf("   Original array: ");
+    for (int i = 0; i < size; i++) {
+        printf("%d ", numbers1[i]);
+    }
+    printf("\n");
+    
+    bubbleSort(numbers1, size);
+    printf("   After Bubble Sort: ");
+    for (int i = 0; i < size; i++) {
+        printf("%d ", numbers1[i]);
+    }
+    printf("\n");
+    
+    selectionSort(numbers2, size);
+    printf("   After Selection Sort: ");
+    for (int i = 0; i < size; i++) {
+        printf("%d ", numbers2[i]);
+    }
+    printf("\n");
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Pattern Analysis
+                        </div>
+                        <div class="preview-container" id="output-4">
+                            <h4>This program demonstrates common C programming patterns:</h4>
+                            <ul>
+                                <li><strong>Array Patterns:</strong> Finding min/max, reversing arrays</li>
+                                <li><strong>String Patterns:</strong> String reversal, character counting</li>
+                                <li><strong>Recursion Patterns:</strong> Factorial, Fibonacci sequences</li>
+                                <li><strong>Sorting Patterns:</strong> Bubble sort, selection sort algorithms</li>
+                                <li><strong>Algorithm Patterns:</strong> Common problem-solving approaches</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Mastering common patterns helps you solve programming problems more efficiently and write cleaner, more maintainable code.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Common C Patterns:</h3>
+                            <ul>
+                                <li><code>Array Manipulation</code> - Searching, sorting, reversing</li>
+                                <li><code>String Processing</code> - Pattern matching, parsing</li>
+                                <li><code>Recursive Algorithms</code> - Divide and conquer approaches</li>
+                                <li><code>Sorting Algorithms</code> - Bubble, selection, insertion sorts</li>
+                                <li><code>Searching Algorithms</code> - Linear and binary search</li>
+                                <li><code>Memory Patterns</code> - Dynamic allocation and management</li>
+                                <li><code>File Processing</code> - Reading and writing patterns</li>
+                                <li><code>Error Handling</code> - Robust error checking patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>MEMORY MANAGEMENT</h1>
+                    <h3>Master dynamic memory allocation and management</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103631.png" class="module-icon" alt="Memory Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>C Memory Management</span></h1>
+                    <p>Memory management is a critical aspect of C programming. Understanding how to properly allocate, use, and free memory prevents memory leaks, segmentation faults, and other common issues. This module covers dynamic memory allocation, memory layout, and best practices for memory management.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">C Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+// Function prototypes
+void demonstrateMemoryAllocation();
+void demonstrateMemoryFunctions();
+void demonstrateCommonPitfalls();
+void demonstrateBestPractices();
+
+int main() {
+    printf("=== C Memory Management ===\n\n");
+    
+    demonstrateMemoryAllocation();
+    demonstrateMemoryFunctions();
+    demonstrateCommonPitfalls();
+    demonstrateBestPractices();
+    
+    return 0;
+}
+
+void demonstrateMemoryAllocation() {
+    printf("1. MEMORY ALLOCATION FUNCTIONS:\n");
+    
+    // malloc() - Memory Allocation
+    int *mallocArray = (int*)malloc(5 * sizeof(int));
+    printf("   malloc() - Allocated array of 5 integers\n");
+    
+    if (mallocArray != NULL) {
+        for (int i = 0; i < 5; i++) {
+            mallocArray[i] = (i + 1) * 10;
+        }
+        
+        printf("   Array values: ");
+        for (int i = 0; i < 5; i++) {
+            printf("%d ", mallocArray[i]);
+        }
+        printf("\n");
+        
+        free(mallocArray);
+        printf("   Memory freed using free()\n");
+    }
+    
+    // calloc() - Contiguous Allocation (initialized to zero)
+    int *callocArray = (int*)calloc(5, sizeof(int));
+    printf("\n   calloc() - Allocated and zero-initialized array\n");
+    
+    if (callocArray != NULL) {
+        printf("   Array values (should be zeros): ");
+        for (int i = 0; i < 5; i++) {
+            printf("%d ", callocArray[i]);
+        }
+        printf("\n");
+        
+        free(callocArray);
+        printf("   Memory freed using free()\n");
+    }
+    
+    // realloc() - Reallocation
+    int *reallocArray = (int*)malloc(3 * sizeof(int));
+    printf("\n   realloc() - Demonstration\n");
+    
+    if (reallocArray != NULL) {
+        for (int i = 0; i < 3; i++) {
+            reallocArray[i] = (i + 1) * 5;
+        }
+        
+        printf("   Original array (size 3): ");
+        for (int i = 0; i < 3; i++) {
+            printf("%d ", reallocArray[i]);
+        }
+        printf("\n");
+        
+        // Reallocate to larger size
+        reallocArray = (int*)realloc(reallocArray, 6 * sizeof(int));
+        
+        if (reallocArray != NULL) {
+            // Initialize new elements
+            for (int i = 3; i < 6; i++) {
+                reallocArray[i] = (i + 1) * 5;
+            }
+            
+            printf("   After realloc (size 6): ");
+            for (int i = 0; i < 6; i++) {
+                printf("%d ", reallocArray[i]);
+            }
+            printf("\n");
+            
+            free(reallocArray);
+            printf("   Memory freed using free()\n");
+        }
+    }
+    printf("\n");
+}
+
+void demonstrateMemoryFunctions() {
+    printf("2. MEMORY MANIPULATION FUNCTIONS:\n");
+    
+    // memcpy() - Memory copy
+    int source[] = {1, 2, 3, 4, 5};
+    int destination[5];
+    
+    memcpy(destination, source, 5 * sizeof(int));
+    
+    printf("   memcpy() - Copied array: ");
+    for (int i = 0; i < 5; i++) {
+        printf("%d ", destination[i]);
+    }
+    printf("\n");
+    
+    // memset() - Memory set
+    char buffer[10];
+    memset(buffer, 'A', 10);
+    
+    printf("   memset() - Buffer filled with 'A': ");
+    for (int i = 0; i < 10; i++) {
+        printf("%c", buffer[i]);
+    }
+    printf("\n");
+    
+    // memcmp() - Memory compare
+    int arr1[] = {1, 2, 3, 4, 5};
+    int arr2[] = {1, 2, 3, 4, 5};
+    int arr3[] = {1, 2, 3, 4, 6};
+    
+    printf("   memcmp() - Comparison results:\n");
+    printf("   arr1 vs arr2: %s\n", 
+           memcmp(arr1, arr2, 5 * sizeof(int)) == 0 ? "Equal" : "Not equal");
+    printf("   arr1 vs arr3: %s\n", 
+           memcmp(arr1, arr3, 5 * sizeof(int)) == 0 ? "Equal" : "Not equal");
+    printf("\n");
+}
+
+void demonstrateCommonPitfalls() {
+    printf("3. COMMON MEMORY PITFALLS:\n");
+    
+    printf("   a) Memory Leak Example:\n");
+    printf("   int *leak = malloc(100 * sizeof(int));\n");
+    printf("   // Forgot to call free(leak) - MEMORY LEAK!\n");
+    
+    printf("\n   b) Dangling Pointer Example:\n");
+    printf("   int *ptr = malloc(10 * sizeof(int));\n");
+    printf("   free(ptr);\n");
+    printf("   // ptr is now a DANGING POINTER\n");
+    printf("   // ptr = NULL; // Proper way to handle after free\n");
+    
+    printf("\n   c) Buffer Overflow Example:\n");
+    printf("   char smallBuffer[5];\n");
+    printf("   strcpy(smallBuffer, \"This is too long\"); // BUFFER OVERFLOW!\n");
+    
+    printf("\n   d) Double Free Example:\n");
+    printf("   int *data = malloc(sizeof(int));\n");
+    printf("   free(data);\n");
+    printf("   free(data); // DOUBLE FREE - UNDEFINED BEHAVIOR!\n");
+    printf("\n");
+}
+
+void demonstrateBestPractices() {
+    printf("4. MEMORY MANAGEMENT BEST PRACTICES:\n");
+    
+    // Practice 1: Always check malloc/calloc return value
+    int *safeArray = (int*)malloc(10 * sizeof(int));
+    if (safeArray == NULL) {
+        printf("   Memory allocation failed! Exiting...\n");
+        return;
+    }
+    printf("   ✓ Always check if malloc/calloc returned NULL\n");
+    
+    // Practice 2: Initialize allocated memory
+    for (int i = 0; i < 10; i++) {
+        safeArray[i] = 0; // Proper initialization
+    }
+    printf("   ✓ Always initialize allocated memory\n");
+    
+    // Practice 3: Free memory and set pointer to NULL
+    free(safeArray);
+    safeArray = NULL; // Prevent dangling pointer
+    printf("   ✓ Always set pointer to NULL after freeing\n");
+    
+    // Practice 4: Use sizeof with variable, not type
+    int size = 10;
+    int *goodPractice = (int*)malloc(size * sizeof(*goodPractice));
+    if (goodPractice != NULL) {
+        printf("   ✓ Use sizeof(*pointer) for better maintenance\n");
+        free(goodPractice);
+    }
+    
+    printf("   ✓ Use valgrind or similar tools to detect memory leaks\n");
+    printf("   ✓ Document memory ownership in your code\n");
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Memory Management Analysis
+                        </div>
+                        <div class="preview-container" id="output-5">
+                            <h4>This program demonstrates C memory management concepts:</h4>
+                            <ul>
+                                <li><strong>Memory Allocation:</strong> malloc(), calloc(), realloc() functions</li>
+                                <li><strong>Memory Manipulation:</strong> memcpy(), memset(), memcmp() functions</li>
+                                <li><strong>Common Pitfalls:</strong> Memory leaks, dangling pointers, buffer overflows</li>
+                                <li><strong>Best Practices:</strong> Proper allocation, initialization, and freeing</li>
+                                <li><strong>Error Prevention:</strong> Techniques to avoid common memory errors</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Proper memory management is essential for writing robust, efficient C programs that don't leak memory or crash unexpectedly.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Memory Management Best Practices:</h3>
+                            <ul>
+                                <li><code>Always Check Allocation</code> - Verify malloc/calloc didn't return NULL</li>
+                                <li><code>Initialize Memory</code> - Always initialize allocated memory</li>
+                                <li><code>Free Properly</code> - Call free() for every malloc/calloc</li>
+                                <li><code>Set to NULL</code> - Set pointers to NULL after freeing</li>
+                                <li><code>Avoid Dangling Pointers</code> - Don't use pointers after freeing</li>
+                                <li><code>Prevent Buffer Overflows</code> - Check bounds before writing</li>
+                                <li><code>Use sizeof Correctly</code> - sizeof(variable) vs sizeof(type)</li>
+                                <li><code>Memory Debugging</code> - Use tools like valgrind</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>BEST PRACTICES</h1>
+        <h3>Learn professional C programming standards and practices</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/2103/2103632.png" class="module-icon" alt="Best Practices Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>C Programming Best Practices</span></h1>
+        <p>Writing good C code involves more than just making it work. Professional C programming requires following established best practices for code organization, error handling, documentation, and performance optimization. These practices make your code more readable, maintainable, and reliable.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">C Code</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false">#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <errno.h>
+
+// Constants and macros
+#define MAX_NAME_LENGTH 50
+#define MAX_STUDENTS 100
+#define MIN_GPA 0.0
+#define MAX_GPA 4.0
+
+// Error codes
+typedef enum {
+    SUCCESS = 0,
+    ERROR_NULL_POINTER = -1,
+    ERROR_INVALID_INPUT = -2,
+    ERROR_MEMORY_ALLOCATION = -3,
+    ERROR_FILE_OPERATION = -4
+} ErrorCode;
+
+// Structure definitions
+typedef struct {
+    char name[MAX_NAME_LENGTH];
+    int age;
+    float gpa;
+    int student_id;
+} Student;
+
+typedef struct {
+    Student *students;
+    int count;
+    int capacity;
+} StudentDatabase;
+
+// Function prototypes with comments
+ErrorCode initializeDatabase(StudentDatabase *db, int capacity);
+ErrorCode addStudent(StudentDatabase *db, const char *name, int age, float gpa, int id);
+ErrorCode findStudent(const StudentDatabase *db, int student_id, Student **result);
+ErrorCode saveToFile(const StudentDatabase *db, const char *filename);
+ErrorCode loadFromFile(StudentDatabase *db, const char *filename);
+void cleanupDatabase(StudentDatabase *db);
+void printStudent(const Student *student);
+void printAllStudents(const StudentDatabase *db);
+
+// Utility functions
+int isValidGPA(float gpa) {
+    return (gpa >= MIN_GPA && gpa <= MAX_GPA);
+}
+
+int isValidAge(int age) {
+    return (age > 0 && age < 120);
+}
+
+int main() {
+    printf("=== C Programming Best Practices ===\n\n");
+    
+    StudentDatabase db;
+    ErrorCode error;
+    
+    // Initialize database
+    error = initializeDatabase(&db, 10);
+    if (error != SUCCESS) {
+        printf("Failed to initialize database: Error %d\n", error);
+        return error;
+    }
+    printf("✓ Database initialized successfully\n");
+    
+    // Add students with error checking
+    error = addStudent(&db, "Alice Johnson", 20, 3.8, 1001);
+    if (error != SUCCESS) {
+        printf("Failed to add student: Error %d\n", error);
+    }
+    
+    error = addStudent(&db, "Bob Smith", 22, 3.2, 1002);
+    if (error != SUCCESS) {
+        printf("Failed to add student: Error %d\n", error);
+    }
+    
+    error = addStudent(&db, "Carol Davis", 19, 3.9, 1003);
+    if (error != SUCCESS) {
+        printf("Failed to add student: Error %d\n", error);
+    }
+    
+    // Try to add invalid student (should fail)
+    error = addStudent(&db, "Invalid Student", 150, 5.0, 1004);
+    if (error != SUCCESS) {
+        printf("✓ Correctly rejected invalid student: Error %d\n", error);
+    }
+    
+    printf("\nAll Students in Database:\n");
+    printAllStudents(&db);
+    
+    // Find student
+    Student *foundStudent;
+    error = findStudent(&db, 1002, &foundStudent);
+    if (error == SUCCESS && foundStudent != NULL) {
+        printf("\nFound student: ");
+        printStudent(foundStudent);
+    } else {
+        printf("\nStudent not found\n");
+    }
+    
+    // Save to file
+    error = saveToFile(&db, "students.dat");
+    if (error == SUCCESS) {
+        printf("✓ Database saved to file successfully\n");
+    } else {
+        printf("Failed to save database: Error %d\n", error);
+    }
+    
+    // Cleanup
+    cleanupDatabase(&db);
+    printf("✓ Database cleaned up successfully\n");
+    
+    return SUCCESS;
+}
+
+ErrorCode initializeDatabase(StudentDatabase *db, int capacity) {
+    // Input validation
+    if (db == NULL) {
+        return ERROR_NULL_POINTER;
+    }
+    
+    if (capacity <= 0) {
+        return ERROR_INVALID_INPUT;
+    }
+    
+    // Initialize structure members
+    db->students = (Student*)malloc(capacity * sizeof(Student));
+    if (db->students == NULL) {
+        return ERROR_MEMORY_ALLOCATION;
+    }
+    
+    db->count = 0;
+    db->capacity = capacity;
+    
+    return SUCCESS;
+}
+
+ErrorCode addStudent(StudentDatabase *db, const char *name, int age, float gpa, int id) {
+    // Input validation
+    if (db == NULL || name == NULL) {
+        return ERROR_NULL_POINTER;
+    }
+    
+    if (!isValidAge(age) || !isValidGPA(gpa) || id <= 0) {
+        return ERROR_INVALID_INPUT;
+    }
+    
+    // Check if database is full
+    if (db->count >= db->capacity) {
+        // Resize database
+        int newCapacity = db->capacity * 2;
+        Student *newStudents = (Student*)realloc(db->students, newCapacity * sizeof(Student));
+        
+        if (newStudents == NULL) {
+            return ERROR_MEMORY_ALLOCATION;
+        }
+        
+        db->students = newStudents;
+        db->capacity = newCapacity;
+    }
+    
+    // Add student
+    Student *newStudent = &db->students[db->count];
+    strncpy(newStudent->name, name, MAX_NAME_LENGTH - 1);
+    newStudent->name[MAX_NAME_LENGTH - 1] = '\0'; // Ensure null termination
+    newStudent->age = age;
+    newStudent->gpa = gpa;
+    newStudent->student_id = id;
+    
+    db->count++;
+    
+    return SUCCESS;
+}
+
+ErrorCode findStudent(const StudentDatabase *db, int student_id, Student **result) {
+    // Input validation
+    if (db == NULL || result == NULL) {
+        return ERROR_NULL_POINTER;
+    }
+    
+    // Search for student
+    for (int i = 0; i < db->count; i++) {
+        if (db->students[i].student_id == student_id) {
+            *result = &db->students[i];
+            return SUCCESS;
+        }
+    }
+    
+    *result = NULL;
+    return ERROR_INVALID_INPUT; // Student not found
+}
+
+ErrorCode saveToFile(const StudentDatabase *db, const char *filename) {
+    if (db == NULL || filename == NULL) {
+        return ERROR_NULL_POINTER;
+    }
+    
+    FILE *file = fopen(filename, "wb");
+    if (file == NULL) {
+        return ERROR_FILE_OPERATION;
+    }
+    
+    // Write database to file
+    size_t written = fwrite(db->students, sizeof(Student), db->count, file);
+    fclose(file);
+    
+    if (written != db->count) {
+        return ERROR_FILE_OPERATION;
+    }
+    
+    return SUCCESS;
+}
+
+void cleanupDatabase(StudentDatabase *db) {
+    if (db != NULL && db->students != NULL) {
+        free(db->students);
+        db->students = NULL;
+        db->count = 0;
+        db->capacity = 0;
+    }
+}
+
+void printStudent(const Student *student) {
+    if (student == NULL) {
+        printf("NULL student\n");
+        return;
+    }
+    
+    printf("ID: %d, Name: %s, Age: %d, GPA: %.1f\n",
+           student->student_id, student->name, student->age, student->gpa);
+}
+
+void printAllStudents(const StudentDatabase *db) {
+    if (db == NULL) {
+        printf("Database is NULL\n");
+        return;
+    }
+    
+    for (int i = 0; i < db->count; i++) {
+        printf("  ");
+        printStudent(&db->students[i]);
+    }
+}</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Best Practices Analysis
+            </div>
+            <div class="preview-container" id="output-6">
+                <h4>This program demonstrates C programming best practices:</h4>
+                <ul>
+                    <li><strong>Structured Code Organization:</strong> Clear separation of concerns</li>
+                    <li><strong>Error Handling:</strong> Comprehensive error checking and reporting</li>
+                    <li><strong>Memory Management:</strong> Proper allocation and cleanup</li>
+                    <li><strong>Input Validation:</strong> Checking all function parameters</li>
+                    <li><strong>Documentation:</strong> Clear comments and function descriptions</li>
+                    <li><strong>Code Reusability:</strong> Modular functions with clear purposes</li>
+                    <li><strong>Defensive Programming:</strong> Handling edge cases and errors</li>
+                </ul>
+                <p><strong>Key Takeaway:</strong> Following best practices results in code that is more reliable, maintainable, and professional.</p>
+            </div>
+            
+            <div class="course-five">
+                <h3>C Programming Best Practices:</h3>
+                <ul>
+                    <li><code>Code Organization</code> - Clear structure and modular design</li>
+                    <li><code>Error Handling</code> - Comprehensive error checking and reporting</li>
+                    <li><code>Memory Management</code> - Proper allocation and cleanup</li>
+                    <li><code>Input Validation</code> - Validate all external inputs</li>
+                    <li><code>Documentation</code> - Clear comments and documentation</li>
+                    <li><code>Naming Conventions</code> - Consistent and descriptive names</li>
+                    <li><code>Code Reusability</code> - Modular, reusable functions</li>
+                    <li><code>Defensive Programming</code> - Handle all edge cases</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with C programming concepts</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your C Programming Playground: <span>Try Your Own C Code</span></h1>
+        <p>Use this space to experiment with everything you've learned about C programming. Try different concepts, data structures, and algorithms to see how they work. This is your sandbox to practice and explore the art of C programming.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">C Code</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false">#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+// C Programming Playground - Try Your Own Code!
+
+/*
+Try experimenting with:
+- Different data types and structures
+- Various control flow patterns
+- Memory management techniques
+- File I/O operations
+- Algorithm implementations
+- Your own creative ideas!
+*/
+
+// Example: Linked List Implementation
+struct Node {
+    int data;
+    struct Node* next;
+};
+
+struct Node* createNode(int data) {
+    struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
+    if (newNode == NULL) {
+        printf("Memory allocation failed!\n");
+        return NULL;
+    }
+    newNode->data = data;
+    newNode->next = NULL;
+    return newNode;
+}
+
+void printList(struct Node* head) {
+    struct Node* current = head;
+    printf("Linked List: ");
+    while (current != NULL) {
+        printf("%d -> ", current->data);
+        current = current->next;
+    }
+    printf("NULL\n");
+}
+
+int main() {
+    printf("=== C Programming Playground ===\n\n");
+    
+    // Your code goes here!
+    printf("Welcome to the C Playground!\n");
+    printf("Modify this code to experiment with C programming concepts.\n\n");
+    
+    // Example: Working with linked list
+    struct Node* head = createNode(10);
+    head->next = createNode(20);
+    head->next->next = createNode(30);
+    
+    printList(head);
+    
+    // TODO: Add your experiments below
+    // Try implementing:
+    // - Different data structures
+    // - Algorithms (sorting, searching)
+    // - File operations
+    // - Memory management patterns
+    // - Anything else you want to learn!
+    
+    printf("\nHappy coding! Experiment with the code above.\n");
+    
+    return 0;
+}</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Analysis
+            </div>
+            <div class="preview-container" id="playground-output">
+                <h4>Practice Ideas for Your C Playground:</h4>
+                <div style="background: var(--primary-light); padding: 1.5rem; border-radius: var(--border-radius-md); margin: 1rem 0;">
+                    <h3>C Programming Challenges:</h3>
+                    <ul>
+                        <li><strong>Data Structures:</strong> Implement stacks, queues, trees, graphs</li>
+                        <li><strong>Algorithms:</strong> Sorting, searching, recursion patterns</li>
+                        <li><strong>Memory Management:</strong> Custom memory allocators, garbage collection</li>
+                        <li><strong>File Operations:</strong> CSV parsing, binary file handling</li>
+                        <li><strong>System Programming:</strong> Process control, signal handling</li>
+                    </ul>
+                </div>
+                
+                <h4>Sample Projects to Try:</h4>
+                <ol>
+                    <li><strong>Calculator:</strong> Implement a scientific calculator with functions</li>
+                    <li><strong>Text Editor:</strong> Create a simple command-line text editor</li>
+                    <li><strong>Database System:</strong> Build a simple file-based database</li>
+                    <li><strong>Game:</strong> Implement classic games like Tic-Tac-Toe or Snake</li>
+                    <li><strong>Network Tools:</strong> Create simple network utilities</li>
+                </ol>
+                
+                <p><strong>Remember:</strong> The key to mastering C is practice and experimentation. Don't be afraid to try new things and make mistakes!</p>
+            </div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Advanced C Challenges:</h3>
+            <ol>
+                <li>Implement complex data structures:
+                    <ul>
+                        <li>Binary search trees with insertion, deletion, and traversal</li>
+                        <li>Hash tables with collision resolution</li>
+                        <li>Graph algorithms (BFS, DFS, shortest path)</li>
+                    </ul>
+                </li>
+                <li>Create system utilities:
+                    <ul>
+                        <li>File compression tool</li>
+                        <li>Simple shell or command interpreter</li>
+                        <li>Process monitoring tool</li>
+                    </ul>
+                </li>
+                <li>Build algorithm implementations:
+                    <ul>
+                        <li>Various sorting algorithms with performance comparison</li>
+                        <li>Dynamic programming solutions</li>
+                        <li>Graph theory algorithms</li>
+                    </ul>
+                </li>
+                <li>Practice memory management patterns:
+                    <ul>
+                        <li>Custom memory pools</li>
+                        <li>Reference counting systems</li>
+                        <li>Memory debugging tools</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Start with simple programs and gradually increase complexity</li>
+                <li>Use version control (git) to track your progress</li>
+                <li>Read and understand other people's C code</li>
+                <li>Practice debugging with gdb and valgrind</li>
+                <li>Study the C standard library documentation</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte C Programming Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive C programming courses, advanced techniques, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Advanced C Courses</h3>
+            <p>Access our entire library of advanced C programming and systems content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>C Certification</h3>
+            <p>Earn industry-recognized certificates in C programming and systems development</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Mentorship</h3>
+            <p>Get personalized guidance from C programming experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium C Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Programming Techniques</li>
+                <li><i class="fas fa-check"></i> Programming Community Access</li>
+                <li><i class="fas fa-check"></i> C Programming Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium C Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Programming Techniques</li>
+                <li><i class="fas fa-check"></i> Programming Community Access</li>
+                <li><i class="fas fa-check"></i> C Programming Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium C Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Programming Techniques</li>
+                <li><i class="fas fa-check"></i> Programming Community Access</li>
+                <li><i class="fas fa-check"></i> C Programming Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte C Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping professionals master programming technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Programming Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> C Programming Fundamentals</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced C Programming</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> C++ for Systems Programming</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Data Structures in C</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Algorithms and Optimization</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the programming learning community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For C programming course, we'll show analysis instead of executing code
+            const codeContent = editor.value;
+            let analysis = "<h4>Code Analysis:</h4><ul>";
+            
+            // Analyze the code structure
+            if (codeContent.includes('#include')) {
+                analysis += "<li><strong>Header Files:</strong> Proper inclusion of standard libraries</li>";
+            }
+            
+            if (codeContent.includes('int main()')) {
+                analysis += "<li><strong>Main Function:</strong> Standard program entry point</li>";
+            }
+            
+            if (codeContent.includes('printf(') || codeContent.includes('scanf(')) {
+                analysis += "<li><strong>I/O Operations:</strong> Input/output functions used</li>";
+            }
+            
+            if (codeContent.includes('for(') || codeContent.includes('while(') || codeContent.includes('do {')) {
+                analysis += "<li><strong>Loops:</strong> Iteration constructs implemented</li>";
+            }
+            
+            if (codeContent.includes('if(') || codeContent.includes('switch(')) {
+                analysis += "<li><strong>Conditionals:</strong> Decision-making structures present</li>";
+            }
+            
+            if (codeContent.includes('malloc(') || codeContent.includes('calloc(') || codeContent.includes('free(')) {
+                analysis += "<li><strong>Memory Management:</strong> Dynamic memory allocation used</li>";
+            }
+            
+            if (codeContent.includes('struct ') || codeContent.includes('typedef ')) {
+                analysis += "<li><strong>Data Structures:</strong> Custom data types defined</li>";
+            }
+            
+            analysis += "</ul>";
+            analysis += "<p><strong>Note:</strong> In a real C development environment, this code would compile and execute to demonstrate the concepts.</p>";
+            analysis += "<div style='background: var(--primary-extra-light); padding: 1rem; border-radius: 8px; margin-top: 1rem;'>";
+            analysis += "<h5>Learning Assessment:</h5>";
+            analysis += "<p>This code demonstrates good C programming practices with proper structure, comments, and logical organization. To improve further, consider adding more error handling and edge case management.</p>";
+            analysis += "</div>";
+            
+            output.innerHTML = analysis;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Web Development | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free django course.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Django Web Development Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-code django-icon"></i> Django Fundamentals
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-database models-icon"></i> Django Models
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-eye views-icon"></i> Django Views & URLs
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-file-alt templates-icon"></i> Django Templates
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-user-shield auth-icon"></i> Authentication & Admin
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-plug rest-icon"></i> REST APIs & Deployment
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code django-icon"></i> Django
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line"></i> Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-paint-brush"></i> Frontend
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Backend
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-code django-icon"></i>
+            <span>Module 1: Django Fundamentals</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-database models-icon"></i>
+            <span>Module 2: Django Models</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-eye views-icon"></i>
+            <span>Module 3: Views & URLs</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-file-alt templates-icon"></i>
+            <span>Module 4: Django Templates</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-user-shield auth-icon"></i>
+            <span>Module 5: Authentication & Admin</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-plug rest-icon"></i>
+            <span>Module 6: REST APIs & Deployment</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DJANGO FUNDAMENTALS</h1>
+                    <h3>Learn the core concepts of Django web framework</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968933.png" class="module-icon" alt="Django Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Django Fundamentals</span></h1>
+                    <p>Django is a high-level Python web framework that enables rapid development of secure and maintainable websites. Built by experienced developers, Django takes care of much of the hassle of web development, so you can focus on writing your app without needing to reinvent the wheel.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false"># Django Project Setup
+# First, install Django (run in terminal):
+# pip install django
+
+# Create a new Django project:
+# django-admin startproject myproject
+
+# Navigate to project directory:
+# cd myproject
+
+# Create a new app:
+# python manage.py startapp myapp
+
+# Basic project structure:
+# myproject/
+# ├── manage.py
+# ├── myproject/
+# │   ├── __init__.py
+# │   ├── settings.py
+# │   ├── urls.py
+# │   └── wsgi.py
+# └── myapp/
+#     ├── __init__.py
+#     ├── admin.py
+#     ├── apps.py
+#     ├── models.py
+#     ├── tests.py
+#     ├── views.py
+#     └── urls.py
+
+# Sample settings.py configuration
+"""
+Django settings for myproject project.
+
+Generated by 'django-admin startproject' using Django 4.2.
+
+For more information on this file, see
+https://docs.djangoproject.com/en/4.2/topics/settings/
+
+For the full list of settings and their values, see
+https://docs.djangoproject.com/en/4.2/ref/settings/
+"""
+
+import os
+from pathlib import Path
+
+# Build paths inside the project like this: BASE_DIR / 'subdir'.
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# SECURITY WARNING: keep the secret key used in production secret!
+SECRET_KEY = 'your-secret-key-here'
+
+# SECURITY WARNING: don't run with debug turned on in production!
+DEBUG = True
+
+ALLOWED_HOSTS = []
+
+# Application definition
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'myapp',  # Your custom app
+]
+
+MIDDLEWARE = [
+    'django.middleware.security.SecurityMiddleware',
+    'django.contrib.sessions.middleware.SessionMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    'django.middleware.csrf.CsrfViewMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'django.contrib.messages.middleware.MessageMiddleware',
+    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+]
+
+ROOT_URLCONF = 'myproject.urls'
+
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'DIRS': [BASE_DIR / 'templates'],
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+
+WSGI_APPLICATION = 'myproject.wsgi.application'
+
+# Database
+# https://docs.djangoproject.com/en/4.2/ref/settings/#databases
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
+
+# Password validation
+# https://docs.djangoproject.com/en/4.2/ref/settings/#auth-password-validators
+AUTH_PASSWORD_VALIDATORS = [
+    {
+        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',
+    },
+    {
+        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',
+    },
+    {
+        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',
+    },
+    {
+        'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator',
+    },
+]
+
+# Internationalization
+# https://docs.djangoproject.com/en/4.2/topics/i18n/
+LANGUAGE_CODE = 'en-us'
+TIME_ZONE = 'UTC'
+USE_I18N = True
+USE_TZ = True
+
+# Static files (CSS, JavaScript, Images)
+# https://docs.djangoproject.com/en/4.2/howto/static-files/
+STATIC_URL = 'static/'
+STATICFILES_DIRS = [BASE_DIR / 'static']
+
+# Default primary key field type
+# https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# Run the development server:
+# python manage.py runserver</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Analysis
+                        </div>
+                        <div class="preview-container" id="output-1">
+                            <h4>This Django setup demonstrates:</h4>
+                            <ul>
+                                <li><strong>Project Structure:</strong> Django follows MVT (Model-View-Template) architecture</li>
+                                <li><strong>Settings Configuration:</strong> Central configuration for the entire project</li>
+                                <li><strong>Apps:</strong> Django projects are composed of reusable applications</li>
+                                <li><strong>Database Setup:</strong> Default SQLite configuration for development</li>
+                                <li><strong>Security Features:</strong> Built-in password validation and security middleware</li>
+                                <li><strong>Static Files:</strong> Configuration for CSS, JavaScript, and images</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django provides a robust foundation with sensible defaults, allowing developers to focus on application logic rather than configuration.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Django Concepts:</h3>
+                            <ul>
+                                <li><code>MVT Pattern</code> - Model-View-Template architecture</li>
+                                <li><code>Projects vs Apps</code> - Projects contain multiple apps</li>
+                                <li><code>URL Routing</code> - Clean URL patterns with regex support</li>
+                                <li><code>ORM</code> - Database abstraction layer</li>
+                                <li><code>Admin Interface</code> - Automatic admin interface</li>
+                                <li><code>Middleware</code> - Request/response processing hooks</li>
+                                <li><code>Security</code> - Built-in protection against common vulnerabilities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DJANGO MODELS</h1>
+                    <h3>Master Django's Object-Relational Mapping system</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2306/2306012.png" class="module-icon" alt="Models Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Django Models and Database</span></h1>
+                    <p>Django's Object-Relational Mapping (ORM) system allows you to interact with your database using Python code instead of SQL. Models define the structure of your database tables, and Django automatically generates the database schema from your model definitions.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false"># Django Models Example
+# In your app's models.py file
+
+from django.db import models
+from django.contrib.auth.models import User
+from django.urls import reverse
+from django.utils import timezone
+
+# Category model
+class Category(models.Model):
+    name = models.CharField(max_length=100)
+    description = models.TextField(blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    
+    class Meta:
+        verbose_name_plural = "Categories"
+        ordering = ['name']
+    
+    def __str__(self):
+        return self.name
+
+# Post model with various field types
+class Post(models.Model):
+    # Choice field for post status
+    STATUS_CHOICES = [
+        ('draft', 'Draft'),
+        ('published', 'Published'),
+        ('archived', 'Archived'),
+    ]
+    
+    title = models.CharField(max_length=200)
+    slug = models.SlugField(unique=True, max_length=200)
+    content = models.TextField()
+    excerpt = models.TextField(max_length=300, blank=True)
+    
+    # Foreign Key relationship to User model
+    author = models.ForeignKey(
+        User, 
+        on_delete=models.CASCADE,
+        related_name='blog_posts'
+    )
+    
+    # Many-to-Many relationship with Category
+    categories = models.ManyToManyField(Category, related_name='posts')
+    
+    # Status field with choices
+    status = models.CharField(
+        max_length=10,
+        choices=STATUS_CHOICES,
+        default='draft'
+    )
+    
+    # Date fields
+    published_date = models.DateTimeField(null=True, blank=True)
+    created_date = models.DateTimeField(auto_now_add=True)
+    updated_date = models.DateTimeField(auto_now=True)
+    
+    # Image field
+    featured_image = models.ImageField(
+        upload_to='blog/images/',
+        null=True,
+        blank=True
+    )
+    
+    class Meta:
+        ordering = ['-published_date']
+        indexes = [
+            models.Index(fields=['-published_date']),
+        ]
+    
+    def __str__(self):
+        return self.title
+    
+    def get_absolute_url(self):
+        return reverse('post_detail', args=[self.slug])
+    
+    def save(self, *args, **kwargs):
+        if self.status == 'published' and not self.published_date:
+            self.published_date = timezone.now()
+        super().save(*args, **kwargs)
+
+# Comment model with custom methods
+class Comment(models.Model):
+    post = models.ForeignKey(
+        Post,
+        on_delete=models.CASCADE,
+        related_name='comments'
+    )
+    author = models.CharField(max_length=100)
+    email = models.EmailField()
+    content = models.TextField()
+    created_date = models.DateTimeField(auto_now_add=True)
+    approved = models.BooleanField(default=False)
+    
+    class Meta:
+        ordering = ['created_date']
+    
+    def __str__(self):
+        return f'Comment by {self.author} on {self.post.title}'
+    
+    def approve(self):
+        self.approved = True
+        self.save()
+
+# Using the models in views or shell
+"""
+# Create and save objects
+category = Category(name="Technology", description="Tech-related posts")
+category.save()
+
+# Or use create() method
+post = Post.objects.create(
+    title="My First Post",
+    slug="my-first-post",
+    content="This is the content of my first post.",
+    author=user_instance,  # Assuming you have a user instance
+    status="published"
+)
+
+# Add categories to post (many-to-many)
+post.categories.add(category)
+
+# Query examples
+published_posts = Post.objects.filter(status='published')
+recent_posts = Post.objects.filter(
+    published_date__gte=timezone.now() - timezone.timedelta(days=7)
+)
+tech_posts = Post.objects.filter(categories__name='Technology')
+
+# Update objects
+post.title = "Updated Title"
+post.save()
+
+# Delete objects
+post.delete()
+"""</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Model Analysis
+                        </div>
+                        <div class="preview-container" id="output-2">
+                            <h4>This Django models example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Model Definition:</strong> Creating database tables as Python classes</li>
+                                <li><strong>Field Types:</strong> Various field types (CharField, TextField, DateTimeField, etc.)</li>
+                                <li><strong>Relationships:</strong> ForeignKey and ManyToManyField for table relationships</li>
+                                <li><strong>Model Methods:</strong> Custom methods like save() and get_absolute_url()</li>
+                                <li><strong>Meta Options:</strong> Database table configuration like ordering and indexes</li>
+                                <li><strong>Query API:</strong> Using Django's ORM to interact with the database</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django's ORM provides a Pythonic way to interact with databases, eliminating the need to write raw SQL while maintaining performance and flexibility.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Django Model Features:</h3>
+                            <ul>
+                                <li><code>Field Types</code> - Various data types with validation</li>
+                                <li><code>Relationships</code> - One-to-one, one-to-many, many-to-many</li>
+                                <li><code>Model Methods</code> - Custom business logic in models</li>
+                                <li><code>QuerySet API</code> - Powerful database query interface</li>
+                                <li><code>Migrations</code> - Version control for database schema</li>
+                                <li><code>Model Admin</code> - Automatic admin interface for models</li>
+                                <li><code>Validation</code> - Data validation at model level</li>
+                                <li><code>Signals</code> - Event-driven programming with models</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>VIEWS & URLS</h1>
+                    <h3>Handle requests and define URL patterns</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" class="module-icon" alt="Views Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Django Views and URL Configuration</span></h1>
+                    <p>Django views are Python functions or classes that receive web requests and return web responses. URL patterns map URLs to views, creating the routing system for your web application. Understanding views and URLs is crucial for building functional Django applications.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false"># Django Views and URLs Examples
+# In your app's views.py file
+
+from django.shortcuts import render, get_object_or_404, redirect
+from django.http import HttpResponse, JsonResponse, Http404
+from django.views import View
+from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
+from django.contrib.auth.mixins import LoginRequiredMixin
+from django.contrib import messages
+from django.urls import reverse_lazy
+from django.utils.decorators import method_decorator
+from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.http import require_http_methods
+from .models import Post, Category, Comment
+from .forms import PostForm, CommentForm
+
+# Function-based views
+def post_list(request):
+    """Display a list of published posts"""
+    posts = Post.objects.filter(status='published').order_by('-published_date')
+    categories = Category.objects.all()
+    
+    context = {
+        'posts': posts,
+        'categories': categories,
+        'page_title': 'Latest Posts'
+    }
+    return render(request, 'blog/post_list.html', context)
+
+def post_detail(request, slug):
+    """Display a single post with comments"""
+    post = get_object_or_404(Post, slug=slug, status='published')
+    comments = post.comments.filter(approved=True)
+    
+    # Handle comment submission
+    if request.method == 'POST':
+        comment_form = CommentForm(request.POST)
+        if comment_form.is_valid():
+            comment = comment_form.save(commit=False)
+            comment.post = post
+            comment.save()
+            messages.success(request, 'Your comment has been submitted for approval.')
+            return redirect('post_detail', slug=slug)
+    else:
+        comment_form = CommentForm()
+    
+    context = {
+        'post': post,
+        'comments': comments,
+        'comment_form': comment_form,
+    }
+    return render(request, 'blog/post_detail.html', context)
+
+# Class-based views
+class PostListView(ListView):
+    """Class-based view for post list"""
+    model = Post
+    template_name = 'blog/post_list.html'
+    context_object_name = 'posts'
+    paginate_by = 10
+    
+    def get_queryset(self):
+        return Post.objects.filter(status='published').order_by('-published_date')
+    
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['categories'] = Category.objects.all()
+        context['page_title'] = 'Latest Posts'
+        return context
+
+class PostDetailView(DetailView):
+    """Class-based view for post detail"""
+    model = Post
+    template_name = 'blog/post_detail.html'
+    context_object_name = 'post'
+    
+    def get_queryset(self):
+        return Post.objects.filter(status='published')
+    
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['comments'] = self.object.comments.filter(approved=True)
+        context['comment_form'] = CommentForm()
+        return context
+
+# Create, Update, Delete views with authentication
+class PostCreateView(LoginRequiredMixin, CreateView):
+    """View for creating new posts"""
+    model = Post
+    form_class = PostForm
+    template_name = 'blog/post_form.html'
+    success_url = reverse_lazy('post_list')
+    
+    def form_valid(self, form):
+        form.instance.author = self.request.user
+        messages.success(self.request, 'Post created successfully!')
+        return super().form_valid(form)
+
+class PostUpdateView(LoginRequiredMixin, UpdateView):
+    """View for updating existing posts"""
+    model = Post
+    form_class = PostForm
+    template_name = 'blog/post_form.html'
+    
+    def get_queryset(self):
+        return Post.objects.filter(author=self.request.user)
+    
+    def form_valid(self, form):
+        messages.success(self.request, 'Post updated successfully!')
+        return super().form_valid(form)
+
+class PostDeleteView(LoginRequiredMixin, DeleteView):
+    """View for deleting posts"""
+    model = Post
+    template_name = 'blog/post_confirm_delete.html'
+    success_url = reverse_lazy('post_list')
+    
+    def get_queryset(self):
+        return Post.objects.filter(author=self.request.user)
+    
+    def delete(self, request, *args, **kwargs):
+        messages.success(request, 'Post deleted successfully!')
+        return super().delete(request, *args, **kwargs)
+
+# API views for AJAX requests
+@require_http_methods(["GET"])
+def category_posts_api(request, category_id):
+    """API endpoint to get posts by category"""
+    try:
+        category = Category.objects.get(id=category_id)
+        posts = category.posts.filter(status='published').values(
+            'id', 'title', 'slug', 'published_date'
+        )
+        return JsonResponse(list(posts), safe=False)
+    except Category.DoesNotExist:
+        return JsonResponse({'error': 'Category not found'}, status=404)
+
+@csrf_exempt
+@require_http_methods(["POST"])
+def like_post_api(request, post_id):
+    """API endpoint to like a post"""
+    if request.method == 'POST':
+        try:
+            post = Post.objects.get(id=post_id)
+            # Implement like logic here
+            return JsonResponse({'success': True, 'likes': post.likes_count})
+        except Post.DoesNotExist:
+            return JsonResponse({'error': 'Post not found'}, status=404)
+
+# URL Configuration (urls.py)
+"""
+from django.urls import path, include
+from . import views
+
+app_name = 'blog'
+
+urlpatterns = [
+    # Function-based views
+    path('', views.post_list, name='post_list'),
+    path('post/<slug:slug>/', views.post_detail, name='post_detail'),
+    
+    # Class-based views
+    path('posts/', views.PostListView.as_view(), name='post_list_cbv'),
+    path('post/<int:pk>/', views.PostDetailView.as_view(), name='post_detail_cbv'),
+    
+    # CRUD operations
+    path('post/new/', views.PostCreateView.as_view(), name='post_create'),
+    path('post/<int:pk>/edit/', views.PostUpdateView.as_view(), name='post_update'),
+    path('post/<int:pk>/delete/', views.PostDeleteView.as_view(), name='post_delete'),
+    
+    # API endpoints
+    path('api/category/<int:category_id>/posts/', views.category_posts_api, name='category_posts_api'),
+    path('api/post/<int:post_id>/like/', views.like_post_api, name='like_post_api'),
+]
+"""</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Views & URLs Analysis
+                        </div>
+                        <div class="preview-container" id="output-3">
+                            <h4>This Django views and URLs example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Function-based Views:</strong> Simple views as Python functions</li>
+                                <li><strong>Class-based Views:</strong> Reusable view classes with built-in functionality</li>
+                                <li><strong>Generic Views:</strong> Pre-built views for common patterns (List, Detail, Create, Update, Delete)</li>
+                                <li><strong>Authentication:</strong> Using mixins to require login</li>
+                                <li><strong>URL Patterns:</strong> Mapping URLs to views with parameters</li>
+                                <li><strong>API Views:</strong> Creating endpoints for AJAX requests</li>
+                                <li><strong>Message Framework:</strong> User feedback with Django's messaging system</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django provides multiple approaches to creating views, from simple function-based views to powerful class-based views, allowing developers to choose the right tool for each task.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Django Views & URLs Features:</h3>
+                            <ul>
+                                <li><code>Function-based Views</code> - Simple, straightforward view functions</li>
+                                <li><code>Class-based Views</code> - Reusable, extensible view classes</li>
+                                <li><code>Generic Views</code> - Pre-built views for common patterns</li>
+                                <li><code>URL Routing</code> - Clean URL patterns with parameter capture</li>
+                                <li><code>Request/Response</code> - Handling HTTP requests and responses</li>
+                                <li><code>Decorators</code> - Adding functionality to views</li>
+                                <li><code>Mixins</code> - Reusable view components</li>
+                                <li><code>API Endpoints</code> - Creating RESTful API views</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DJANGO TEMPLATES</h1>
+                    <h3>Create dynamic HTML with Django template language</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/136/136528.png" class="module-icon" alt="Templates Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Django Templates and Frontend</span></h1>
+                    <p>Django's template system allows you to create dynamic HTML pages with a simple, yet powerful language. Templates separate presentation from business logic, making your code more maintainable. Django templates support inheritance, filters, tags, and context variables.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML/Django Template</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false"><!-- Base Template (base.html) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Django Blog{% endblock %}</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        .navbar-brand {
+            font-weight: bold;
+        }
+        .post-card {
+            transition: transform 0.2s;
+        }
+        .post-card:hover {
+            transform: translateY(-5px);
+        }
+        .category-badge {
+            font-size: 0.8rem;
+        }
+    </style>
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'post_list' %}">Django Blog</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'post_list' %}">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            {% for category in categories %}
+                                <li>
+                                    <a class="dropdown-item" href="{% url 'category_posts' category.slug %}">
+                                        {{ category.name }}
+                                    </a>
+                                </li>
+                            {% empty %}
+                                <li><span class="dropdown-item-text">No categories</span></li>
+                            {% endfor %}
+                        </ul>
+                    </li>
+                </ul>
+                
+                <!-- User authentication links -->
+                <ul class="navbar-nav">
+                    {% if user.is_authenticated %}
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                {{ user.username }}
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="{% url 'post_create' %}">New Post</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="{% url 'logout' %}">Logout</a></li>
+                            </ul>
+                        </li>
+                    {% else %}
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'login' %}">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'register' %}">Register</a>
+                        </li>
+                    {% endif %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+        <!-- Messages -->
+        {% if messages %}
+            <div class="messages">
+                {% for message in messages %}
+                    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <!-- Page Title -->
+        {% if page_title %}
+            <h1 class="mb-4">{{ page_title }}</h1>
+        {% endif %}
+
+        <!-- Content Block -->
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2023 Django Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
+
+<!-- Post List Template (post_list.html) -->
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Latest Posts - {{ block.super }}{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- Main Content -->
+    <div class="col-lg-8">
+        {% if posts %}
+            {% for post in posts %}
+                <div class="card post-card mb-4">
+                    {% if post.featured_image %}
+                        <img src="{{ post.featured_image.url }}" class="card-img-top" alt="{{ post.title }}">
+                    {% endif %}
+                    
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            <a href="{% url 'post_detail' post.slug %}" class="text-decoration-none">
+                                {{ post.title }}
+                            </a>
+                        </h2>
+                        
+                        <p class="text-muted">
+                            Posted by {{ post.author.username }} on 
+                            {{ post.published_date|date:"F j, Y" }}
+                        </p>
+                        
+                        <p class="card-text">
+                            {% if post.excerpt %}
+                                {{ post.excerpt }}
+                            {% else %}
+                                {{ post.content|truncatewords:30 }}
+                            {% endif %}
+                        </p>
+                        
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="{% url 'post_detail' post.slug %}" class="btn btn-primary">
+                                Read More
+                            </a>
+                            
+                            <div>
+                                {% for category in post.categories.all %}
+                                    <span class="badge bg-secondary category-badge me-1">
+                                        {{ category.name }}
+                                    </span>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+            
+            <!-- Pagination -->
+            {% if is_paginated %}
+                <nav aria-label="Page navigation">
+                    <ul class="pagination justify-content-center">
+                        {% if page_obj.has_previous %}
+                            <li class="page-item">
+                                <a class="page-link" href="?page={{ page_obj.previous_page_number }}">Previous</a>
+                            </li>
+                        {% endif %}
+                        
+                        {% for num in page_obj.paginator.page_range %}
+                            {% if page_obj.number == num %}
+                                <li class="page-item active">
+                                    <span class="page-link">{{ num }}</span>
+                                </li>
+                            {% else %}
+                                <li class="page-item">
+                                    <a class="page-link" href="?page={{ num }}">{{ num }}</a>
+                                </li>
+                            {% endif %}
+                        {% endfor %}
+                        
+                        {% if page_obj.has_next %}
+                            <li class="page-item">
+                                <a class="page-link" href="?page={{ page_obj.next_page_number }}">Next</a>
+                            </li>
+                        {% endif %}
+                    </ul>
+                </nav>
+            {% endif %}
+            
+        {% else %}
+            <div class="alert alert-info">
+                <h4>No posts available</h4>
+                <p>There are no published posts at the moment.</p>
+            </div>
+        {% endif %}
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="col-lg-4">
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Categories</h5>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    {% for category in categories %}
+                        <li class="mb-2">
+                            <a href="{% url 'category_posts' category.slug %}" class="text-decoration-none">
+                                {{ category.name }} 
+                                <span class="badge bg-primary rounded-pill">
+                                    {{ category.posts.count }}
+                                </span>
+                            </a>
+                        </li>
+                    {% empty %}
+                        <li>No categories available</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h5>About</h5>
+            </div>
+            <div class="card-body">
+                <p>Welcome to our Django blog! Here you'll find the latest posts about web development, programming, and technology.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Template Analysis
+                        </div>
+                        <div class="preview-container" id="output-4">
+                            <h4>This Django template example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Template Inheritance:</strong> Using extends to create reusable base templates</li>
+                                <li><strong>Blocks:</strong> Defining content areas that child templates can override</li>
+                                <li><strong>Template Tags:</strong> Using Django's built-in tags for logic and control flow</li>
+                                <li><strong>Filters:</strong> Modifying variable output with filters like date and truncatewords</li>
+                                <li><strong>URL Reversal:</strong> Generating URLs with the url template tag</li>
+                                <li><strong>Conditional Logic:</strong> Using if/else statements in templates</li>
+                                <li><strong>Loops:</strong> Iterating through lists with for loops</li>
+                                <li><strong>Pagination:</strong> Implementing pagination for lists of objects</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django's template system provides a powerful way to create dynamic HTML while keeping presentation logic separate from business logic, following the DRY (Don't Repeat Yourself) principle.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Django Template Features:</h3>
+                            <ul>
+                                <li><code>Template Inheritance</code> - Create reusable base templates</li>
+                                <li><code>Template Tags</code> - Built-in tags for logic and control flow</li>
+                                <li><code>Filters</code> - Modify variable output in templates</li>
+                                <li><code>Context Variables</code> - Pass data from views to templates</li>
+                                <li><code>Template Includes</code> - Reuse template fragments</li>
+                                <li><code>Static Files</code> - Manage CSS, JavaScript, and images</li>
+                                <li><code>Custom Tags/Filters</code> - Extend template functionality</li>
+                                <li><code>Template Caching</code> - Improve performance with caching</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>AUTHENTICATION & ADMIN</h1>
+                    <h3>Implement user authentication and admin interface</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/295/295128.png" class="module-icon" alt="Authentication Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Django Authentication and Admin</span></h1>
+                    <p>Django provides a robust authentication system out of the box, including user accounts, groups, permissions, and cookie-based sessions. The Django admin interface is a powerful tool for managing your application's data, automatically generated from your models.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false"># Django Authentication and Admin Examples
+# Custom User Model (models.py)
+from django.contrib.auth.models import AbstractUser
+from django.db import models
+
+class CustomUser(AbstractUser):
+    # Additional fields
+    bio = models.TextField(max_length=500, blank=True)
+    location = models.CharField(max_length=30, blank=True)
+    birth_date = models.DateField(null=True, blank=True)
+    profile_picture = models.ImageField(
+        upload_to='profile_pics/',
+        null=True,
+        blank=True
+    )
+    
+    # Social media fields
+    website = models.URLField(blank=True)
+    twitter = models.CharField(max_length=30, blank=True)
+    github = models.CharField(max_length=30, blank=True)
+    
+    def __str__(self):
+        return self.username
+
+# Update settings.py to use custom user model
+"""
+AUTH_USER_MODEL = 'myapp.CustomUser'
+"""
+
+# User Registration Form (forms.py)
+from django import forms
+from django.contrib.auth.forms import UserCreationForm
+from .models import CustomUser
+
+class CustomUserCreationForm(UserCreationForm):
+    email = forms.EmailField(required=True)
+    
+    class Meta:
+        model = CustomUser
+        fields = ('username', 'email', 'password1', 'password2')
+    
+    def save(self, commit=True):
+        user = super().save(commit=False)
+        user.email = self.cleaned_data['email']
+        if commit:
+            user.save()
+        return user
+
+# User Profile Form
+class UserProfileForm(forms.ModelForm):
+    class Meta:
+        model = CustomUser
+        fields = ('first_name', 'last_name', 'email', 'bio', 'location', 
+                 'birth_date', 'website', 'twitter', 'github')
+        widgets = {
+            'birth_date': forms.DateInput(attrs={'type': 'date'}),
+            'bio': forms.Textarea(attrs={'rows': 4}),
+        }
+
+# Authentication Views (views.py)
+from django.contrib.auth import login, authenticate, update_session_auth_hash
+from django.contrib.auth.forms import AuthenticationForm, PasswordChangeForm
+from django.contrib.auth.decorators import login_required
+from django.shortcuts import render, redirect
+from django.contrib import messages
+from .forms import CustomUserCreationForm, UserProfileForm
+
+def register(request):
+    """User registration view"""
+    if request.method == 'POST':
+        form = CustomUserCreationForm(request.POST)
+        if form.is_valid():
+            user = form.save()
+            login(request, user)
+            messages.success(request, 'Registration successful!')
+            return redirect('home')
+    else:
+        form = CustomUserCreationForm()
+    
+    return render(request, 'auth/register.html', {'form': form})
+
+def user_login(request):
+    """User login view"""
+    if request.method == 'POST':
+        form = AuthenticationForm(request, data=request.POST)
+        if form.is_valid():
+            username = form.cleaned_data.get('username')
+            password = form.cleaned_data.get('password')
+            user = authenticate(username=username, password=password)
+            if user is not None:
+                login(request, user)
+                messages.success(request, f'Welcome back, {username}!')
+                return redirect('home')
+            else:
+                messages.error(request, 'Invalid username or password.')
+        else:
+            messages.error(request, 'Invalid username or password.')
+    else:
+        form = AuthenticationForm()
+    
+    return render(request, 'auth/login.html', {'form': form})
+
+@login_required
+def profile(request):
+    """User profile view"""
+    if request.method == 'POST':
+        form = UserProfileForm(request.POST, request.FILES, instance=request.user)
+        if form.is_valid():
+            form.save()
+            messages.success(request, 'Profile updated successfully!')
+            return redirect('profile')
+    else:
+        form = UserProfileForm(instance=request.user)
+    
+    return render(request, 'auth/profile.html', {'form': form})
+
+@login_required
+def change_password(request):
+    """Password change view"""
+    if request.method == 'POST':
+        form = PasswordChangeForm(request.user, request.POST)
+        if form.is_valid():
+            user = form.save()
+            update_session_auth_hash(request, user)
+            messages.success(request, 'Your password was successfully updated!')
+            return redirect('profile')
+        else:
+            messages.error(request, 'Please correct the error below.')
+    else:
+        form = PasswordChangeForm(request.user)
+    
+    return render(request, 'auth/change_password.html', {'form': form})
+
+# Django Admin Customization (admin.py)
+from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
+from .models import CustomUser, Post, Category, Comment
+
+@admin.register(CustomUser)
+class CustomUserAdmin(UserAdmin):
+    """Custom user admin interface"""
+    list_display = ('username', 'email', 'first_name', 'last_name', 'is_staff')
+    list_filter = ('is_staff', 'is_superuser', 'is_active', 'groups')
+    search_fields = ('username', 'first_name', 'last_name', 'email')
+    ordering = ('username',)
+    
+    fieldsets = UserAdmin.fieldsets + (
+        ('Additional Info', {
+            'fields': ('bio', 'location', 'birth_date', 'profile_picture',
+                      'website', 'twitter', 'github')
+        }),
+    )
+
+@admin.register(Post)
+class PostAdmin(admin.ModelAdmin):
+    """Post admin interface"""
+    list_display = ('title', 'author', 'status', 'published_date', 'created_date')
+    list_filter = ('status', 'categories', 'created_date', 'published_date')
+    search_fields = ('title', 'content', 'author__username')
+    prepopulated_fields = {'slug': ('title',)}
+    date_hierarchy = 'published_date'
+    ordering = ('-published_date',)
+    
+    # Custom action
+    actions = ['make_published']
+    
+    def make_published(self, request, queryset):
+        """Custom admin action to publish selected posts"""
+        updated = queryset.update(status='published')
+        self.message_user(request, f'{updated} posts were successfully published.')
+    make_published.short_description = "Mark selected posts as published"
+    
+    # Inline editing for comments
+    class CommentInline(admin.TabularInline):
+        model = Comment
+        extra = 1
+    
+    inlines = [CommentInline]
+
+@admin.register(Category)
+class CategoryAdmin(admin.ModelAdmin):
+    """Category admin interface"""
+    list_display = ('name', 'post_count')
+    search_fields = ('name',)
+    prepopulated_fields = {'slug': ('name',)}
+    
+    def post_count(self, obj):
+        return obj.posts.count()
+    post_count.short_description = 'Number of Posts'
+
+@admin.register(Comment)
+class CommentAdmin(admin.ModelAdmin):
+    """Comment admin interface"""
+    list_display = ('author', 'post', 'created_date', 'approved')
+    list_filter = ('approved', 'created_date')
+    search_fields = ('author', 'content', 'post__title')
+    actions = ['approve_comments']
+    
+    def approve_comments(self, request, queryset):
+        """Custom admin action to approve comments"""
+        queryset.update(approved=True)
+        self.message_user(request, f'{queryset.count()} comments approved.')
+    approve_comments.short_description = "Approve selected comments"
+
+# Permission-based views
+from django.contrib.auth.mixins import LoginRequiredMixin, UserPassesTestMixin
+
+class StaffRequiredMixin(UserPassesTestMixin):
+    """Mixin to require staff status"""
+    def test_func(self):
+        return self.request.user.is_staff
+
+class SuperuserRequiredMixin(UserPassesTestMixin):
+    """Mixin to require superuser status"""
+    def test_func(self):
+        return self.request.user.is_superuser
+
+class AdminDashboardView(StaffRequiredMixin, ListView):
+    """Admin dashboard view (staff only)"""
+    model = Post
+    template_name = 'admin/dashboard.html'
+    
+    def get_queryset(self):
+        return Post.objects.all().select_related('author').prefetch_related('categories')
+    
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['total_posts'] = Post.objects.count()
+        context['published_posts'] = Post.objects.filter(status='published').count()
+        context['total_comments'] = Comment.objects.count()
+        context['pending_comments'] = Comment.objects.filter(approved=False).count()
+        return context</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Authentication & Admin Analysis
+                        </div>
+                        <div class="preview-container" id="output-5">
+                            <h4>This Django authentication and admin example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Custom User Model:</strong> Extending Django's built-in User model</li>
+                                <li><strong>Authentication Views:</strong> Registration, login, and profile management</li>
+                                <li><strong>Form Handling:</strong> Custom forms for user registration and profile updates</li>
+                                <li><strong>Admin Customization:</strong> Customizing the Django admin interface</li>
+                                <li><strong>Permissions & Authorization:</strong> Controlling access with decorators and mixins</li>
+                                <li><strong>Admin Actions:</strong> Adding custom bulk actions to the admin</li>
+                                <li><strong>Inline Editing:</strong> Editing related models in the same admin page</li>
+                                <li><strong>Security:</strong> Proper password handling and session management</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django's authentication system and admin interface provide powerful, secure tools for user management and data administration with minimal configuration required.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Django Authentication & Admin Features:</h3>
+                            <ul>
+                                <li><code>User Model</code> - Built-in or custom user models</li>
+                                <li><code>Authentication</code> - Login, logout, password management</li>
+                                <li><code>Permissions</code> - User and group-based permissions</li>
+                                <li><code>Admin Interface</code> - Automatic admin for data management</li>
+                                <li><code>Admin Customization</code> - Customizing admin appearance and behavior</li>
+                                <li><code>Security</code> - CSRF protection, password hashing, session security</li>
+                                <li><code>Forms</code> - User registration and profile forms</li>
+                                <li><code>Middleware</code> - Authentication middleware for request processing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>REST APIS & DEPLOYMENT</h1>
+                    <h3>Build REST APIs and deploy Django applications</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" class="module-icon" alt="API Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Django REST APIs and Deployment</span></h1>
+                    <p>Django REST Framework (DRF) is a powerful toolkit for building Web APIs. Combined with proper deployment strategies, you can create robust, scalable web applications. This module covers API development, testing, and deployment to production environments.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false"># Django REST Framework and Deployment
+# First, install Django REST Framework:
+# pip install djangorestframework
+
+# Add to INSTALLED_APPS in settings.py:
+"""
+INSTALLED_APPS = [
+    ...
+    'rest_framework',
+    'rest_framework.authtoken',  # For token authentication
+]
+"""
+
+# REST Framework Configuration (settings.py)
+REST_FRAMEWORK = {
+    'DEFAULT_PERMISSION_CLASSES': [
+        'rest_framework.permissions.IsAuthenticatedOrReadOnly',
+    ],
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework.authentication.SessionAuthentication',
+        'rest_framework.authentication.TokenAuthentication',
+    ],
+    'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
+    'PAGE_SIZE': 20,
+    'DEFAULT_FILTER_BACKENDS': [
+        'django_filters.rest_framework.DjangoFilterBackend',
+        'rest_framework.filters.SearchFilter',
+        'rest_framework.filters.OrderingFilter',
+    ],
+}
+
+# Serializers (serializers.py)
+from rest_framework import serializers
+from .models import Post, Category, Comment, CustomUser
+
+class UserSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CustomUser
+        fields = ('id', 'username', 'email', 'first_name', 'last_name')
+        read_only_fields = ('id',)
+
+class CategorySerializer(serializers.ModelSerializer):
+    post_count = serializers.ReadOnlyField()
+    
+    class Meta:
+        model = Category
+        fields = ('id', 'name', 'description', 'post_count', 'created_at')
+        read_only_fields = ('id', 'post_count', 'created_at')
+
+class CommentSerializer(serializers.ModelSerializer):
+    author_name = serializers.CharField(source='author', read_only=True)
+    
+    class Meta:
+        model = Comment
+        fields = ('id', 'post', 'author_name', 'email', 'content', 
+                 'created_date', 'approved')
+        read_only_fields = ('id', 'created_date')
+
+class PostSerializer(serializers.ModelSerializer):
+    author = UserSerializer(read_only=True)
+    categories = CategorySerializer(many=True, read_only=True)
+    comments = CommentSerializer(many=True, read_only=True)
+    excerpt = serializers.CharField(read_only=True)
+    
+    class Meta:
+        model = Post
+        fields = ('id', 'title', 'slug', 'content', 'excerpt', 'author',
+                 'categories', 'status', 'published_date', 'created_date',
+                 'updated_date', 'featured_image', 'comments')
+        read_only_fields = ('id', 'slug', 'created_date', 'updated_date')
+
+class PostCreateSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Post
+        fields = ('title', 'content', 'categories', 'status', 'featured_image')
+    
+    def create(self, validated_data):
+        # Set the author to the current user
+        validated_data['author'] = self.context['request'].user
+        return super().create(validated_data)
+
+# API Views (api/views.py)
+from rest_framework import viewsets, permissions, status
+from rest_framework.decorators import action
+from rest_framework.response import Response
+from rest_framework.parsers import MultiPartParser, FormParser
+from django_filters.rest_framework import DjangoFilterBackend
+from .models import Post, Category, Comment
+from .serializers import (PostSerializer, PostCreateSerializer, 
+                         CategorySerializer, CommentSerializer)
+
+class CategoryViewSet(viewsets.ModelViewSet):
+    """API endpoint for categories"""
+    queryset = Category.objects.all()
+    serializer_class = CategorySerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+    filter_backends = [DjangoFilterBackend]
+    filterset_fields = ['name']
+
+class PostViewSet(viewsets.ModelViewSet):
+    """API endpoint for posts"""
+    queryset = Post.objects.filter(status='published').select_related('author').prefetch_related('categories', 'comments')
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+    filter_backends = [DjangoFilterBackend, SearchFilter, OrderingFilter]
+    filterset_fields = ['categories', 'author', 'status']
+    search_fields = ['title', 'content']
+    ordering_fields = ['published_date', 'created_date', 'title']
+    ordering = ['-published_date']
+    parser_classes = [MultiPartParser, FormParser]
+    
+    def get_serializer_class(self):
+        if self.action == 'create' or self.action == 'update':
+            return PostCreateSerializer
+        return PostSerializer
+    
+    def perform_create(self, serializer):
+        serializer.save(author=self.request.user)
+    
+    @action(detail=True, methods=['post'], permission_classes=[permissions.IsAuthenticated])
+    def like(self, request, pk=None):
+        """Custom action to like a post"""
+        post = self.get_object()
+        # Implement like logic here
+        return Response({'status': 'post liked'})
+    
+    @action(detail=False, methods=['get'])
+    def recent(self, request):
+        """Custom action to get recent posts"""
+        recent_posts = self.get_queryset()[:5]
+        serializer = self.get_serializer(recent_posts, many=True)
+        return Response(serializer.data)
+
+class CommentViewSet(viewsets.ModelViewSet):
+    """API endpoint for comments"""
+    queryset = Comment.objects.filter(approved=True)
+    serializer_class = CommentSerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+    filter_backends = [DjangoFilterBackend]
+    filterset_fields = ['post', 'approved']
+    
+    def perform_create(self, serializer):
+        serializer.save(author=self.request.user.username)
+
+# API URLs (api/urls.py)
+"""
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from .api.views import CategoryViewSet, PostViewSet, CommentViewSet
+
+router = DefaultRouter()
+router.register(r'categories', CategoryViewSet)
+router.register(r'posts', PostViewSet)
+router.register(r'comments', CommentViewSet)
+
+urlpatterns = [
+    path('api/', include(router.urls)),
+    path('api-auth/', include('rest_framework.urls')),
+]
+"""
+
+# Production Settings (settings/production.py)
+import os
+from .base import *
+
+DEBUG = False
+
+ALLOWED_HOSTS = ['yourdomain.com', 'www.yourdomain.com', 'localhost']
+
+# Database
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': os.environ.get('DB_NAME'),
+        'USER': os.environ.get('DB_USER'),
+        'PASSWORD': os.environ.get('DB_PASSWORD'),
+        'HOST': os.environ.get('DB_HOST'),
+        'PORT': os.environ.get('DB_PORT', '5432'),
+    }
+}
+
+# Security settings
+SECRET_KEY = os.environ.get('SECRET_KEY')
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True
+SECURE_SSL_REDIRECT = True
+SECURE_HSTS_SECONDS = 31536000  # 1 year
+SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+SECURE_HSTS_PRELOAD = True
+
+# Static files
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATIC_URL = '/static/'
+
+# Media files
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
+
+# Logging
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'handlers': {
+        'file': {
+            'level': 'ERROR',
+            'class': 'logging.FileHandler',
+            'filename': os.path.join(BASE_DIR, 'logs/django.log'),
+        },
+        'mail_admins': {
+            'level': 'ERROR',
+            'class': 'django.utils.log.AdminEmailHandler',
+        }
+    },
+    'loggers': {
+        'django': {
+            'handlers': ['file', 'mail_admins'],
+            'level': 'ERROR',
+            'propagate': True,
+        },
+    },
+}
+
+# Caching
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.redis.RedisCache',
+        'LOCATION': os.environ.get('REDIS_URL', 'redis://127.0.0.1:6379'),
+    }
+}
+
+# Email configuration
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = os.environ.get('EMAIL_HOST')
+EMAIL_PORT = os.environ.get('EMAIL_PORT', 587)
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER = os.environ.get('EMAIL_HOST_USER')
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD')
+DEFAULT_FROM_EMAIL = 'noreply@yourdomain.com'
+
+# Deployment with Docker
+"""
+# Dockerfile
+FROM python:3.11
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+COPY . .
+
+RUN python manage.py collectstatic --noinput
+
+EXPOSE 8000
+
+CMD ["gunicorn", "myproject.wsgi:application", "--bind", "0.0.0.0:8000"]
+"""
+
+# Docker Compose
+"""
+# docker-compose.yml
+version: '3.8'
+
+services:
+  web:
+    build: .
+    command: gunicorn myproject.wsgi:application --bind 0.0.0.0:8000
+    volumes:
+      - static_volume:/app/staticfiles
+      - media_volume:/app/media
+    expose:
+      - 8000
+    environment:
+      - DEBUG=0
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: postgres:13
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    environment:
+      - POSTGRES_DB=myproject
+      - POSTGRES_USER=myprojectuser
+      - POSTGRES_PASSWORD=myprojectpass
+
+  redis:
+    image: redis:6-alpine
+
+  nginx:
+    image: nginx:1.21-alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - static_volume:/app/staticfiles
+      - media_volume:/app/media
+    depends_on:
+      - web
+
+volumes:
+  postgres_data:
+  static_volume:
+  media_volume:
+"""</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> REST API & Deployment Analysis
+                        </div>
+                        <div class="preview-container" id="output-6">
+                            <h4>This Django REST API and deployment example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Django REST Framework:</strong> Building powerful Web APIs with minimal code</li>
+                                <li><strong>Serializers:</strong> Converting complex data types to native Python datatypes</li>
+                                <li><strong>ViewSets:</strong> Handling common API patterns with view sets</li>
+                                <li><strong>Authentication & Permissions:</strong> Securing API endpoints</li>
+                                <li><strong>Filtering & Search:</strong> Implementing advanced query capabilities</li>
+                                <li><strong>Production Configuration:</strong> Security and performance settings for production</li>
+                                <li><strong>Docker Deployment:</strong> Containerizing Django applications</li>
+                                <li><strong>Environment Configuration:</strong> Managing settings across different environments</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Django REST Framework extends Django's capabilities to create robust, secure APIs, while modern deployment practices ensure your applications are scalable, maintainable, and production-ready.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Django REST API & Deployment Features:</h3>
+                            <ul>
+                                <li><code>REST Framework</code> - Powerful toolkit for building Web APIs</li>
+                                <li><code>Serializers</code> - Complex data type conversion</li>
+                                <li><code>ViewSets & Routers</code> - Consistent API URL patterns</li>
+                                <li><code>Authentication</code> - Token, session, and OAuth authentication</li>
+                                <li><code>Permissions</code> - Fine-grained access control</li>
+                                <li><code>Production Deployment</code> - Security and performance optimization</li>
+                                <li><code>Containerization</code> - Docker for consistent deployments</li>
+                                <li><code>CI/CD</code> - Automated testing and deployment pipelines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with Django concepts</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Django Playground: <span>Try Your Own Django Code</span></h1>
+        <p>Use this space to experiment with everything you've learned about Django web development. Try different models, views, templates, and API endpoints to see how they work. This is your sandbox to practice and explore the art of Django programming.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Python Code</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false"># Django Playground - Try Your Own Code!
+
+"""
+Experiment with:
+- Custom models and relationships
+- Complex views and business logic
+- Advanced template patterns
+- API endpoints with Django REST Framework
+- Authentication and authorization flows
+- Your own creative ideas!
+"""
+
+# Example: E-commerce Models
+from django.db import models
+from django.contrib.auth.models import User
+from django.core.validators import MinValueValidator, MaxValueValidator
+
+class Product(models.Model):
+    name = models.CharField(max_length=200)
+    description = models.TextField()
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    stock = models.PositiveIntegerField(default=0)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    
+    def __str__(self):
+        return self.name
+    
+    def is_in_stock(self):
+        return self.stock > 0
+
+class Order(models.Model):
+    STATUS_CHOICES = [
+        ('pending', 'Pending'),
+        ('processing', 'Processing'),
+        ('shipped', 'Shipped'),
+        ('delivered', 'Delivered'),
+        ('cancelled', 'Cancelled'),
+    ]
+    
+    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default='pending')
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    total_amount = models.DecimalField(max_digits=10, decimal_places=2, default=0)
+    
+    def calculate_total(self):
+        total = sum(item.subtotal() for item in self.items.all())
+        self.total_amount = total
+        self.save()
+        return total
+
+class OrderItem(models.Model):
+    order = models.ForeignKey(Order, related_name='items', on_delete=models.CASCADE)
+    product = models.ForeignKey(Product, on_delete=models.CASCADE)
+    quantity = models.PositiveIntegerField(default=1)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    
+    def subtotal(self):
+        return self.quantity * self.price
+
+# Your experiments go here!
+# Try creating:
+# - Custom model methods
+# - Complex queries
+# - API views
+# - Template filters
+# - Form validation
+# - Signal handlers
+# - Custom management commands
+
+print("Welcome to the Django Playground!")
+print("Modify the code above to experiment with Django concepts.")</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Analysis
+            </div>
+            <div class="preview-container" id="playground-output">
+                <h4>Practice Ideas for Your Django Playground:</h4>
+                <div style="background: var(--primary-light); padding: 1.5rem; border-radius: var(--border-radius-md); margin: 1rem 0;">
+                    <h3>Django Development Challenges:</h3>
+                    <ul>
+                        <li><strong>Complex Models:</strong> Implement e-commerce, social media, or CMS systems</li>
+                        <li><strong>Advanced Queries:</strong> Use Django's ORM for complex database operations</li>
+                        <li><strong>API Development:</strong> Build RESTful APIs with Django REST Framework</li>
+                        <li><strong>Authentication:</strong> Implement custom authentication backends</li>
+                        <li><strong>Performance:</strong> Optimize queries, caching, and database design</li>
+                    </ul>
+                </div>
+                
+                <h4>Sample Projects to Try:</h4>
+                <ol>
+                    <li><strong>Blog Platform:</strong> Complete blog with categories, tags, and comments</li>
+                    <li><strong>E-commerce Site:</strong> Product catalog, shopping cart, and order management</li>
+                    <li><strong>Social Network:</strong> User profiles, posts, likes, and follows</li>
+                    <li><strong>Task Manager:</strong> Project management with teams and deadlines</li>
+                    <li><strong>API Service:</strong> REST API for a mobile app or frontend framework</li>
+                </ol>
+                
+                <p><strong>Remember:</strong> The key to mastering Django is practice and experimentation. Don't be afraid to try new things and make mistakes!</p>
+            </div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Advanced Django Challenges:</h3>
+            <ol>
+                <li>Implement complex applications:
+                    <ul>
+                        <li>Multi-tenant SaaS application</li>
+                        <li>Real-time features with WebSockets</li>
+                        <li>Payment integration with Stripe or PayPal</li>
+                        <li>Search functionality with Elasticsearch</li>
+                    </ul>
+                </li>
+                <li>Create advanced API features:
+                    <ul>
+                        <li>GraphQL API with Django</li>
+                        <li>Webhook implementations</li>
+                        <li>Rate limiting and throttling</li>
+                        <li>API versioning strategies</li>
+                    </ul>
+                </li>
+                <li>Build deployment pipelines:
+                    <ul>
+                        <li>CI/CD with GitHub Actions</li>
+                        <li>Docker containerization</li>
+                        <li>Kubernetes deployment</li>
+                        <li>Multi-environment configuration</li>
+                    </ul>
+                </li>
+                <li>Practice performance optimization:
+                    <ul>
+                        <li>Database query optimization</li>
+                        <li>Caching strategies with Redis</li>
+                        <li>Background tasks with Celery</li>
+                        <li>Static file optimization and CDN</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Start with simple projects and gradually increase complexity</li>
+                <li>Use version control (git) to track your progress</li>
+                <li>Read and understand the Django source code</li>
+                <li>Practice testing with Django's test framework</li>
+                <li>Study the Django documentation thoroughly</li>
+                <li>Join Django communities and contribute to open source</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Django Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive Django courses, advanced techniques, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Advanced Django Courses</h3>
+            <p>Access our entire library of advanced Django and web development content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Django Certification</h3>
+            <p>Earn industry-recognized certificates in Django web development</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Mentorship</h3>
+            <p>Get personalized guidance from Django development experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Django Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> Django Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Django Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> Django Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Django Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> Django Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Django Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping professionals master web development technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Django Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Django Fundamentals</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced Django Development</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Django REST Framework</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Django Deployment & DevOps</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Django Testing & Security</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the programming learning community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For Django course, we'll show analysis instead of executing code
+            const codeContent = editor.value;
+            let analysis = "<h4>Code Analysis:</h4><ul>";
+            
+            // Analyze the code structure
+            if (codeContent.includes('from django')) {
+                analysis += "<li><strong>Django Imports:</strong> Proper import of Django modules</li>";
+            }
+            
+            if (codeContent.includes('class') && codeContent.includes('models.Model')) {
+                analysis += "<li><strong>Django Models:</strong> Database model definitions using Django ORM</li>";
+            }
+            
+            if (codeContent.includes('def') && (codeContent.includes('request') || codeContent.includes('render'))) {
+                analysis += "<li><strong>Django Views:</strong> View functions handling HTTP requests</li>";
+            }
+            
+            if (codeContent.includes('class') && codeContent.includes('View')) {
+                analysis += "<li><strong>Class-based Views:</strong> Reusable view classes with built-in functionality</li>";
+            }
+            
+            if (codeContent.includes('urlpatterns')) {
+                analysis += "<li><strong>URL Configuration:</strong> URL routing patterns for the application</li>";
+            }
+            
+            if (codeContent.includes('serializers') || codeContent.includes('ViewSet')) {
+                analysis += "<li><strong>Django REST Framework:</strong> API development with DRF</li>";
+            }
+            
+            if (codeContent.includes('@admin.register') || codeContent.includes('admin.site.register')) {
+                analysis += "<li><strong>Admin Configuration:</strong> Django admin interface customization</li>";
+            }
+            
+            analysis += "</ul>";
+            analysis += "<p><strong>Note:</strong> In a real Django development environment, this code would run within a Django project with proper configuration.</p>";
+            analysis += "<div style='background: var(--primary-extra-light); padding: 1rem; border-radius: 8px; margin-top: 1rem;'>";
+            analysis += "<h5>Learning Assessment:</h5>";
+            analysis += "<p>This code demonstrates good Django development practices with proper structure, models, views, and configuration. To improve further, consider adding more error handling, testing, and security considerations.</p>";
+            analysis += "</div>";
+            
+            output.innerHTML = analysis;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

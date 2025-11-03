@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free excel course .css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-file-excel"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-file-excel excel-icon"></i> Excel Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-calculator formula-icon"></i> Formulas & Functions
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-filter data-icon"></i> Data Management
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-chart-bar chart-icon"></i> Charts & Graphs
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-table pivot-icon"></i> Pivot Tables
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-code vba-icon"></i> VBA Macros
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-file-excel excel-icon"></i> Excel Fundamentals
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line chart-icon"></i> Data Analysis
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database data-icon"></i> Advanced Excel
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code vba-icon"></i> VBA Programming
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-business-time"></i> Business Analytics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-pie"></i> Dashboard Creation
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-file-excel excel-icon"></i>
+            <span>Module 1: Excel Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-calculator formula-icon"></i>
+            <span>Module 2: Formulas & Functions</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-filter data-icon"></i>
+            <span>Module 3: Data Management</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-chart-bar chart-icon"></i>
+            <span>Module 4: Charts & Graphs</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-table pivot-icon"></i>
+            <span>Module 5: Pivot Tables</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-code vba-icon"></i>
+            <span>Module 6: VBA Macros</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>EXCEL BASICS</h1>
+                    <h3>Learn the fundamental interface and navigation</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Excel Interface and Navigation</span></h1>
+                    <p>Microsoft Excel is a powerful spreadsheet application used for data organization, analysis, and visualization. Understanding the Excel interface is the first step toward mastering this essential business tool. The ribbon, worksheets, cells, and formula bar are the core components you'll work with daily.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Excel Basics</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">A1: "Monthly Sales Report"
+A3: "Month"    B3: "Sales"    C3: "Expenses"   D3: "Profit"
+A4: "January"  B4: 15000      C4: 8000        D4: =B4-C4
+A5: "February" B5: 18000      C5: 8500        D5: =B5-C5
+A6: "March"    B6: 22000      C6: 9200        D6: =B6-C6
+A7: "Total"    B7: =SUM(B4:B6) C7: =SUM(C4:C6) D7: =SUM(D4:D6)
+
+E3: "Key Metrics"
+E4: "Average Sales:"   F4: =AVERAGE(B4:B6)
+E5: "Highest Month:"   F5: =INDEX(A4:A6,MATCH(MAX(B4:B6),B4:B6,0))
+E6: "Profit Margin:"   F6: =D7/B7</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Workbook:</strong> The entire Excel file containing multiple worksheets</li>
+                                <li><strong>Worksheet:</strong> Individual sheets within a workbook (tabs at bottom)</li>
+                                <li><strong>Cells:</strong> The intersection of rows and columns (A1, B2, etc.)</li>
+                                <li><strong>Formula Bar:</strong> Where you enter and edit formulas and data</li>
+                                <li><strong>Ribbon:</strong> Contains tabs with commands organized by function</li>
+                                <li><strong>Quick Access Toolbar:</strong> Customizable toolbar for frequently used commands</li>
+                                <li><strong>Name Box:</strong> Shows the address of the selected cell or named range</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FORMULAS & FUNCTIONS</h1>
+                    <h3>Learn to perform calculations with Excel formulas</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Essential Excel Formulas</span></h1>
+                    <p>Excel formulas are expressions that perform calculations on values in your worksheet. All formulas begin with an equal sign (=) and can include cell references, operators, and functions. Mastering formulas is key to unlocking Excel's analytical power.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Formulas</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">A1: "Employee Data"
+A3: "Name"        B3: "Department"  C3: "Salary"     D3: "Bonus %"   E3: "Total Compensation"
+A4: "John Smith"  B4: "Sales"       C4: 50000        D4: 0.1         E4: =C4*(1+D4)
+A5: "Jane Doe"    B5: "Marketing"   C5: 45000        D5: 0.08        E5: =C5*(1+D5)
+A6: "Bob Johnson" B6: "IT"          C6: 60000        D6: 0.12        E6: =C6*(1+D6)
+A7: "Totals/Averages"
+A8: "Total Salaries:"    B8: =SUM(C4:C6)
+A9: "Average Salary:"    B9: =AVERAGE(C4:C6)
+A10: "Highest Salary:"   B10: =MAX(C4:C6)
+A11: "Lowest Salary:"    B11: =MIN(C4:C6)
+A12: "Employee Count:"   B12: =COUNT(C4:C6)
+
+C8: "Conditional Calculations"
+C9: "Sales Dept Total:"  D9: =SUMIF(B4:B6,"Sales",C4:C6)
+C10: "High Earners (>50K):" D10: =COUNTIF(C4:C6,">50000")
+C11: "Bonus > 10%:"      D11: =COUNTIF(D4:D6,">0.1")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Basic Operators:</strong> + (addition), - (subtraction), * (multiplication), / (division)</li>
+                                <li><strong>SUM:</strong> Adds all numbers in a range of cells</li>
+                                <li><strong>AVERAGE:</strong> Calculates the average of numbers in a range</li>
+                                <li><strong>MAX/MIN:</strong> Returns the largest/smallest value in a range</li>
+                                <li><strong>COUNT:</strong> Counts the number of cells that contain numbers</li>
+                                <li><strong>SUMIF/COUNTIF:</strong> Performs conditional sums and counts</li>
+                                <li><strong>Relative vs Absolute References:</strong> Use $ to lock rows/columns (A1 vs $A$1)</li>
+                                <li><strong>Order of Operations:</strong> Excel follows PEMDAS (Parentheses, Exponents, Multiplication/Division, Addition/Subtraction)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATA MANAGEMENT</h1>
+                    <h3>Learn to organize, sort, filter, and validate data</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Data Organization and Analysis</span></h1>
+                    <p>Effective data management is crucial for working with large datasets in Excel. Sorting, filtering, and data validation help you organize information, while tables provide structured data management with built-in functionality for analysis and visualization.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Data Management</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">A1: "Product Inventory"
+A3: "Product ID"  B3: "Product Name"  C3: "Category"    D3: "Price"   E3: "Stock"  F3: "Status"
+A4: "P001"        B4: "Laptop"        C4: "Electronics" D4: 899.99    E4: 15       F4: =IF(E4>10,"In Stock","Low Stock")
+A5: "P002"        B5: "Mouse"         C5: "Electronics" D5: 29.99     E5: 8        F5: =IF(E5>10,"In Stock","Low Stock")
+A6: "P003"        B6: "Desk"          C6: "Furniture"   D6: 249.99    E6: 3        F6: =IF(E6>10,"In Stock","Low Stock")
+A7: "P004"        B7: "Chair"         C7: "Furniture"   D7: 149.99    E7: 12       F7: =IF(E7>10,"In Stock","Low Stock")
+A8: "P005"        B8: "Monitor"       C8: "Electronics" D8: 199.99    E8: 20       F8: =IF(E8>10,"In Stock","Low Stock")
+
+A10: "Data Analysis"
+A11: "Total Products:"         B11: =COUNTA(A4:A8)
+A12: "Total Inventory Value:"  B12: =SUMPRODUCT(D4:D8,E4:E8)
+A13: "Average Price:"          B13: =AVERAGE(D4:D8)
+A14: "Products Low in Stock:"  B14: =COUNTIF(F4:F8,"Low Stock")
+A15: "Most Expensive Product:" B15: =INDEX(B4:B8,MATCH(MAX(D4:D8),D4:D8,0))
+
+C11: "Category Summary"
+C12: "Electronics Count:"      D12: =COUNTIF(C4:C8,"Electronics")
+C13: "Furniture Count:"        D13: =COUNTIF(C4:C8,"Furniture")
+C14: "Electronics Avg Price:"  D14: =AVERAGEIF(C4:C8,"Electronics",D4:D8)
+C15: "Furniture Avg Price:"    D15: =AVERAGEIF(C4:C8,"Furniture",D4:D8)</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Sorting:</strong> Organize data alphabetically, numerically, or by custom criteria</li>
+                                <li><strong>Filtering:</strong> Display only rows that meet specific criteria</li>
+                                <li><strong>Data Validation:</strong> Restrict data entry to specific types or ranges</li>
+                                <li><strong>Tables:</strong> Convert ranges to tables for automatic formatting and filtering</li>
+                                <li><strong>Remove Duplicates:</strong> Clean data by eliminating duplicate entries</li>
+                                <li><strong>Text to Columns:</strong> Split data from one column into multiple columns</li>
+                                <li><strong>IF Function:</strong> Perform conditional operations based on criteria</li>
+                                <li><strong>COUNTIF/SUMIF/AVERAGEIF:</strong> Conditional counting, summing, and averaging</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CHARTS & GRAPHS</h1>
+                    <h3>Learn to create visual representations of data</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Data Visualization with Charts</span></h1>
+                    <p>Charts and graphs transform numerical data into visual representations that make trends and patterns easier to understand. Excel offers various chart types suitable for different data visualization needs, from simple column charts to complex combination charts.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Chart Data</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">A1: "Quarterly Sales Data"
+A3: "Quarter"    B3: "Product A"  C3: "Product B"  D3: "Product C"  E3: "Total"
+A4: "Q1"         B4: 15000        C4: 12000        D4: 9000         E4: =SUM(B4:D4)
+A5: "Q2"         B5: 18000        C5: 14000        D5: 11000        E5: =SUM(B5:D5)
+A6: "Q3"         B6: 22000        C6: 16000        D6: 13000        E6: =SUM(B6:D6)
+A7: "Q4"         B7: 25000        C7: 19000        D7: 15000        E7: =SUM(B7:D7)
+A8: "Year Total" B8: =SUM(B4:B7)  C8: =SUM(C4:C7)  D8: =SUM(D4:D7)  E8: =SUM(E4:E7)
+
+A10: "Sales Growth Analysis"
+A11: "Product"   B11: "Q1 Sales"  C11: "Q4 Sales"  D11: "Growth %"
+A12: "Product A" B12: 15000       C12: 25000       D12: =(C12-B12)/B12
+A13: "Product B" B13: 12000       C13: 19000       D13: =(C13-B13)/B13
+A14: "Product C" B14: 9000        C14: 15000       D14: =(C14-B14)/B14
+
+A16: "Recommended Charts:"
+A17: "1. Column Chart - Compare quarterly sales across products"
+A18: "2. Line Chart - Show sales trends over time"
+A19: "3. Pie Chart - Display product contribution to total sales"
+A20: "4. Combo Chart - Combine column and line charts"</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Column Charts:</strong> Compare values across categories</li>
+                                <li><strong>Line Charts:</strong> Show trends over time</li>
+                                <li><strong>Pie Charts:</strong> Display parts of a whole (percentages)</li>
+                                <li><strong>Bar Charts:</strong> Horizontal version of column charts</li>
+                                <li><strong>Area Charts:</strong> Show magnitude of change over time</li>
+                                <li><strong>Scatter Plots:</strong> Display relationships between variables</li>
+                                <li><strong>Chart Elements:</strong> Titles, axes, legends, data labels, and gridlines</li>
+                                <li><strong>Chart Styles:</strong> Predefined formatting options for quick customization</li>
+                                <li><strong>Dynamic Charts:</strong> Charts that update automatically when data changes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PIVOT TABLES</h1>
+                    <h3>Learn to summarize and analyze large datasets</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Data Analysis with PivotTables</span></h1>
+                    <p>PivotTables are one of Excel's most powerful features for data analysis. They allow you to summarize, analyze, explore, and present large amounts of data efficiently. With PivotTables, you can quickly transform columns of data into meaningful reports.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PivotTable Data</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">A1: "Sales Transactions"
+A3: "Date"       B3: "Region"    C3: "Salesperson"  D3: "Product"   E3: "Units"  F3: "Revenue"
+A4: "2023-01-05" B4: "North"     C4: "John Smith"   D4: "Laptop"    E4: 3        F4: 2699.97
+A5: "2023-01-12" B5: "South"     C5: "Jane Doe"     D5: "Tablet"    E5: 5        F5: 2499.95
+A6: "2023-01-18" B6: "East"      C6: "Bob Johnson"  D6: "Phone"     E6: 8        F6: 6399.92
+A7: "2023-02-02" B7: "West"      C7: "Alice Brown"  D7: "Laptop"    E7: 2        F7: 1799.98
+A8: "2023-02-14" B8: "North"     C8: "John Smith"   D8: "Tablet"    E8: 4        F8: 1999.96
+A9: "2023-02-21" B9: "South"     C9: "Jane Doe"     D9: "Phone"     E9: 6        F9: 4799.94
+A10: "2023-03-05" B10: "East"    C10: "Bob Johnson" D10: "Laptop"   E10: 5       F10: 4499.95
+A11: "2023-03-15" B11: "West"    C11: "Alice Brown" D11: "Tablet"   E11: 7       F11: 3499.93
+
+A13: "PivotTable Analysis Examples:"
+A14: "1. Total revenue by region"
+A15: "2. Sales performance by salesperson"
+A16: "3. Monthly sales trends"
+A17: "4. Product performance across regions"
+A18: "5. Average transaction value by product"
+
+A20: "Key PivotTable Fields:"
+A21: "ROWS: Categorizes data (Region, Salesperson, Product)"
+A22: "COLUMNS: Creates additional categorization (Date by month)"
+A23: "VALUES: Calculations to perform (Sum of Revenue, Count of Transactions)"
+A24: "FILTERS: Limits data included in the PivotTable"</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Data Source:</strong> PivotTables work with organized data in tabular format</li>
+                                <li><strong>Field List:</strong> Drag and drop fields to Rows, Columns, Values, or Filters areas</li>
+                                <li><strong>Value Field Settings:</strong> Change calculations (Sum, Count, Average, etc.)</li>
+                                <li><strong>Grouping:</strong> Group dates by months, quarters, or years</li>
+                                <li><strong>Slicers:</strong> Interactive filters for easy data segmentation</li>
+                                <li><strong>PivotCharts:</strong> Dynamic charts linked to PivotTables</li>
+                                <li><strong>Refresh Data:</strong> Update PivotTables when source data changes</li>
+                                <li><strong>Calculated Fields:</strong> Create custom calculations within PivotTables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>VBA MACROS</h1>
+                    <h3>Learn to automate tasks with Visual Basic for Applications</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" class="module-icon" alt="Excel Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Automation with VBA</span></h1>
+                    <p>Visual Basic for Applications (VBA) is Excel's programming language that allows you to automate repetitive tasks, create custom functions, and build user interfaces. With VBA, you can extend Excel's functionality beyond standard features.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">VBA Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">' Example 1: Simple Macro to Format Cells
+Sub FormatSalesReport()
+    ' Select the active worksheet
+    Dim ws As Worksheet
+    Set ws = ActiveSheet
+    
+    ' Format headers
+    With ws.Range("A1:F1")
+        .Font.Bold = True
+        .Font.Size = 14
+        .Interior.Color = RGB(200, 200, 200)
+        .HorizontalAlignment = xlCenter
+    End With
+    
+    ' Format numbers as currency
+    ws.Range("F2:F100").NumberFormat = "$#,##0.00"
+    
+    ' Auto-fit columns for better visibility
+    ws.Columns("A:F").AutoFit
+    
+    ' Add a message box
+    MsgBox "Sales report formatted successfully!", vbInformation
+End Sub
+
+' Example 2: Function to Calculate Bonus
+Function CalculateBonus(sales As Double, target As Double) As Double
+    If sales >= target Then
+        CalculateBonus = sales * 0.1  ' 10% bonus for meeting target
+    ElseIf sales >= target * 0.8 Then
+        CalculateBonus = sales * 0.05 ' 5% bonus for reaching 80% of target
+    Else
+        CalculateBonus = 0            ' No bonus
+    End If
+End Function
+
+' Example 3: Loop Through Data
+Sub ProcessSalesData()
+    Dim lastRow As Long
+    lastRow = Cells(Rows.Count, 1).End(xlUp).Row
+    
+    Dim i As Long
+    For i = 2 To lastRow
+        ' Check if sales exceed $10,000
+        If Cells(i, 6).Value > 10000 Then
+            Cells(i, 7).Value = "High Performer"
+            Cells(i, 7).Interior.Color = RGB(146, 208, 80) ' Green
+        Else
+            Cells(i, 7).Value = "Standard"
+            Cells(i, 7).Interior.Color = RGB(255, 255, 255) ' White
+        End If
+    Next i
+End Sub</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>VBA Editor:</strong> Access with Alt+F11 to write and edit code</li>
+                                <li><strong>Modules:</strong> Containers for VBA code (Insert > Module)</li>
+                                <li><strong>Sub Procedures:</strong> Perform actions (macros)</li>
+                                <li><strong>Functions:</strong> Return values and can be used in formulas</li>
+                                <li><strong>Variables:</strong> Store data for manipulation (Dim statement)</li>
+                                <li><strong>Loops:</strong> Repeat actions (For...Next, Do...Loop)</li>
+                                <li><strong>Conditionals:</strong> Make decisions (If...Then...Else)</li>
+                                <li><strong>Objects:</strong> Work with Excel elements (Worksheets, Ranges, Charts)</li>
+                                <li><strong>Events:</strong> Trigger code when specific actions occur</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>PRACTICE PLAYGROUND</h1>
+                    <h3>Experiment with what you've learned</h3>
+                    <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your Excel Playground: <span>Try Your Own Formulas</span></h1>
+                    <p>Use this space to experiment with everything you've learned. Try creating different Excel formulas, data structures, and analysis techniques. This is your sandbox to practice and explore Excel functionality.</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Excel Practice</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false">A1: "Excel Practice Playground"
+A3: "Try creating your own formulas and data structures below:"
+A5: "Sample Data Table"
+A6: "Category"   B6: "Item"      C6: "Price"    D6: "Quantity"  E6: "Total"
+A7: "Electronics" B7: "Laptop"   C7: 1200       D7: 5           E7: =C7*D7
+A8: "Furniture"   B8: "Desk"     C8: 450        D8: 3           E8: =C8*D8
+A9: "Office"      B9: "Chair"    C9: 150        D9: 10          E9: =C9*D9
+A10: "Total Value:" B10: =SUM(E7:E9)
+
+A12: "Practice Formulas:"
+A13: "Average Price:" B13: =AVERAGE(C7:C9)
+A14: "Max Quantity:"  B14: =MAX(D7:D9)
+A15: "Items > $300:"  B15: =COUNTIF(C7:C9,">300")
+
+A17: "Try These Challenges:"
+A18: "1. Create a budget tracker with income and expenses"
+A19: "2. Build a gradebook with weighted averages"
+A20: "3. Design a sales commission calculator"
+A21: "4. Create a loan amortization schedule"
+A22: "5. Build a dynamic dashboard with charts"
+
+A24: "Remember Excel Tips:"
+A25: "â€¢ Use F2 to edit cells directly"
+A26: "â€¢ Ctrl+Arrow keys to navigate quickly"
+A27: "â€¢ F4 to toggle between relative/absolute references"
+A28: "â€¢ Alt+= to auto-sum selected cells"
+A29: "â€¢ Ctrl+Shift+L to toggle filters"</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a personal budget tracker with:
+                                <ul>
+                                    <li>Income and expense categories</li>
+                                    <li>Monthly summaries</li>
+                                    <li>Percentage calculations</li>
+                                    <li>Visual charts for spending patterns</li>
+                                </ul>
+                            </li>
+                            <li>Build a student gradebook with:
+                                <ul>
+                                    <li>Weighted averages for assignments</li>
+                                    <li>Conditional formatting for grades</li>
+                                    <li>Class statistics (average, median, high/low)</li>
+                                    <li>Progress tracking over time</li>
+                                </ul>
+                            </li>
+                            <li>Design a business dashboard with:
+                                <ul>
+                                    <li>Sales data by region and product</li>
+                                    <li>KPIs (Key Performance Indicators)</li>
+                                    <li>Interactive filters with slicers</li>
+                                    <li>Trend analysis charts</li>
+                                </ul>
+                            </li>
+                            <li>Create an inventory management system with:
+                                <ul>
+                                    <li>Stock levels and reorder points</li>
+                                    <li>Value calculations</li>
+                                    <li>Supplier information</li>
+                                    <li>Automated low-stock alerts</li>
+                                </ul>
+                            </li>
+                            <li>Combine all concepts into a comprehensive business solution</li>
+                        </ol>
+                        
+                        <h3>Tips & Resources:</h3>
+                        <ul>
+                            <li>Use named ranges to make formulas more readable</li>
+                            <li>Experiment with different chart types for various data visualizations</li>
+                            <li>Try conditional formatting to highlight important data points</li>
+                            <li>Practice with Excel's built-in templates for common business needs</li>
+                            <li>Explore Power Query for advanced data transformation</li>
+                            <li>Learn about Excel's new dynamic array functions (FILTER, SORT, UNIQUE)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive Excel courses, advanced projects, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Premium Courses</h3>
+                        <p>Access our entire library of advanced Excel courses and exclusive content</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized Excel certificates to showcase your skills</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from Excel experts</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Excel Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Excel Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Excel Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SkillMynte</h3>
+                        <p>SkillMynte is a premium learning platform dedicated to helping professionals master Excel and data analysis skills through interactive courses and hands-on practice.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Popular Courses</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Excel Fundamentals</a></li>
+                            <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced Formulas</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Data Analysis with PivotTables</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Dashboard Creation</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> VBA Automation</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the professional community</p>
+                </div>
+            </footer>
+
+            <script>
+                // Function to run code in preview
+                function runCode(editorId, outputId) {
+                    const editor = document.getElementById(editorId);
+                    const output = document.getElementById(outputId);
+                    
+                    try {
+                        // For Excel content, we'll display it in a table format
+                        const content = editor.value;
+                        const lines = content.split('\n');
+                        let html = '<div style="overflow-x: auto;"><table style="border-collapse: collapse; width: 100%; font-family: monospace;">';
+                        
+                        lines.forEach(line => {
+                            if (line.trim() === '') return;
+                            
+                            // Check if line contains Excel-like content (cell references or formulas)
+                            if (line.includes(':') || line.includes('=') || line.match(/[A-Z][0-9]+:/)) {
+                                html += '<tr>';
+                                const cells = line.split(/\t+/);
+                                cells.forEach(cell => {
+                                    // Highlight formulas
+                                    if (cell.trim().startsWith('=')) {
+                                        html += `<td style="border: 1px solid #ddd; padding: 8px; background-color: #f0f8ff;">${cell}</td>`;
+                                    } else {
+                                        html += `<td style="border: 1px solid #ddd; padding: 8px;">${cell}</td>`;
+                                    }
+                                });
+                                html += '</tr>';
+                            } else {
+                                // Regular text line
+                                html += `<tr><td colspan="10" style="padding: 8px 0; border-bottom: 1px solid #eee;">${line}</td></tr>`;
+                            }
+                        });
+                        
+                        html += '</table></div>';
+                        output.innerHTML = html;
+                    } catch (error) {
+                        output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+                    }
+                }
+                
+                // Initialize all editors with their default output
+                document.addEventListener('DOMContentLoaded', function() {
+                    // Run all code editors on load
+                    runCode('editor-1', 'output-1');
+                    runCode('editor-2', 'output-2');
+                    runCode('editor-3', 'output-3');
+                    runCode('editor-4', 'output-4');
+                    runCode('editor-5', 'output-5');
+                    runCode('editor-6', 'output-6');
+                    runCode('playground-editor', 'playground-output');
+                    
+                    // Add event listeners to all run buttons in editor headers
+                    document.querySelectorAll('.run-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const output = editorContainer.querySelector('.preview-container');
+                            runCode(editor.id, output.id);
+                        });
+                    });
+                    
+                    // Add reset functionality
+                    document.querySelectorAll('.reset-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const originalContent = editor.dataset.original || editor.defaultValue;
+                            editor.value = originalContent;
+                            runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                        });
+                    });
+                    
+                    // Store original content for reset functionality
+                    document.querySelectorAll('.code-editor').forEach(editor => {
+                        editor.dataset.original = editor.value;
+                    });
+
+                    // Handle navbar scroll effect
+                    window.addEventListener('scroll', function() {
+                        const navbar = document.getElementById('navbar');
+                        if (window.scrollY > 50) {
+                            navbar.classList.add('scrolled');
+                        } else {
+                            navbar.classList.remove('scrolled');
+                        }
+                    });
+
+                    // Handle mobile menu toggle
+                    document.getElementById('menuToggle').addEventListener('click', function() {
+                        const navMenu = document.querySelector('.nav-menu');
+                        const sidebar = document.getElementById('sidebar');
+                        navMenu.classList.toggle('active');
+                        sidebar.classList.toggle('active');
+                        
+                        if (navMenu.classList.contains('active')) {
+                            this.innerHTML = '<i class="fas fa-times"></i>';
+                        } else {
+                            this.innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                    });
+
+                    // Handle preloader
+                    window.addEventListener('load', function() {
+                        const preloader = document.getElementById('preloader');
+                        setTimeout(function() {
+                            preloader.classList.add('fade-out');
+                        }, 1500);
+                    });
+
+                    // Level filtering functionality
+                    const levelButtons = document.querySelectorAll('.level-btn');
+                    const modules = document.querySelectorAll('.course-module');
+                    
+                    levelButtons.forEach(button => {
+                        button.addEventListener('click', function() {
+                            const level = this.getAttribute('data-level');
+                            
+                            // Remove active class from all buttons
+                            levelButtons.forEach(btn => btn.classList.remove('active'));
+                            // Add active class to clicked button
+                            this.classList.add('active');
+                            
+                            if (level === 'all') {
+                                // Show all modules
+                                modules.forEach(module => {
+                                    module.style.display = 'flex';
+                                });
+                            } else if (level === 'advanced') {
+                                // Scroll to premium section for advanced content
+                                document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                                
+                                // Hide all modules (since advanced content is in premium)
+                                modules.forEach(module => {
+                                    module.style.display = 'none';
+                                });
+                            } else {
+                                // Show modules with matching difficulty
+                                modules.forEach(module => {
+                                    const difficulty = module.getAttribute('data-difficulty');
+                                    if (difficulty === level) {
+                                        module.style.display = 'flex';
+                                    } else {
+                                        module.style.display = 'none';
+                                    }
+                                });
+                            }
+                        });
+                    });
+
+                    // Search functionality
+                    const searchInput = document.getElementById('search-input');
+                    
+                    searchInput.addEventListener('input', function() {
+                        const searchTerm = this.value.toLowerCase();
+                        
+                        modules.forEach(module => {
+                            const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                            const moduleContent = module.textContent.toLowerCase();
+                            
+                            if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    });
+                });
+                
+                // Smooth scrolling for sidebar links
+                document.querySelectorAll('.sidebar-item').forEach(item => {
+                    item.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Remove active class from all items
+                        document.querySelectorAll('.sidebar-item').forEach(i => {
+                            i.classList.remove('active');
+                        });
+                        
+                        // Add active class to clicked item
+                        this.classList.add('active');
+                        
+                        // Close mobile menu if open
+                        if (window.innerWidth <= 1024) {
+                            document.querySelector('.nav-menu').classList.remove('active');
+                            document.querySelector('.sidebar').classList.remove('active');
+                            document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                        
+                        // Scroll to section
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    });
+                });
+            </script>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free bootstrap course.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Bootstrap Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Grid System
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Components
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Forms & Utilities
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Responsive Design
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-bootstrap bootstrap-icon"></i> Customization
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-bootstrap bootstrap-icon"></i> Bootstrap & CSS
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-java java-icon"></i> Java
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 1: Bootstrap Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 2: Grid System</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 3: Components</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 4: Forms & Utilities</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 5: Responsive Design</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-bootstrap bootstrap-icon"></i>
+            <span>Module 6: Customization</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>BOOTSTRAP BASICS</h1>
+                    <h3>Learn the fundamental concepts of Bootstrap</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Introduction to Bootstrap</span></h1>
+                    <p>Bootstrap is a powerful front-end framework for building responsive, mobile-first websites. It provides pre-designed components, utilities, and a responsive grid system that makes web development faster and easier. Bootstrap helps create consistent, professional-looking websites without writing extensive CSS.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Bootstrap Page&lt;/title&gt;
+    &lt;!-- Bootstrap CSS --&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container mt-5"&gt;
+        &lt;h1 class="text-primary"&gt;Hello Bootstrap!&lt;/h1&gt;
+        &lt;p class="lead"&gt;This is my first Bootstrap page.&lt;/p&gt;
+        &lt;p&gt;Edit this code and click "Run" to see your changes!&lt;/p&gt;
+        
+        &lt;button class="btn btn-success"&gt;Success Button&lt;/button&gt;
+        &lt;button class="btn btn-outline-primary"&gt;Outline Button&lt;/button&gt;
+        
+        &lt;div class="alert alert-info mt-3"&gt;
+            &lt;strong&gt;Info!&lt;/strong&gt; This is an alert message.
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;!-- Bootstrap JS --&gt;
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap is a CSS framework that provides pre-designed components</li>
+                                <li>Include Bootstrap CSS and JS via CDN for quick setup</li>
+                                <li>The <code>container</code> class provides a responsive fixed-width container</li>
+                                <li>Utility classes like <code>mt-5</code> (margin-top) and <code>text-primary</code> quickly style elements</li>
+                                <li>Bootstrap buttons come in various colors and styles</li>
+                                <li>Alerts provide contextual feedback messages</li>
+                                <li>Bootstrap's grid system makes responsive layouts easy</li>
+                                <li>Always include the viewport meta tag for proper mobile rendering</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>GRID SYSTEM</h1>
+                    <h3>Learn Bootstrap's powerful responsive grid system</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Bootstrap Grid System</span></h1>
+                    <p>Bootstrap's grid system uses a series of containers, rows, and columns to layout and align content. It's built with flexbox and is fully responsive. The grid system allows up to 12 columns across the page, which can be grouped together to create wider columns.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">&lt;div class="container"&gt;
+    &lt;h2 class="text-center mb-4"&gt;Bootstrap Grid System&lt;/h2&gt;
+    
+    &lt;div class="row mb-4"&gt;
+        &lt;div class="col-md-4"&gt;
+            &lt;div class="p-3 bg-primary text-white rounded"&gt;Column 1 (4 units)&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-4"&gt;
+            &lt;div class="p-3 bg-success text-white rounded"&gt;Column 2 (4 units)&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-4"&gt;
+            &lt;div class="p-3 bg-warning text-dark rounded"&gt;Column 3 (4 units)&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row mb-4"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="p-3 bg-info text-white rounded"&gt;Column 1 (6 units)&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="p-3 bg-danger text-white rounded"&gt;Column 2 (6 units)&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row mb-4"&gt;
+        &lt;div class="col-md-3"&gt;
+            &lt;div class="p-3 bg-secondary text-white rounded"&gt;Column 1 (3 units)&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="p-3 bg-dark text-white rounded"&gt;Column 2 (6 units)&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-3"&gt;
+            &lt;div class="p-3 bg-light text-dark rounded"&gt;Column 3 (3 units)&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;h3 class="mt-5"&gt;Responsive Grid&lt;/h3&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+            &lt;div class="p-3 border rounded text-center"&gt;
+                &lt;small&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/small&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+            &lt;div class="p-3 border rounded text-center"&gt;
+                &lt;small&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/small&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+            &lt;div class="p-3 border rounded text-center"&gt;
+                &lt;small&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/small&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+            &lt;div class="p-3 border rounded text-center"&gt;
+                &lt;small&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/small&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap's grid system is based on a 12-column layout</li>
+                                <li>Use <code>.container</code> or <code>.container-fluid</code> as a wrapper</li>
+                                <li>Rows (<code>.row</code>) contain columns (<code>.col-*</code>)</li>
+                                <li>Columns automatically adjust width based on screen size</li>
+                                <li>Breakpoint prefixes: xs (default), sm, md, lg, xl, xxl</li>
+                                <li>You can mix breakpoint classes for complex responsive layouts</li>
+                                <li>Columns without specified width will automatically equal width</li>
+                                <li>Use spacing utilities like <code>mb-4</code> for margins and padding</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>COMPONENTS</h1>
+                    <h3>Learn Bootstrap's pre-built UI components</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Bootstrap Components</span></h1>
+                    <p>Bootstrap comes with dozens of reusable components built to provide buttons, navigation, alerts, cards, and much more. These components are designed to work seamlessly with the grid system and provide consistent styling across your application.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">&lt;div class="container"&gt;
+    &lt;h2 class="text-center mb-4"&gt;Bootstrap Components&lt;/h2&gt;
+    
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;h3&gt;Buttons&lt;/h3&gt;
+            &lt;button class="btn btn-primary"&gt;Primary&lt;/button&gt;
+            &lt;button class="btn btn-secondary"&gt;Secondary&lt;/button&gt;
+            &lt;button class="btn btn-success"&gt;Success&lt;/button&gt;
+            &lt;button class="btn btn-danger"&gt;Danger&lt;/button&gt;
+            &lt;button class="btn btn-warning"&gt;Warning&lt;/button&gt;
+            &lt;button class="btn btn-info"&gt;Info&lt;/button&gt;
+            &lt;button class="btn btn-light"&gt;Light&lt;/button&gt;
+            &lt;button class="btn btn-dark"&gt;Dark&lt;/button&gt;
+            &lt;button class="btn btn-link"&gt;Link&lt;/button&gt;
+            
+            &lt;h3 class="mt-4"&gt;Outline Buttons&lt;/h3&gt;
+            &lt;button class="btn btn-outline-primary"&gt;Primary&lt;/button&gt;
+            &lt;button class="btn btn-outline-secondary"&gt;Secondary&lt;/button&gt;
+            &lt;button class="btn btn-outline-success"&gt;Success&lt;/button&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="col-md-6"&gt;
+            &lt;h3&gt;Cards&lt;/h3&gt;
+            &lt;div class="card" style="width: 18rem;"&gt;
+                &lt;img src="https://via.placeholder.com/286x180" class="card-img-top" alt="..."&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card Title&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;Some quick example text to build on the card title.&lt;/p&gt;
+                    &lt;a href="#" class="btn btn-primary"&gt;Go somewhere&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row mt-4"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;h3&gt;Alerts&lt;/h3&gt;
+            &lt;div class="alert alert-primary" role="alert"&gt;
+                A simple primary alertâ€”check it out!
+            &lt;/div&gt;
+            &lt;div class="alert alert-success" role="alert"&gt;
+                &lt;h4 class="alert-heading"&gt;Well done!&lt;/h4&gt;
+                &lt;p&gt;You successfully read this important alert message.&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="col-md-6"&gt;
+            &lt;h3&gt;Badges&lt;/h3&gt;
+            &lt;h4&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h4&gt;
+            &lt;button type="button" class="btn btn-primary"&gt;
+                Notifications &lt;span class="badge bg-danger"&gt;4&lt;/span&gt;
+            &lt;/button&gt;
+            
+            &lt;h3 class="mt-4"&gt;Progress Bars&lt;/h3&gt;
+            &lt;div class="progress mb-2"&gt;
+                &lt;div class="progress-bar" role="progressbar" style="width: 25%"&gt;25%&lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div class="progress mb-2"&gt;
+                &lt;div class="progress-bar bg-success" role="progressbar" style="width: 50%"&gt;50%&lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap provides a wide variety of pre-styled components</li>
+                                <li>Buttons come in multiple colors and styles (solid, outline, etc.)</li>
+                                <li>Cards are flexible containers for content with headers and footers</li>
+                                <li>Alerts provide contextual feedback messages for users</li>
+                                <li>Badges are small count and labeling components</li>
+                                <li>Progress bars show the completion status of a process</li>
+                                <li>All components are fully responsive and accessible</li>
+                                <li>Components can be customized with utility classes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FORMS & UTILITIES</h1>
+                    <h3>Learn Bootstrap form controls and utility classes</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Forms and Utility Classes</span></h1>
+                    <p>Bootstrap provides extensive styling for form controls and a comprehensive set of utility classes for quick styling. Form controls are properly styled with consistent cross-browser rendering, while utility classes help you quickly modify elements without writing custom CSS.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">&lt;div class="container"&gt;
+    &lt;h2 class="text-center mb-4"&gt;Bootstrap Forms&lt;/h2&gt;
+    
+    &lt;div class="row justify-content-center"&gt;
+        &lt;div class="col-md-8"&gt;
+            &lt;form&gt;
+                &lt;div class="mb-3"&gt;
+                    &lt;label for="exampleInputEmail1" class="form-label"&gt;Email address&lt;/label&gt;
+                    &lt;input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"&gt;
+                    &lt;div id="emailHelp" class="form-text"&gt;We'll never share your email with anyone else.&lt;/div&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="mb-3"&gt;
+                    &lt;label for="exampleInputPassword1" class="form-label"&gt;Password&lt;/label&gt;
+                    &lt;input type="password" class="form-control" id="exampleInputPassword1"&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="mb-3"&gt;
+                    &lt;label for="exampleFormControlTextarea1" class="form-label"&gt;Example textarea&lt;/label&gt;
+                    &lt;textarea class="form-control" id="exampleFormControlTextarea1" rows="3"&gt;&lt;/textarea&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="mb-3"&gt;
+                    &lt;label for="formFile" class="form-label"&gt;Default file input example&lt;/label&gt;
+                    &lt;input class="form-control" type="file" id="formFile"&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="mb-3 form-check"&gt;
+                    &lt;input type="checkbox" class="form-check-input" id="exampleCheck1"&gt;
+                    &lt;label class="form-check-label" for="exampleCheck1"&gt;Check me out&lt;/label&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="mb-3"&gt;
+                    &lt;label class="form-label"&gt;Radio buttons&lt;/label&gt;
+                    &lt;div class="form-check"&gt;
+                        &lt;input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1"&gt;
+                        &lt;label class="form-check-label" for="flexRadioDefault1"&gt;
+                            Default radio
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;div class="form-check"&gt;
+                        &lt;input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked&gt;
+                        &lt;label class="form-check-label" for="flexRadioDefault2"&gt;
+                            Default checked radio
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                
+                &lt;button type="submit" class="btn btn-primary"&gt;Submit&lt;/button&gt;
+                &lt;button type="reset" class="btn btn-secondary"&gt;Reset&lt;/button&gt;
+            &lt;/form&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;h3 class="mt-5"&gt;Utility Classes Examples&lt;/h3&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="p-3 mb-2 bg-primary text-white"&gt;.bg-primary&lt;/div&gt;
+            &lt;div class="p-3 mb-2 bg-success text-white"&gt;.bg-success&lt;/div&gt;
+            &lt;div class="p-3 mb-2 bg-warning text-dark"&gt;.bg-warning&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="p-3 mb-2 border"&gt;.border&lt;/div&gt;
+            &lt;div class="p-3 mb-2 border border-primary"&gt;.border-primary&lt;/div&gt;
+            &lt;div class="p-3 mb-2 rounded bg-light"&gt;.rounded&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap forms use the <code>.form-control</code> class for inputs</li>
+                                <li>Form labels use <code>.form-label</code> for proper spacing</li>
+                                <li>Form text helpers use <code>.form-text</code> for secondary text</li>
+                                <li>Checkboxes and radios use <code>.form-check</code> and related classes</li>
+                                <li>Utility classes provide quick styling without custom CSS</li>
+                                <li>Spacing utilities: <code>m-*</code> for margin, <code>p-*</code> for padding</li>
+                                <li>Color utilities: <code>bg-*</code> for background, <code>text-*</code> for text color</li>
+                                <li>Border utilities: <code>border</code>, <code>border-*</code> for border styling</li>
+                                <li>Display utilities: <code>d-*</code> for controlling display property</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>RESPONSIVE DESIGN</h1>
+                    <h3>Learn to create responsive layouts with Bootstrap</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Responsive Design with Bootstrap</span></h1>
+                    <p>Bootstrap's responsive design features allow you to create websites that work perfectly on all device sizes. Through its grid system, responsive utilities, and component behaviors, Bootstrap makes it easy to build mobile-first, responsive interfaces.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">&lt;div class="container"&gt;
+    &lt;h2 class="text-center mb-4"&gt;Responsive Design&lt;/h2&gt;
+    
+    &lt;div class="row"&gt;
+        &lt;div class="col-12"&gt;
+            &lt;div class="p-3 mb-4 bg-light rounded"&gt;
+                &lt;h4&gt;Responsive Navigation&lt;/h4&gt;
+                &lt;nav class="navbar navbar-expand-lg navbar-light bg-light"&gt;
+                    &lt;div class="container-fluid"&gt;
+                        &lt;a class="navbar-brand" href="#"&gt;Navbar&lt;/a&gt;
+                        &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"&gt;
+                            &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+                        &lt;/button&gt;
+                        &lt;div class="collapse navbar-collapse" id="navbarNav"&gt;
+                            &lt;ul class="navbar-nav"&gt;
+                                &lt;li class="nav-item"&gt;
+                                    &lt;a class="nav-link active" href="#"&gt;Home&lt;/a&gt;
+                                &lt;/li&gt;
+                                &lt;li class="nav-item"&gt;
+                                    &lt;a class="nav-link" href="#"&gt;Features&lt;/a&gt;
+                                &lt;/li&gt;
+                                &lt;li class="nav-item"&gt;
+                                    &lt;a class="nav-link" href="#"&gt;Pricing&lt;/a&gt;
+                                &lt;/li&gt;
+                            &lt;/ul&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/nav&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row"&gt;
+        &lt;div class="col-12"&gt;
+            &lt;h4&gt;Responsive Images&lt;/h4&gt;
+            &lt;img src="https://via.placeholder.com/1200x400" class="img-fluid rounded mb-4" alt="Responsive image"&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row"&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3"&gt;
+            &lt;div class="card"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card 1&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;This card will stack on mobile.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3"&gt;
+            &lt;div class="card"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card 2&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;This card will stack on mobile.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3"&gt;
+            &lt;div class="card"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card 3&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;This card will stack on mobile.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3"&gt;
+            &lt;div class="card"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card 4&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;This card will stack on mobile.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="row mt-4"&gt;
+        &lt;div class="col-12"&gt;
+            &lt;h4&gt;Display Utilities&lt;/h4&gt;
+            &lt;div class="d-none d-md-block p-2 bg-primary text-white mb-2"&gt;Visible on medium screens and up&lt;/div&gt;
+            &lt;div class="d-block d-md-none p-2 bg-success text-white mb-2"&gt;Visible only on small screens&lt;/div&gt;
+            &lt;div class="d-lg-none p-2 bg-warning text-dark"&gt;Hidden on large screens&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap is mobile-first, meaning styles are applied from mobile up</li>
+                                <li>Responsive breakpoints: xs (&lt;576px), sm (â‰¥576px), md (â‰¥768px), lg (â‰¥992px), xl (â‰¥1200px), xxl (â‰¥1400px)</li>
+                                <li>Use <code>.img-fluid</code> for responsive images that scale with parent element</li>
+                                <li>Navbar automatically collapses on smaller screens with <code>.navbar-expand-*</code></li>
+                                <li>Display utilities (<code>.d-*</code>) control visibility based on screen size</li>
+                                <li>Grid columns automatically stack vertically on smaller screens</li>
+                                <li>Test responsiveness by resizing your browser window</li>
+                                <li>Always consider mobile experience first when designing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CUSTOMIZATION</h1>
+                    <h3>Learn to customize Bootstrap for your needs</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" class="module-icon" alt="Bootstrap Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Customizing Bootstrap</span></h1>
+                    <p>While Bootstrap provides a comprehensive set of styles out of the box, it's highly customizable. You can override default variables, create custom components, and extend Bootstrap's functionality to match your brand's unique design requirements.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Customized Bootstrap&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+    &lt;style&gt;
+        /* Custom CSS to override Bootstrap defaults */
+        :root {
+            --bs-primary: #04fc42;
+            --bs-primary-rgb: 4, 252, 66;
+            --bs-success: #03c734;
+        }
+        
+        .btn-primary {
+            --bs-btn-bg: var(--bs-primary);
+            --bs-btn-border-color: var(--bs-primary);
+            --bs-btn-hover-bg: #03c734;
+            --bs-btn-hover-border-color: #03c734;
+        }
+        
+        .navbar-brand {
+            font-weight: 800;
+            color: var(--bs-primary) !important;
+        }
+        
+        .custom-card {
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .skillmynte-bg {
+            background: linear-gradient(135deg, #04fc42 0%, #03c734 100%);
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm"&gt;
+        &lt;div class="container"&gt;
+            &lt;a class="navbar-brand" href="#"&gt;
+                &lt;i class="fas fa-code me-2"&gt;&lt;/i&gt;SKILLMYNTE
+            &lt;/a&gt;
+            &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"&gt;
+                &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;div class="collapse navbar-collapse" id="navbarNav"&gt;
+                &lt;ul class="navbar-nav ms-auto"&gt;
+                    &lt;li class="nav-item"&gt;
+                        &lt;a class="nav-link active" href="#"&gt;Home&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li class="nav-item"&gt;
+                        &lt;a class="nav-link" href="#"&gt;Courses&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li class="nav-item"&gt;
+                        &lt;a class="nav-link" href="#"&gt;About&lt;/a&gt;
+                    &lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+
+    &lt;div class="container my-5"&gt;
+        &lt;div class="row"&gt;
+            &lt;div class="col-12 text-center mb-5"&gt;
+                &lt;h1 class="display-4 fw-bold"&gt;Customized Bootstrap&lt;/h1&gt;
+                &lt;p class="lead"&gt;See how Bootstrap can be customized to match your brand&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="row"&gt;
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card custom-card h-100"&gt;
+                    &lt;div class="card-body text-center"&gt;
+                        &lt;div class="skillmynte-bg text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;"&gt;
+                            &lt;i class="fas fa-palette fa-2x"&gt;&lt;/i&gt;
+                        &lt;/div&gt;
+                        &lt;h5 class="card-title"&gt;Custom Colors&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Override Bootstrap's default color variables to match your brand identity.&lt;/p&gt;
+                        &lt;button class="btn btn-primary"&gt;Learn More&lt;/button&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card custom-card h-100"&gt;
+                    &lt;div class="card-body text-center"&gt;
+                        &lt;div class="skillmynte-bg text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;"&gt;
+                            &lt;i class="fas fa-shapes fa-2x"&gt;&lt;/i&gt;
+                        &lt;/div&gt;
+                        &lt;h5 class="card-title"&gt;Custom Components&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Create your own components that extend Bootstrap's functionality.&lt;/p&gt;
+                        &lt;button class="btn btn-outline-primary"&gt;Learn More&lt;/button&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="col-md-4 mb-4"&gt;
+                &lt;div class="card custom-card h-100"&gt;
+                    &lt;div class="card-body text-center"&gt;
+                        &lt;div class="skillmynte-bg text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;"&gt;
+                            &lt;i class="fas fa-mobile-alt fa-2x"&gt;&lt;/i&gt;
+                        &lt;/div&gt;
+                        &lt;h5 class="card-title"&gt;Responsive Design&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Ensure your customizations work perfectly across all device sizes.&lt;/p&gt;
+                        &lt;button class="btn btn-primary"&gt;Learn More&lt;/button&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="row mt-5"&gt;
+            &lt;div class="col-12"&gt;
+                &lt;div class="p-4 skillmynte-bg text-white rounded"&gt;
+                    &lt;h3&gt;Custom Utility Classes&lt;/h3&gt;
+                    &lt;p&gt;You can also create your own utility classes to extend Bootstrap's functionality.&lt;/p&gt;
+                    &lt;div class="d-flex gap-2 flex-wrap"&gt;
+                        &lt;span class="badge bg-light text-dark"&gt;.skillmynte-bg&lt;/span&gt;
+                        &lt;span class="badge bg-light text-dark"&gt;.custom-card&lt;/span&gt;
+                        &lt;span class="badge bg-light text-dark"&gt;.custom-shadow&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Bootstrap can be customized through CSS variables (custom properties)</li>
+                                <li>Override default variables to match your brand colors</li>
+                                <li>Create custom CSS classes that extend Bootstrap components</li>
+                                <li>Use SASS if you need more advanced customization options</li>
+                                <li>Custom utility classes can be created for repeated styles</li>
+                                <li>Always test customizations across different screen sizes</li>
+                                <li>Consider creating a custom build of Bootstrap for production</li>
+                                <li>Document your custom classes for team consistency</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>PRACTICE PLAYGROUND</h1>
+                    <h3>Experiment with what you've learned</h3>
+                    <i class="fab fa-bootstrap course-icon bootstrap-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your Bootstrap Playground: <span>Try Your Own Code</span></h1>
+                    <p>Use this space to experiment with everything you've learned about Bootstrap. Try combining different components, utilities, and grid layouts to create responsive designs. This is your sandbox to practice and explore Bootstrap's capabilities!</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">HTML</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Bootstrap Playground&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;
+    &lt;style&gt;
+        .custom-primary { background-color: #04fc42; }
+        .skillmynte-gradient {
+            background: linear-gradient(135deg, #04fc42 0%, #03c734 100%);
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container my-5"&gt;
+        &lt;div class="row"&gt;
+            &lt;div class="col-12 text-center"&gt;
+                &lt;h1 class="display-4 fw-bold mb-4"&gt;Bootstrap Playground&lt;/h1&gt;
+                &lt;p class="lead"&gt;Edit this code to experiment with Bootstrap components and utilities&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="row mt-4"&gt;
+            &lt;div class="col-md-6"&gt;
+                &lt;div class="card shadow-sm"&gt;
+                    &lt;div class="card-body"&gt;
+                        &lt;h5 class="card-title"&gt;Try These Ideas:&lt;/h5&gt;
+                        &lt;ul class="list-group list-group-flush"&gt;
+                            &lt;li class="list-group-item"&gt;Create a responsive navigation bar&lt;/li&gt;
+                            &lt;li class="list-group-item"&gt;Build a card layout with different sizes&lt;/li&gt;
+                            &lt;li class="list-group-item"&gt;Design a contact form with validation&lt;/li&gt;
+                            &lt;li class="list-group-item"&gt;Experiment with the grid system&lt;/li&gt;
+                            &lt;li class="list-group-item"&gt;Try different color utilities&lt;/li&gt;
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="col-md-6"&gt;
+                &lt;div class="card skillmynte-gradient text-white"&gt;
+                    &lt;div class="card-body text-center"&gt;
+                        &lt;i class="fas fa-rocket fa-3x mb-3"&gt;&lt;/i&gt;
+                        &lt;h5 class="card-title"&gt;SkillMynte Colors&lt;/h5&gt;
+                        &lt;p class="card-text"&gt;Try using the SkillMynte color scheme in your designs&lt;/p&gt;
+                        &lt;div class="d-flex justify-content-center gap-2"&gt;
+                            &lt;span class="badge bg-light text-dark"&gt;#04fc42&lt;/span&gt;
+                            &lt;span class="badge bg-light text-dark"&gt;#03c734&lt;/span&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="row mt-4"&gt;
+            &lt;div class="col-12"&gt;
+                &lt;div class="alert alert-info"&gt;
+                    &lt;h6&gt;Tips for Experimenting:&lt;/h6&gt;
+                    &lt;ul class="mb-0"&gt;
+                        &lt;li&gt;Resize your browser to test responsiveness&lt;/li&gt;
+                        &lt;li&gt;Try combining multiple utility classes&lt;/li&gt;
+                        &lt;li&gt;Check Bootstrap documentation for more components&lt;/li&gt;
+                        &lt;li&gt;Don't forget to include the Bootstrap JS for interactive components&lt;/li&gt;
+                    &lt;/ul&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a responsive portfolio page with:
+                                <ul>
+                                    <li>Navigation bar that collapses on mobile</li>
+                                    <li>Hero section with a call-to-action button</li>
+                                    <li>Projects grid using cards</li>
+                                    <li>Contact form with validation</li>
+                                </ul>
+                            </li>
+                            <li>Build a blog layout with:
+                                <ul>
+                                    <li>Sidebar for categories</li>
+                                    <li>Main content area for posts</li>
+                                    <li>Responsive image galleries</li>
+                                    <li>Pagination component</li>
+                                </ul>
+                            </li>
+                            <li>Design an e-commerce product page with:
+                                <ul>
+                                    <li>Product image carousel</li>
+                                    <li>Product details section</li>
+                                    <li>Customer reviews</li>
+                                    <li>Related products grid</li>
+                                </ul>
+                            </li>
+                            <li>Create a dashboard interface with:
+                                <ul>
+                                    <li>Sidebar navigation</li>
+                                    <li>Statistics cards</li>
+                                    <li>Data tables</li>
+                                    <li>Charts or graphs</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        
+                        <h3>Resources:</h3>
+                        <ul>
+                            <li><a href="https://getbootstrap.com/docs/" target="_blank">Official Bootstrap Documentation</a></li>
+                            <li><a href="https://getbootstrap.com/docs/5.3/components/" target="_blank">Bootstrap Components</a></li>
+                            <li><a href="https://getbootstrap.com/docs/5.3/utilities/" target="_blank">Bootstrap Utilities</a></li>
+                            <li><a href="https://getbootstrap.com/docs/5.3/examples/" target="_blank">Bootstrap Examples</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Premium Courses</h3>
+                        <p>Access our entire library of advanced courses and exclusive content</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized certificates to showcase your skills</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from industry experts</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"></a><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About SkillMynte</h3>
+                <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master web technologies through interactive courses and hands-on practice.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                    <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Popular Courses</h3>
+                <ul class="footer-links">
+                    <li><a href="free bootstrap course.html"><i class="fas fa-chevron-right"></i> Bootstrap Fundamentals</a></li>
+                    <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+                    <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> React.js Development</a></li>
+                    <li><a href="free node.js.html"><i class="fas fa-chevron-right"></i> Node.js Backend</a></li>
+                    <li><a href="free python course.html"><i class="fas fa-chevron-right"></i> Python for Beginners</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Function to run code in preview
+        function runCode(editorId, outputId) {
+            const editor = document.getElementById(editorId);
+            const output = document.getElementById(outputId);
+            
+            try {
+                output.innerHTML = editor.value;
+            } catch (error) {
+                output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+            }
+        }
+        
+        // Initialize all editors with their default output
+        document.addEventListener('DOMContentLoaded', function() {
+            // Run all code editors on load
+            runCode('editor-1', 'output-1');
+            runCode('editor-2', 'output-2');
+            runCode('editor-3', 'output-3');
+            runCode('editor-4', 'output-4');
+            runCode('editor-5', 'output-5');
+            runCode('editor-6', 'output-6');
+            runCode('playground-editor', 'playground-output');
+            
+            // Add event listeners to all run buttons in editor headers
+            document.querySelectorAll('.run-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const output = editorContainer.querySelector('.preview-container');
+                    runCode(editor.id, output.id);
+                });
+            });
+            
+            // Add reset functionality
+            document.querySelectorAll('.reset-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const originalContent = editor.dataset.original || editor.defaultValue;
+                    editor.value = originalContent;
+                    runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                });
+            });
+            
+            // Store original content for reset functionality
+            document.querySelectorAll('.code-editor').forEach(editor => {
+                editor.dataset.original = editor.value;
+            });
+
+            // Handle navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // Handle mobile menu toggle
+            document.getElementById('menuToggle').addEventListener('click', function() {
+                const navMenu = document.querySelector('.nav-menu');
+                const sidebar = document.getElementById('sidebar');
+                navMenu.classList.toggle('active');
+                sidebar.classList.toggle('active');
+                
+                if (navMenu.classList.contains('active')) {
+                    this.innerHTML = '<i class="fas fa-times"></i>';
+                } else {
+                    this.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            // Handle preloader
+            window.addEventListener('load', function() {
+                const preloader = document.getElementById('preloader');
+                setTimeout(function() {
+                    preloader.classList.add('fade-out');
+                }, 1500);
+            });
+
+            // Level filtering functionality
+            const levelButtons = document.querySelectorAll('.level-btn');
+            const modules = document.querySelectorAll('.course-module');
+            
+            levelButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const level = this.getAttribute('data-level');
+                    
+                    // Remove active class from all buttons
+                    levelButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    if (level === 'all') {
+                        // Show all modules
+                        modules.forEach(module => {
+                            module.style.display = 'flex';
+                        });
+                    } else if (level === 'advanced') {
+                        // Scroll to premium section for advanced content
+                        document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                        
+                        // Hide all modules (since advanced content is in premium)
+                        modules.forEach(module => {
+                            module.style.display = 'none';
+                        });
+                    } else {
+                        // Show modules with matching difficulty
+                        modules.forEach(module => {
+                            const difficulty = module.getAttribute('data-difficulty');
+                            if (difficulty === level) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    }
+                });
+            });
+
+            // Search functionality
+            const searchInput = document.getElementById('search-input');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                modules.forEach(module => {
+                    const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                    const moduleContent = module.textContent.toLowerCase();
+                    
+                    if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                        module.style.display = 'flex';
+                    } else {
+                        module.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Smooth scrolling for sidebar links
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all items
+                document.querySelectorAll('.sidebar-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                // Add active class to clicked item
+                this.classList.add('active');
+                
+                // Close mobile menu if open
+                if (window.innerWidth <= 1024) {
+                    document.querySelector('.nav-menu').classList.remove('active');
+                    document.querySelector('.sidebar').classList.remove('active');
+                    document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                }
+                
+                // Scroll to section
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

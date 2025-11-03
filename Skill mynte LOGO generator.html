@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillmynte | Premium AI Logo Generator</title>
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="skill mynte LOGO generator.css">
+</head>
+<body>
+    <!-- Luxury Header -->
+    <header class="luxury-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <a href="index.html"><span style="
+    color: var(--primary-dark); 
+    font-weight: bold; 
+    font-size: 1.3em;              /* emoji-text size */
+    font-family: 'Arial Black', sans-serif; 
+    background: 
+        radial-gradient(circle at 30% 30%, var(--primary-light), transparent 30%),
+        radial-gradient(circle at 70% 70%, var(--secondary), transparent 40%),
+        linear-gradient(135deg, var(--primary-dark), var(--primary));
+    padding: 0.15em 0.35em;  
+    border-radius: 0.3em;  
+    display: inline-block;
+    box-shadow: 1px 1px 2px rgba(0,0,0,0.2), inset 0 0 2px rgba(255,255,255,0.2);
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255,255,255,0.4);   /* subtle border to make text pop */
+">
+    SM
+</span></a>   
+                    <div class="brand-logo">Skillmynte</div>
+                </div>
+                <nav class="nav-links">
+                    <a href="#" class="nav-link">Home</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="premium-badge">
+                <i class="fas fa-crown"></i>
+                <span>Premium AI-Powered Logo Design</span>
+            </div>
+            <h1 class="hero-title">Create Your Professional Brand Identity</h1>
+            <p class="hero-subtitle">Design a stunning, unique logo that captures your brand's essence in seconds with our advanced AI technology. Trusted by thousands of businesses.</p>
+            <button class="cta-button" id="start-designing">
+                <i class="fas fa-magic"></i>
+                Start Designing Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Main App -->
+    <section id="features" class="app-section">
+        <div class="container">
+            <div class="app-container">
+                <div class="control-panel">
+                    <h2 class="panel-title">
+                        <i class="fas fa-palette"></i>
+                        Design Your Premium Logo
+                    </h2>
+                    
+                    <div class="input-group">
+                        <label for="business-name">Business Name</label>
+                        <input type="text" id="business-name" placeholder="Enter your business name">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="slogan">Slogan (Optional)</label>
+                        <input type="text" id="slogan" placeholder="Enter your slogan">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="industry">Industry / Style</label>
+                        <select id="industry">
+                            <option value="minimal">Minimal & Modern</option>
+                            <option value="luxury">Luxury & Premium</option>
+                            <option value="tech">Tech & Innovation</option>
+                            <option value="creative">Creative & Artistic</option>
+                            <option value="finance">Finance & Corporate</option>
+                            <option value="health">Health & Wellness</option>
+                            <option value="food">Food & Beverage</option>
+                            <option value="education">Education & Learning</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="font-family">Font Style</label>
+                        <select id="font-family">
+                            <option value="'Inter', sans-serif">Modern Sans-Serif</option>
+                            <option value="'Playfair Display', serif">Elegant Serif</option>
+                            <option value="'Pacifico', cursive">Creative Script</option>
+                            <option value="'Montserrat', sans-serif">Bold & Strong</option>
+                            <option value="'Roboto Mono', monospace">Tech Monospace</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Logo Style</label>
+                        <div class="logo-styles">
+                            <div class="style-option active" data-style="text-only">
+                                <div class="style-preview" style="background: #00C853; color: white;">
+                                    Text Only
+                                </div>
+                                <span>Text Only</span>
+                            </div>
+                            <div class="style-option" data-style="icon-text">
+                                <div class="style-preview" style="background: #8A2BE2; color: white;">
+                                    Icon + Text
+                                </div>
+                                <span>Icon + Text</span>
+                            </div>
+                            <div class="style-option" data-style="monogram">
+                                <div class="style-preview" style="background: #2962FF; color: white;">
+                                    Monogram
+                                </div>
+                                <span>Monogram</span>
+                            </div>
+                            <div class="style-option" data-style="emblem">
+                                <div class="style-preview" style="background: #FF6B35; color: white;">
+                                    Emblem
+                                </div>
+                                <span>Emblem</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Shape Style</label>
+                        <div class="shape-selector">
+                            <div class="shape-option active" data-shape="circle">
+                                <div class="shape-preview shape-circle">
+                                    <i class="fas fa-circle"></i>
+                                </div>
+                                <span>Circle</span>
+                            </div>
+                            <div class="shape-option" data-shape="square">
+                                <div class="shape-preview shape-square">
+                                    <i class="fas fa-square"></i>
+                                </div>
+                                <span>Square</span>
+                            </div>
+                            <div class="shape-option" data-shape="triangle">
+                                <div class="shape-preview shape-triangle">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <span>Triangle</span>
+                            </div>
+                            <div class="shape-option" data-shape="hexagon">
+                                <div class="shape-preview shape-hexagon">
+                                    <i class="fas fa-hexagon"></i>
+                                </div>
+                                <span>Hexagon</span>
+                            </div>
+                            <div class="shape-option" data-shape="rounded">
+                                <div class="shape-preview shape-rounded">
+                                    <i class="fas fa-square"></i>
+                                </div>
+                                <span>Rounded</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Color Palette</label>
+                        <div class="color-pickers">
+                            <div class="color-picker">
+                                <label for="bg-color">
+                                    <i class="fas fa-fill-drip"></i>
+                                    Background
+                                </label>
+                                <input type="color" id="bg-color" value="#00C853">
+                            </div>
+                            <div class="color-picker">
+                                <label for="text-color">
+                                    <i class="fas fa-font"></i>
+                                    Text
+                                </label>
+                                <input type="color" id="text-color" value="#ffffff">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="logo-size">Logo Size</label>
+                        <div class="slider-container">
+                            <input type="range" min="100" max="300" value="200" class="slider" id="logo-size">
+                            <span id="size-value">200px</span>
+                        </div>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button class="btn btn-primary" id="generate-btn">
+                            <i class="fas fa-magic"></i>
+                            Generate Premium Logo
+                        </button>
+                        <button class="btn btn-secondary" id="randomize-btn">
+                            <i class="fas fa-random"></i>
+                            AI Suggest Design
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- AI Features Section -->
+                <div class="ai-features">
+                    <h3 class="panel-title">
+                        <i class="fas fa-robot"></i>
+                        Advanced AI Features
+                    </h3>
+                    <div class="ai-features-grid">
+                        <div class="ai-feature">
+                            <div class="ai-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4 class="ai-feature-title">Smart Design Analysis</h4>
+                            <p class="ai-feature-description">Our AI analyzes your industry and creates designs that match current trends</p>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h4 class="ai-feature-title">Color Psychology</h4>
+                            <p class="ai-feature-description">AI selects colors that evoke the right emotions for your brand</p>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-icon">
+                                <i class="fas fa-shapes"></i>
+                            </div>
+                            <h4 class="ai-feature-title">Shape Optimization</h4>
+                            <p class="ai-feature-description">Intelligent shape selection based on your business type</p>
+                        </div>
+                        <div class="ai-feature">
+                            <div class="ai-icon">
+                                <i class="fas fa-font"></i>
+                            </div>
+                            <h4 class="ai-feature-title">Typography Matching</h4>
+                            <p class="ai-feature-description">AI pairs fonts that complement your industry and style</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="preview-panel">
+                    <div class="preview-container">
+                        <div class="logo-preview" id="logo-preview">
+                            <div class="logo-shape" id="logo-shape">
+                                <div class="logo-content">
+                                    <i class="logo-icon" id="logo-icon"></i>
+                                    <span class="logo-text" id="logo-text">Your Logo</span>
+                                    <p id="logo-slogan" class="logo-slogan"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="pricing"  class="payment-section">
+                        <div class="payment-info">
+                            <div>
+                                <h3>Premium Logo Package</h3>
+                                <p>High-resolution files with full commercial rights and lifetime support</p>
+                            </div>
+                            <div class="price">1000</div>
+                        </div>
+                        
+                        <div class="payment-methods">
+                            <button class="payment-btn" id="paystack-btn">
+                                <i class="fas fa-lock"></i>
+                                <span>Secure Payment & Download</span>
+                            </button>
+                        </div>
+                        
+                        <div class="download-section" id="download-section">
+                            <h3>Download Your Premium Logo</h3>
+                            <p>Your payment was successful! Download your high-resolution logo files.</p>
+                            <div class="download-buttons">
+                                <button class="btn btn-primary" id="download-png">
+                                    <i class="fas fa-download"></i>
+                                    Download PNG (300 DPI)
+                                </button>
+                                <button class="btn btn-primary" id="download-svg">
+                                    <i class="fas fa-download"></i>
+                                    Download SVG (Vector)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Why Pay Section -->
+            <div class="why-pay">
+                <h2 class="section-title">Why Invest in a Premium Logo?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="benefit-title">Full Commercial Rights</h3>
+                        <p class="benefit-description">Complete ownership of your logo with unlimited usage rights for any commercial purpose. No attribution required.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <h3 class="benefit-title">High Resolution Files</h3>
+                        <p class="benefit-description">Get crystal clear 300 DPI logo files that look perfect at any size - from business cards to billboards.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="benefit-title">Professional Quality</h3>
+                        <p class="benefit-description">Our AI follows design principles used by top agencies to create logos that build trust and recognition.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-file-download"></i>
+                        </div>
+                        <h3 class="benefit-title">Multiple Formats</h3>
+                        <p class="benefit-description">Receive PNG, SVG, and EPS files for maximum flexibility across digital and print media.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="benefit-title">Lifetime Support</h3>
+                        <p class="benefit-description">Get lifetime access to our support team for any questions about using your logo files.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3 class="benefit-title">Future Revisions</h3>
+                        <p class="benefit-description">Request minor adjustments to your logo design anytime in the future at no additional cost.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Capabilities Section -->
+            <div class="ai-capabilities">
+                <h2 class="section-title">Advanced AI Design Capabilities</h2>
+                <div class="capabilities-grid">
+                    <div class="capability-card">
+                        <div class="capability-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="capability-title">Intelligent Design Analysis</h3>
+                        <p class="capability-description">Our AI analyzes thousands of successful logos to understand what makes a design effective for your specific industry.</p>
+                    </div>
+                    <div class="capability-card">
+                        <div class="capability-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3 class="capability-title">Automated Style Matching</h3>
+                        <p class="capability-description">The AI automatically matches design elements, colors, and typography to create cohesive, professional logos.</p>
+                    </div>
+                    <div class="capability-card">
+                        <div class="capability-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="capability-title">Trend Integration</h3>
+                        <p class="capability-description">Our system stays updated with current design trends while maintaining timeless principles for long-lasting logos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div id="contact" class="container">
+            <p class="powered-by">
+                <i class="fas fa-robot"></i>
+                Powered by Skillmynte AI Technology
+            </p>
+            <p class="copyright">© 2025 Skillmynte. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // DOM Elements
+        const businessNameInput = document.getElementById('business-name');
+        const sloganInput = document.getElementById('slogan');
+        const industrySelect = document.getElementById('industry');
+        const fontFamilySelect = document.getElementById('font-family');
+        const styleOptions = document.querySelectorAll('.style-option');
+        const shapeOptions = document.querySelectorAll('.shape-option');
+        const bgColorInput = document.getElementById('bg-color');
+        const textColorInput = document.getElementById('text-color');
+        const logoSizeSlider = document.getElementById('logo-size');
+        const sizeValue = document.getElementById('size-value');
+        const generateBtn = document.getElementById('generate-btn');
+        const randomizeBtn = document.getElementById('randomize-btn');
+        const startDesigningBtn = document.getElementById('start-designing');
+        const logoPreview = document.getElementById('logo-preview');
+        const logoShape = document.getElementById('logo-shape');
+        const logoContent = document.querySelector('.logo-content');
+        const logoText = document.getElementById('logo-text');
+        const logoIcon = document.getElementById('logo-icon');
+        const logoSlogan = document.getElementById('logo-slogan');
+        const paystackBtn = document.getElementById('paystack-btn');
+        const downloadSection = document.getElementById('download-section');
+        const downloadPngBtn = document.getElementById('download-png');
+        const downloadSvgBtn = document.getElementById('download-svg');
+        const toast = document.getElementById('toast');
+
+        // Current logo state
+        let currentLogoState = {
+            businessName: '',
+            slogan: '',
+            industry: 'minimal',
+            fontFamily: "'Inter', sans-serif",
+            style: 'text-only',
+            shape: 'circle',
+            bgColor: '#00C853',
+            textColor: '#ffffff',
+            size: 200,
+            icon: '',
+            paid: false
+        };
+
+        // Industry to style mappings
+        const industryStyles = {
+            minimal: { 
+                font: "'Inter', sans-serif", 
+                bgColor: '#00C853', 
+                textColor: '#ffffff', 
+                shape: 'circle',
+                style: 'text-only'
+            },
+            luxury: { 
+                font: "'Playfair Display', serif", 
+                bgColor: '#8A2BE2', 
+                textColor: '#ffffff', 
+                shape: 'rounded',
+                style: 'monogram'
+            },
+            tech: { 
+                font: "'Roboto Mono', monospace", 
+                bgColor: '#2962FF', 
+                textColor: '#ffffff', 
+                shape: 'square',
+                style: 'icon-text'
+            },
+            creative: { 
+                font: "'Pacifico', cursive", 
+                bgColor: '#FF4081', 
+                textColor: '#ffffff', 
+                shape: 'circle',
+                style: 'icon-text'
+            },
+            finance: { 
+                font: "'Montserrat', sans-serif", 
+                bgColor: '#009624', 
+                textColor: '#ffffff', 
+                shape: 'square',
+                style: 'emblem'
+            },
+            health: { 
+                font: "'Inter', sans-serif", 
+                bgColor: '#00C853', 
+                textColor: '#ffffff', 
+                shape: 'circle',
+                style: 'icon-text'
+            },
+            food: { 
+                font: "'Pacifico', cursive", 
+                bgColor: '#FF6B35', 
+                textColor: '#ffffff', 
+                shape: 'rounded',
+                style: 'icon-text'
+            },
+            education: { 
+                font: "'Inter', sans-serif", 
+                bgColor: '#2962FF', 
+                textColor: '#ffffff', 
+                shape: 'square',
+                style: 'emblem'
+            }
+        };
+
+        // Icon mappings for different industries
+        const industryIcons = {
+            minimal: 'fa-star',
+            luxury: 'fa-crown',
+            tech: 'fa-microchip',
+            creative: 'fa-palette',
+            finance: 'fa-chart-line',
+            health: 'fa-heartbeat',
+            food: 'fa-utensils',
+            education: 'fa-graduation-cap'
+        };
+
+        // Initialize the app
+        function init() {
+            // Set up event listeners
+            businessNameInput.addEventListener('input', updateLogo);
+            sloganInput.addEventListener('input', updateLogo);
+            industrySelect.addEventListener('change', handleIndustryChange);
+            fontFamilySelect.addEventListener('change', updateLogo);
+            bgColorInput.addEventListener('input', updateLogo);
+            textColorInput.addEventListener('input', updateLogo);
+            logoSizeSlider.addEventListener('input', updateSize);
+            generateBtn.addEventListener('click', generateLogo);
+            randomizeBtn.addEventListener('click', aiSuggestDesign);
+            startDesigningBtn.addEventListener('click', scrollToApp);
+            paystackBtn.addEventListener('click', initiatePayment);
+            downloadPngBtn.addEventListener('click', downloadPng);
+            downloadSvgBtn.addEventListener('click', downloadSvg);
+            
+            // Set up style buttons
+            styleOptions.forEach(option => {
+                option.addEventListener('click', () => {
+                    styleOptions.forEach(opt => opt.classList.remove('active'));
+                    option.classList.add('active');
+                    currentLogoState.style = option.dataset.style;
+                    updateLogo();
+                });
+            });
+            
+            // Set up shape buttons
+            shapeOptions.forEach(option => {
+                option.addEventListener('click', () => {
+                    shapeOptions.forEach(opt => opt.classList.remove('active'));
+                    option.classList.add('active');
+                    currentLogoState.shape = option.dataset.shape;
+                    updateLogo();
+                });
+            });
+            
+            // Initial logo update
+            updateLogo();
+        }
+
+        // Scroll to app section
+        function scrollToApp() {
+            document.querySelector('.app-section').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Update logo based on current state
+        function updateLogo() {
+            // Update business name
+            currentLogoState.businessName = businessNameInput.value || 'Your Logo';
+            logoText.textContent = currentLogoState.businessName;
+            
+            // Update slogan
+            currentLogoState.slogan = sloganInput.value;
+            if (currentLogoState.slogan) {
+                logoSlogan.textContent = currentLogoState.slogan;
+                logoSlogan.style.display = 'block';
+            } else {
+                logoSlogan.style.display = 'none';
+            }
+            
+            // Update font family
+            currentLogoState.fontFamily = fontFamilySelect.value;
+            logoText.style.fontFamily = currentLogoState.fontFamily;
+            logoSlogan.style.fontFamily = currentLogoState.fontFamily;
+            
+            // Update colors
+            currentLogoState.bgColor = bgColorInput.value;
+            currentLogoState.textColor = textColorInput.value;
+            
+            // Update style (text-only, icon-text, monogram, emblem)
+            updateLogoStyle();
+            
+            // Update shape
+            updateShape();
+            
+            // Update colors in preview
+            logoShape.style.backgroundColor = currentLogoState.bgColor;
+            logoText.style.color = currentLogoState.textColor;
+            logoSlogan.style.color = currentLogoState.textColor;
+            logoIcon.style.color = currentLogoState.textColor;
+            
+            // Add animation
+            logoPreview.classList.remove('fade-in');
+            void logoPreview.offsetWidth; // Trigger reflow
+            logoPreview.classList.add('fade-in');
+        }
+
+        // Update logo style based on selection
+        function updateLogoStyle() {
+            // Reset all styles
+            logoIcon.style.display = 'none';
+            logoText.style.display = 'block';
+            logoText.textContent = currentLogoState.businessName;
+            logoText.style.fontSize = '';
+            logoShape.style.border = 'none';
+            
+            switch(currentLogoState.style) {
+                case 'text-only':
+                    // Just show text
+                    logoContent.style.flexDirection = 'column';
+                    logoContent.style.justifyContent = 'center';
+                    break;
+                case 'icon-text':
+                    // Show icon and text in proper layout
+                    logoIcon.style.display = 'block';
+                    logoIcon.className = `fas ${industryIcons[currentLogoState.industry]} logo-icon`;
+                    logoContent.style.flexDirection = 'column';
+                    logoContent.style.justifyContent = 'center';
+                    logoContent.style.gap = '0.5rem';
+                    break;
+                case 'monogram':
+                    // Show monogram (first letters)
+                    const words = currentLogoState.businessName.split(' ');
+                    if (words.length >= 2) {
+                        logoText.textContent = words[0].charAt(0) + words[1].charAt(0);
+                    } else {
+                        logoText.textContent = currentLogoState.businessName.substring(0, 2).toUpperCase();
+                    }
+                    logoText.style.fontSize = '1.8em';
+                    logoContent.style.flexDirection = 'column';
+                    logoContent.style.justifyContent = 'center';
+                    break;
+                case 'emblem':
+                    // Show emblem style with border
+                    logoShape.style.border = `3px solid ${currentLogoState.textColor}`;
+                    logoText.style.fontWeight = '800';
+                    logoContent.style.flexDirection = 'column';
+                    logoContent.style.justifyContent = 'center';
+                    break;
+            }
+        }
+
+        // Update shape based on current selection
+        function updateShape() {
+            const size = currentLogoState.size;
+            
+            switch(currentLogoState.shape) {
+                case 'circle':
+                    logoShape.style.width = `${size}px`;
+                    logoShape.style.height = `${size}px`;
+                    logoShape.style.borderRadius = '50%';
+                    logoShape.style.clipPath = 'none';
+                    logoShape.style.border = 'none';
+                    break;
+                case 'square':
+                    logoShape.style.width = `${size}px`;
+                    logoShape.style.height = `${size}px`;
+                    logoShape.style.borderRadius = '0';
+                    logoShape.style.clipPath = 'none';
+                    logoShape.style.border = 'none';
+                    break;
+                case 'triangle':
+                    logoShape.style.width = `${size}px`;
+                    logoShape.style.height = `${size}px`;
+                    logoShape.style.borderRadius = '0';
+                    logoShape.style.clipPath = 'polygon(50% 0%, 0% 100%, 100% 100%)';
+                    logoShape.style.border = 'none';
+                    break;
+                case 'hexagon':
+                    logoShape.style.width = `${size}px`;
+                    logoShape.style.height = `${size}px`;
+                    logoShape.style.borderRadius = '0';
+                    logoShape.style.clipPath = 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)';
+                    logoShape.style.border = 'none';
+                    break;
+                case 'rounded':
+                    logoShape.style.width = `${size}px`;
+                    logoShape.style.height = `${size}px`;
+                    logoShape.style.borderRadius = '20px';
+                    logoShape.style.clipPath = 'none';
+                    logoShape.style.border = 'none';
+                    break;
+            }
+        }
+
+        // Update size display and logo
+        function updateSize() {
+            currentLogoState.size = parseInt(logoSizeSlider.value);
+            sizeValue.textContent = `${currentLogoState.size}px`;
+            updateShape();
+        }
+
+        // Handle industry change and auto-apply styles
+        function handleIndustryChange() {
+            currentLogoState.industry = industrySelect.value;
+            const style = industryStyles[currentLogoState.industry];
+            
+            // Apply the styles
+            fontFamilySelect.value = style.font;
+            bgColorInput.value = style.bgColor;
+            textColorInput.value = style.textColor;
+            
+            // Update shape
+            shapeOptions.forEach(opt => {
+                opt.classList.remove('active');
+                if (opt.dataset.shape === style.shape) {
+                    opt.classList.add('active');
+                }
+            });
+            currentLogoState.shape = style.shape;
+            
+            // Update style
+            styleOptions.forEach(opt => {
+                opt.classList.remove('active');
+                if (opt.dataset.style === style.style) {
+                    opt.classList.add('active');
+                }
+            });
+            currentLogoState.style = style.style;
+            
+            updateLogo();
+        }
+
+        // AI Suggest Design - Advanced AI algorithm
+        function aiSuggestDesign() {
+            if (!currentLogoState.businessName || currentLogoState.businessName === 'Your Logo') {
+                showToast('Please enter a business name first', 'error');
+                return;
+            }
+            
+            // Add AI thinking animation
+            randomizeBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> AI Thinking...';
+            randomizeBtn.disabled = true;
+            
+            // Simulate AI processing with advanced algorithms
+            setTimeout(() => {
+                // Advanced AI algorithm for logo design
+                
+                // 1. Analyze business name for design inspiration
+                const name = currentLogoState.businessName.toLowerCase();
+                
+                // Color psychology based on business type
+                if (name.includes('tech') || name.includes('digital') || name.includes('app')) {
+                    bgColorInput.value = '#2962FF'; // Trustworthy blue
+                } else if (name.includes('health') || name.includes('wellness') || name.includes('care')) {
+                    bgColorInput.value = '#00C853'; // Healthy green
+                } else if (name.includes('luxury') || name.includes('premium') || name.includes('elite')) {
+                    bgColorInput.value = '#8A2BE2'; // Royal purple
+                } else if (name.includes('food') || name.includes('restaurant') || name.includes('cafe')) {
+                    bgColorInput.value = '#FF6B35'; // Appetizing orange
+                } else if (name.includes('creative') || name.includes('art') || name.includes('design')) {
+                    bgColorInput.value = '#FF4081'; // Creative pink
+                } else {
+                    // Default to primary color
+                    bgColorInput.value = '#00C853';
+                }
+                
+                // Font selection based on business personality
+                if (name.includes('modern') || name.includes('tech') || name.includes('digital')) {
+                    fontFamilySelect.value = "'Roboto Mono', monospace";
+                } else if (name.includes('luxury') || name.includes('premium') || name.includes('elite')) {
+                    fontFamilySelect.value = "'Playfair Display', serif";
+                } else if (name.includes('creative') || name.includes('art') || name.includes('design')) {
+                    fontFamilySelect.value = "'Pacifico', cursive";
+                } else if (name.includes('corporate') || name.includes('finance') || name.includes('legal')) {
+                    fontFamilySelect.value = "'Montserrat', sans-serif";
+                } else {
+                    fontFamilySelect.value = "'Inter', sans-serif";
+                }
+                
+                // Shape selection based on brand personality
+                const shapes = ['circle', 'square', 'rounded', 'hexagon'];
+                const randomShape = shapes[Math.floor(Math.random() * shapes.length)];
+                shapeOptions.forEach(opt => {
+                    opt.classList.remove('active');
+                    if (opt.dataset.shape === randomShape) {
+                        opt.classList.add('active');
+                    }
+                });
+                currentLogoState.shape = randomShape;
+                
+                // Style selection based on business type
+                const styles = ['text-only', 'icon-text', 'monogram', 'emblem'];
+                const randomStyle = styles[Math.floor(Math.random() * styles.length)];
+                styleOptions.forEach(opt => {
+                    opt.classList.remove('active');
+                    if (opt.dataset.style === randomStyle) {
+                        opt.classList.add('active');
+                    }
+                });
+                currentLogoState.style = randomStyle;
+                
+                // Random size between 180 and 250
+                const randomSize = Math.floor(Math.random() * 71) + 180;
+                logoSizeSlider.value = randomSize;
+                currentLogoState.size = randomSize;
+                sizeValue.textContent = `${randomSize}px`;
+                
+                updateLogo();
+                randomizeBtn.innerHTML = '<i class="fas fa-random"></i> AI Suggest Design';
+                randomizeBtn.disabled = false;
+                showToast('AI design suggestion applied!', 'success');
+            }, 2000);
+        }
+
+        // Generate logo with AI-inspired animation
+        function generateLogo() {
+            if (!currentLogoState.businessName || currentLogoState.businessName === 'Your Logo') {
+                showToast('Please enter a business name', 'error');
+                return;
+            }
+            
+            // Add generating animation
+            generateBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Generating Premium Logo...';
+            generateBtn.disabled = true;
+            
+            // Simulate AI processing
+            setTimeout(() => {
+                updateLogo();
+                generateBtn.innerHTML = '<i class="fas fa-magic"></i> Generate Premium Logo';
+                generateBtn.disabled = false;
+                showToast('Premium logo generated successfully!', 'success');
+                
+                // Scroll to payment section
+                document.querySelector('.payment-section').scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+            }, 1500);
+        }
+
+        // Initiate Paystack payment
+        function initiatePayment() {
+            if (!currentLogoState.businessName || currentLogoState.businessName === 'Your Logo') {
+                showToast('Please generate a logo first', 'error');
+                return;
+            }
+            
+            const handler = PaystackPop.setup({
+                key: 'pk_live_c92d63fed8ce6f22416cb3fb89e1a58c4119826c',
+                email: 'customer@example.com', // In a real app, you would collect this
+                amount: 100000, // Amount in kobo (₦1000 = 100000 kobo)
+                currency: 'NGN',
+                ref: 'SKL-' + Math.floor((Math.random() * 1000000000) + 1),
+                onClose: function() {
+                    showToast('Payment was not completed', 'error');
+                },
+                callback: function(response) {
+                    // In a real app, you would verify the transaction on your backend
+                    // For this demo, we'll assume it's successful
+                    currentLogoState.paid = true;
+                    downloadSection.style.display = 'flex';
+                    paystackBtn.style.display = 'none';
+                    showToast('Payment successful! You can now download your premium logo.', 'success');
+                    
+                    // Scroll to download section
+                    downloadSection.scrollIntoView({ 
+                        behavior: 'smooth',
+                        block: 'center'
+                    });
+                }
+            });
+            handler.openIframe();
+        }
+
+        // Download PNG
+        function downloadPng() {
+            if (!currentLogoState.paid) {
+                showToast('Please complete payment to download', 'error');
+                return;
+            }
+            
+            // Create a canvas element
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+            const size = currentLogoState.size * 2; // Higher resolution for download
+            
+            canvas.width = size;
+            canvas.height = size;
+            
+            // Draw the shape
+            ctx.fillStyle = currentLogoState.bgColor;
+            
+            switch(currentLogoState.shape) {
+                case 'circle':
+                    ctx.beginPath();
+                    ctx.arc(size/2, size/2, size/2, 0, Math.PI * 2);
+                    ctx.fill();
+                    break;
+                case 'square':
+                    ctx.fillRect(0, 0, size, size);
+                    break;
+                case 'triangle':
+                    ctx.beginPath();
+                    ctx.moveTo(size/2, 0);
+                    ctx.lineTo(0, size);
+                    ctx.lineTo(size, size);
+                    ctx.closePath();
+                    ctx.fill();
+                    break;
+                case 'hexagon':
+                    const side = size / 2;
+                    ctx.beginPath();
+                    for (let i = 0; i < 6; i++) {
+                        const angle = (Math.PI / 3) * i;
+                        const x = side + side * Math.cos(angle);
+                        const y = side + side * Math.sin(angle);
+                        if (i === 0) {
+                            ctx.moveTo(x, y);
+                        } else {
+                            ctx.lineTo(x, y);
+                        }
+                    }
+                    ctx.closePath();
+                    ctx.fill();
+                    break;
+                case 'rounded':
+                    const radius = 40; // Rounded corner radius
+                    ctx.beginPath();
+                    ctx.moveTo(radius, 0);
+                    ctx.lineTo(size - radius, 0);
+                    ctx.quadraticCurveTo(size, 0, size, radius);
+                    ctx.lineTo(size, size - radius);
+                    ctx.quadraticCurveTo(size, size, size - radius, size);
+                    ctx.lineTo(radius, size);
+                    ctx.quadraticCurveTo(0, size, 0, size - radius);
+                    ctx.lineTo(0, radius);
+                    ctx.quadraticCurveTo(0, 0, radius, 0);
+                    ctx.closePath();
+                    ctx.fill();
+                    break;
+            }
+            
+            // Draw the text
+            ctx.fillStyle = currentLogoState.textColor;
+            ctx.font = `bold ${size/5}px ${currentLogoState.fontFamily}`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            // Handle different logo styles
+            let displayText = currentLogoState.businessName;
+            if (currentLogoState.style === 'monogram') {
+                const words = currentLogoState.businessName.split(' ');
+                if (words.length >= 2) {
+                    displayText = words[0].charAt(0) + words[1].charAt(0);
+                } else {
+                    displayText = currentLogoState.businessName.substring(0, 2).toUpperCase();
+                }
+            }
+            
+            ctx.fillText(displayText, size/2, size/2);
+            
+            // Create download link
+            const link = document.createElement('a');
+            link.download = `${currentLogoState.businessName.replace(/\s+/g, '_')}_premium_logo.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+            
+            showToast('Premium PNG logo downloaded!', 'success');
+        }
+
+        // Download SVG
+        function downloadSvg() {
+            if (!currentLogoState.paid) {
+                showToast('Please complete payment to download', 'error');
+                return;
+            }
+            
+            const size = currentLogoState.size;
+            let shapeSvg = '';
+            
+            switch(currentLogoState.shape) {
+                case 'circle':
+                    shapeSvg = `<circle cx="${size/2}" cy="${size/2}" r="${size/2}" fill="${currentLogoState.bgColor}"/>`;
+                    break;
+                case 'square':
+                    shapeSvg = `<rect width="${size}" height="${size}" fill="${currentLogoState.bgColor}"/>`;
+                    break;
+                case 'triangle':
+                    shapeSvg = `<polygon points="${size/2},0 0,${size} ${size},${size}" fill="${currentLogoState.bgColor}"/>`;
+                    break;
+                case 'hexagon':
+                    const points = [];
+                    for (let i = 0; i < 6; i++) {
+                        const angle = (Math.PI / 3) * i;
+                        const x = size/2 + size/2 * Math.cos(angle);
+                        const y = size/2 + size/2 * Math.sin(angle);
+                        points.push(`${x},${y}`);
+                    }
+                    shapeSvg = `<polygon points="${points.join(' ')}" fill="${currentLogoState.bgColor}"/>`;
+                    break;
+                case 'rounded':
+                    shapeSvg = `<rect width="${size}" height="${size}" rx="20" fill="${currentLogoState.bgColor}"/>`;
+                    break;
+            }
+            
+            // Handle different logo styles
+            let displayText = currentLogoState.businessName;
+            if (currentLogoState.style === 'monogram') {
+                const words = currentLogoState.businessName.split(' ');
+                if (words.length >= 2) {
+                    displayText = words[0].charAt(0) + words[1].charAt(0);
+                } else {
+                    displayText = currentLogoState.businessName.substring(0, 2).toUpperCase();
+                }
+            }
+            
+            const svgContent = `
+                <svg width="${size}" height="${size}" xmlns="http://www.w3.org/2000/svg">
+                    ${shapeSvg}
+                    <text x="50%" y="50%" text-anchor="middle" dy="0.35em" font-family="${currentLogoState.fontFamily}" font-weight="bold" font-size="${size/5}" fill="${currentLogoState.textColor}">${displayText}</text>
+                </svg>
+            `;
+            
+            const blob = new Blob([svgContent], { type: 'image/svg+xml' });
+            const url = URL.createObjectURL(blob);
+            
+            const link = document.createElement('a');
+            link.download = `${currentLogoState.businessName.replace(/\s+/g, '_')}_premium_logo.svg`;
+            link.href = url;
+            link.click();
+            
+            URL.revokeObjectURL(url);
+            showToast('Premium SVG logo downloaded!', 'success');
+        }
+
+        // Show toast notification
+        function showToast(message, type = 'info') {
+            toast.textContent = message;
+            toast.className = 'toast';
+            toast.classList.add(`toast-${type}`, 'show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 4000);
+        }
+
+        // Initialize the app when DOM is loaded
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>

@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Web Development | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free php course.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive PHP Web Development Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-code php-icon"></i> PHP Fundamentals
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-code syntax-icon"></i> PHP Syntax & Functions
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-cube oop-icon"></i> PHP OOP & Classes
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-database database-icon"></i> PHP & MySQL
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-shield-alt security-icon"></i> PHP Security
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-plug api-icon"></i> PHP APIs & Deployment
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code php-icon"></i> PHP
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line"></i> Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-paint-brush"></i> Frontend
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Backend
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-code php-icon"></i>
+            <span>Module 1: PHP Fundamentals</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-code syntax-icon"></i>
+            <span>Module 2: PHP Syntax & Functions</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-cube oop-icon"></i>
+            <span>Module 3: PHP OOP & Classes</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-database database-icon"></i>
+            <span>Module 4: PHP & MySQL</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-shield-alt security-icon"></i>
+            <span>Module 5: PHP Security</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-plug api-icon"></i>
+            <span>Module 6: PHP APIs & Deployment</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP FUNDAMENTALS</h1>
+                    <h3>Learn the core concepts of PHP programming</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968332.png" class="module-icon" alt="PHP Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>PHP Fundamentals</span></h1>
+                    <p>PHP is a popular general-purpose scripting language that is especially suited to web development. It is fast, flexible, and pragmatic, powering everything from your blog to the most popular websites in the world.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">// PHP Fundamentals - Basic Syntax and Output
+
+// Variables and Data Types
+$name = "John Doe";
+$age = 25;
+$price = 19.99;
+$isStudent = true;
+$courses = ["PHP", "MySQL", "JavaScript"];
+
+// Output with echo
+echo "&lt;h3&gt;Welcome to PHP Programming!&lt;/h3&gt;";
+echo "Name: " . $name . "&lt;br&gt;";
+echo "Age: $age&lt;br&gt;"; // Variable interpolation
+echo "Price: \${$price}&lt;br&gt;";
+echo "Is Student: " . ($isStudent ? "Yes" : "No") . "&lt;br&gt;";
+
+// Conditional Statements
+if ($age >= 18) {
+    echo "&lt;p&gt;You are an adult.&lt;/p&gt;";
+} else {
+    echo "&lt;p&gt;You are a minor.&lt;/p&gt;";
+}
+
+// Loops
+echo "&lt;h4&gt;Course List:&lt;/h4&gt;";
+echo "&lt;ul&gt;";
+foreach ($courses as $course) {
+    echo "&lt;li&gt;$course&lt;/li&gt;";
+}
+echo "&lt;/ul&gt;";
+
+// Functions
+function calculateArea($width, $height) {
+    return $width * $height;
+}
+
+$area = calculateArea(5, 10);
+echo "Area: " . $area . " square units&lt;br&gt;";
+
+// Working with Arrays
+$student = [
+    "name" => "Alice",
+    "grade" => "A",
+    "subjects" => ["Math", "Science", "History"]
+];
+
+echo "&lt;h4&gt;Student Information:&lt;/h4&gt;";
+echo "Name: " . $student["name"] . "&lt;br&gt;";
+echo "First Subject: " . $student["subjects"][0] . "&lt;br&gt;";
+
+// Date and Time
+echo "&lt;p&gt;Current date: " . date("Y-m-d H:i:s") . "&lt;/p&gt;";</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Analysis
+                        </div>
+                        <div class="preview-container" id="output-1">
+                            <h4>This PHP Fundamentals example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Basic Syntax:</strong> PHP tags, variables, and output</li>
+                                <li><strong>Data Types:</strong> Strings, integers, floats, booleans, and arrays</li>
+                                <li><strong>Control Structures:</strong> Conditional statements and loops</li>
+                                <li><strong>Functions:</strong> Creating and using custom functions</li>
+                                <li><strong>Arrays:</strong> Indexed and associative arrays</li>
+                                <li><strong>Date/Time:</strong> Working with dates and times</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> PHP provides a simple yet powerful syntax for web development with extensive built-in functions and flexibility.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key PHP Concepts:</h3>
+                            <ul>
+                                <li><code>Variables</code> - Store and manipulate data with $ prefix</li>
+                                <li><code>Data Types</code> - Strings, integers, floats, booleans, arrays, objects</li>
+                                <li><code>Control Structures</code> - if/else, switch, while, for, foreach</li>
+                                <li><code>Functions</code> - Reusable code blocks with parameters</li>
+                                <li><code>Arrays</code> - Indexed, associative, and multidimensional</li>
+                                <li><code>Superglobals</code> - $_GET, $_POST, $_SESSION, $_SERVER</li>
+                                <li><code>Error Handling</code> - Try/catch and custom error handling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP SYNTAX & FUNCTIONS</h1>
+                    <h3>Master PHP syntax and built-in functions</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968332.png" class="module-icon" alt="PHP Syntax Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>PHP Syntax & Functions</span></h1>
+                    <p>PHP offers a rich set of built-in functions for string manipulation, array handling, file operations, and more. Understanding these functions is key to writing efficient PHP code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">// PHP Functions and Built-in Capabilities
+
+// String Functions
+$text = "  Welcome to PHP Programming!  ";
+echo "&lt;h3&gt;String Functions:&lt;/h3&gt;";
+echo "Original: '$text'&lt;br&gt;";
+echo "Trimmed: '" . trim($text) . "'&lt;br&gt;";
+echo "Length: " . strlen($text) . "&lt;br&gt;";
+echo "Uppercase: " . strtoupper($text) . "&lt;br&gt;";
+echo "Lowercase: " . strtolower($text) . "&lt;br&gt;";
+echo "Word Count: " . str_word_count($text) . "&lt;br&gt;";
+echo "Replace: " . str_replace("PHP", "Web", $text) . "&lt;br&gt;";
+echo "Substring: " . substr($text, 5, 10) . "&lt;br&gt;";
+
+// Array Functions
+$fruits = ["apple", "banana", "orange", "grape"];
+echo "&lt;h3&gt;Array Functions:&lt;/h3&gt;";
+echo "Original Array: " . implode(", ", $fruits) . "&lt;br&gt;";
+echo "Array Length: " . count($fruits) . "&lt;br&gt;";
+
+// Add and remove elements
+array_push($fruits, "mango");
+echo "After push: " . implode(", ", $fruits) . "&lt;br&gt;";
+
+$lastFruit = array_pop($fruits);
+echo "Popped: $lastFruit&lt;br&gt;";
+echo "After pop: " . implode(", ", $fruits) . "&lt;br&gt;";
+
+// Array searching
+$search = "orange";
+if (in_array($search, $fruits)) {
+    echo "'$search' found in array&lt;br&gt;";
+} else {
+    echo "'$search' not found in array&lt;br&gt;";
+}
+
+// Math Functions
+echo "&lt;h3&gt;Math Functions:&lt;/h3&gt;";
+$number = 25.7;
+echo "Number: $number&lt;br&gt;";
+echo "Ceiling: " . ceil($number) . "&lt;br&gt;";
+echo "Floor: " . floor($number) . "&lt;br&gt;";
+echo "Round: " . round($number) . "&lt;br&gt;";
+echo "Square Root: " . sqrt($number) . "&lt;br&gt;";
+echo "Random Number: " . rand(1, 100) . "&lt;br&gt;";
+
+// Date and Time Functions
+echo "&lt;h3&gt;Date and Time Functions:&lt;/h3&gt;";
+echo "Current Date: " . date('Y-m-d') . "&lt;br&gt;";
+echo "Current Time: " . date('H:i:s') . "&lt;br&gt;";
+echo "Full Date/Time: " . date('l, F j, Y \\a\\t g:i A') . "&lt;br&gt;";
+
+$futureDate = strtotime('+1 week');
+echo "Next Week: " . date('Y-m-d', $futureDate) . "&lt;br&gt;";
+
+// Custom Functions with Parameters
+function formatCurrency($amount, $currency = '$') {
+    return $currency . number_format($amount, 2);
+}
+
+echo "&lt;h3&gt;Custom Functions:&lt;/h3&gt;";
+echo "Formatted Amount: " . formatCurrency(1234.56) . "&lt;br&gt;";
+echo "Euro Amount: " . formatCurrency(1234.56, '€') . "&lt;br&gt;";
+
+// Variable Functions
+$functionName = 'strtoupper';
+echo "Variable Function: " . $functionName('hello world') . "&lt;br&gt;";</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Functions Analysis
+                        </div>
+                        <div class="preview-container" id="output-2">
+                            <h4>This PHP functions example demonstrates:</h4>
+                            <ul>
+                                <li><strong>String Functions:</strong> Manipulating and analyzing text data</li>
+                                <li><strong>Array Functions:</strong> Working with arrays - sorting, searching, modifying</li>
+                                <li><strong>Math Functions:</strong> Mathematical operations and calculations</li>
+                                <li><strong>Date/Time Functions:</strong> Working with dates and time formatting</li>
+                                <li><strong>File System Functions:</strong> Basic file operations and checks</li>
+                                <li><strong>Custom Functions:</strong> Creating reusable code with parameters</li>
+                                <li><strong>Variable Functions:</strong> Using variables as function names</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> PHP's extensive built-in function library makes common programming tasks simple and efficient, while custom functions allow for code reuse and organization.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>PHP Function Categories:</h3>
+                            <ul>
+                                <li><code>String Functions</code> - Text manipulation and analysis</li>
+                                <li><code>Array Functions</code> - Array manipulation and processing</li>
+                                <li><code>Math Functions</code> - Mathematical operations</li>
+                                <li><code>Date/Time Functions</code> - Date and time manipulation</li>
+                                <li><code>File System Functions</code> - File and directory operations</li>
+                                <li><code>Database Functions</code> - Database connectivity and operations</li>
+                                <li><code>Error Handling Functions</code> - Error management and logging</li>
+                                <li><code>URL Functions</code> - URL encoding and parsing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP OOP & CLASSES</h1>
+                    <h3>Object-Oriented Programming in PHP</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" class="module-icon" alt="OOP Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>PHP Object-Oriented Programming</span></h1>
+                    <p>Object-Oriented Programming (OOP) in PHP allows you to create more modular, maintainable, and scalable code. PHP supports classes, objects, inheritance, interfaces, and traits for modern software development.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">// PHP Object-Oriented Programming
+
+// Basic Class Definition
+class Car {
+    // Properties
+    public $brand;
+    public $model;
+    public $year;
+    private $mileage;
+    
+    // Constructor
+    public function __construct($brand, $model, $year) {
+        $this->brand = $brand;
+        $this->model = $model;
+        $this->year = $year;
+        $this->mileage = 0;
+    }
+    
+    // Methods
+    public function startEngine() {
+        return "The {$this->brand} {$this->model}'s engine is starting...";
+    }
+    
+    public function drive($distance) {
+        $this->mileage += $distance;
+        return "Driving {$distance} miles. Total mileage: {$this->mileage}";
+    }
+    
+    public function getMileage() {
+        return $this->mileage;
+    }
+    
+    // Static method
+    public static function createFromArray($data) {
+        return new self($data['brand'], $data['model'], $data['year']);
+    }
+}
+
+// Using the Car class
+echo "&lt;h3&gt;Basic OOP Example:&lt;/h3&gt;";
+$myCar = new Car("Toyota", "Camry", 2022);
+echo $myCar->startEngine() . "&lt;br&gt;";
+echo $myCar->drive(50) . "&lt;br&gt;";
+echo $myCar->drive(25) . "&lt;br&gt;";
+echo "Current Mileage: " . $myCar->getMileage() . "&lt;br&gt;";
+
+// Inheritance
+class ElectricCar extends Car {
+    private $batteryLevel;
+    
+    public function __construct($brand, $model, $year) {
+        parent::__construct($brand, $model, $year);
+        $this->batteryLevel = 100;
+    }
+    
+    public function charge($percentage) {
+        $this->batteryLevel = min(100, $this->batteryLevel + $percentage);
+        return "Battery charged to {$this->batteryLevel}%";
+    }
+    
+    public function getBatteryLevel() {
+        return $this->batteryLevel;
+    }
+    
+    // Overriding parent method
+    public function startEngine() {
+        return "The {$this->brand} {$this->model} is powering on silently...";
+    }
+}
+
+echo "&lt;h3&gt;Inheritance Example:&lt;/h3&gt;";
+$tesla = new ElectricCar("Tesla", "Model 3", 2023);
+echo $tesla->startEngine() . "&lt;br&gt;";
+echo $tesla->drive(30) . "&lt;br&gt;";
+echo $tesla->charge(50) . "&lt;br&gt;";
+echo "Battery Level: " . $tesla->getBatteryLevel() . "%&lt;br&gt;";
+
+// Interfaces
+interface PaymentInterface {
+    public function processPayment($amount);
+    public function getPaymentDetails();
+}
+
+class CreditCardPayment implements PaymentInterface {
+    private $cardNumber;
+    private $expiryDate;
+    
+    public function __construct($cardNumber, $expiryDate) {
+        $this->cardNumber = $cardNumber;
+        $this->expiryDate = $expiryDate;
+    }
+    
+    public function processPayment($amount) {
+        return "Processing credit card payment of \${$amount}";
+    }
+    
+    public function getPaymentDetails() {
+        return "Credit Card ending in " . substr($this->cardNumber, -4);
+    }
+}
+
+class PayPalPayment implements PaymentInterface {
+    private $email;
+    
+    public function __construct($email) {
+        $this->email = $email;
+    }
+    
+    public function processPayment($amount) {
+        return "Processing PayPal payment of \${$amount} from {$this->email}";
+    }
+    
+    public function getPaymentDetails() {
+        return "PayPal account: {$this->email}";
+    }
+}
+
+echo "&lt;h3&gt;Interface Example:&lt;/h3&gt;";
+$payments = [
+    new CreditCardPayment("4111111111111111", "12/25"),
+    new PayPalPayment("user@example.com")
+];
+
+foreach ($payments as $payment) {
+    echo $payment->processPayment(100) . "&lt;br&gt;";
+    echo $payment->getPaymentDetails() . "&lt;br&gt;&lt;br&gt;";
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> OOP Analysis
+                        </div>
+                        <div class="preview-container" id="output-3">
+                            <h4>This PHP OOP example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Classes and Objects:</strong> Creating blueprints and instances</li>
+                                <li><strong>Properties and Methods:</strong> Data and behavior encapsulation</li>
+                                <li><strong>Constructors:</strong> Object initialization</li>
+                                <li><strong>Inheritance:</strong> Extending classes and overriding methods</li>
+                                <li><strong>Interfaces:</strong> Defining contracts for classes</li>
+                                <li><strong>Abstract Classes:</strong> Creating base classes with partial implementation</li>
+                                <li><strong>Access Modifiers:</strong> Controlling visibility (public, private, protected)</li>
+                                <li><strong>Static Methods:</strong> Class-level functionality</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> PHP's OOP features enable you to write organized, reusable, and maintainable code that models real-world concepts and relationships effectively.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>PHP OOP Features:</h3>
+                            <ul>
+                                <li><code>Classes & Objects</code> - Blueprints and instances</li>
+                                <li><code>Inheritance</code> - Extending parent classes</li>
+                                <li><code>Interfaces</code> - Defining method contracts</li>
+                                <li><code>Abstract Classes</code> - Partial implementation classes</li>
+                                <li><code>Traits</code> - Code reuse in horizontal inheritance</li>
+                                <li><code>Visibility</code> - Public, private, and protected access</li>
+                                <li><code>Static Members</code> - Class-level properties and methods</li>
+                                <li><code>Magic Methods</code> - Special methods like __construct, __toString</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP & MYSQL</h1>
+                    <h3>Database integration with MySQL</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2306/2306012.png" class="module-icon" alt="Database Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>PHP & MySQL Database Integration</span></h1>
+                    <p>PHP's integration with MySQL allows you to create dynamic, data-driven web applications. Learn how to connect to databases, execute queries, and handle data securely and efficiently.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">// PHP and MySQL Database Integration
+
+// Database Connection Class
+class Database {
+    private $connection;
+    
+    public function __construct($host, $dbname, $username, $password) {
+        try {
+            $this->connection = new PDO(
+                "mysql:host=$host;dbname=$dbname;charset=utf8mb4",
+                $username,
+                $password,
+                [
+                    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+                ]
+            );
+        } catch (PDOException $e) {
+            die("Connection failed: " . $e->getMessage());
+        }
+    }
+    
+    public function getConnection() {
+        return $this->connection;
+    }
+}
+
+// User Model Class
+class User {
+    private $db;
+    
+    public function __construct($database) {
+        $this->db = $database->getConnection();
+    }
+    
+    // Create user
+    public function create($name, $email, $password) {
+        $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+        $sql = "INSERT INTO users (name, email, password) VALUES (:name, :email, :password)";
+        
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute([
+            ':name' => $name,
+            ':email' => $email,
+            ':password' => $hashedPassword
+        ]);
+        
+        return $this->db->lastInsertId();
+    }
+    
+    // Get user by ID
+    public function getById($id) {
+        $sql = "SELECT * FROM users WHERE id = :id";
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute([':id' => $id]);
+        
+        return $stmt->fetch();
+    }
+    
+    // Get all users
+    public function getAll() {
+        $sql = "SELECT id, name, email, created_at FROM users ORDER BY created_at DESC";
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute();
+        
+        return $stmt->fetchAll();
+    }
+    
+    // Update user
+    public function update($id, $name, $email) {
+        $sql = "UPDATE users SET name = :name, email = :email WHERE id = :id";
+        $stmt = $this->db->prepare($sql);
+        
+        return $stmt->execute([
+            ':name' => $name,
+            ':email' => $email,
+            ':id' => $id
+        ]);
+    }
+    
+    // Delete user
+    public function delete($id) {
+        $sql = "DELETE FROM users WHERE id = :id";
+        $stmt = $this->db->prepare($sql);
+        
+        return $stmt->execute([':id' => $id]);
+    }
+    
+    // Verify user credentials
+    public function verifyCredentials($email, $password) {
+        $sql = "SELECT * FROM users WHERE email = :email";
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute([':email' => $email]);
+        
+        $user = $stmt->fetch();
+        
+        if ($user && password_verify($password, $user['password'])) {
+            return $user;
+        }
+        
+        return false;
+    }
+}
+
+// Product Model Class
+class Product {
+    private $db;
+    
+    public function __construct($database) {
+        $this->db = $database->getConnection();
+    }
+    
+    // Create product
+    public function create($name, $description, $price, $category_id) {
+        $sql = "INSERT INTO products (name, description, price, category_id) 
+                VALUES (:name, :description, :price, :category_id)";
+        
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute([
+            ':name' => $name,
+            ':description' => $description,
+            ':price' => $price,
+            ':category_id' => $category_id
+        ]);
+        
+        return $this->db->lastInsertId();
+    }
+    
+    // Get products with pagination
+    public function getProducts($page = 1, $limit = 10) {
+        $offset = ($page - 1) * $limit;
+        
+        $sql = "SELECT p.*, c.name as category_name 
+                FROM products p 
+                LEFT JOIN categories c ON p.category_id = c.id 
+                ORDER BY p.created_at DESC 
+                LIMIT :limit OFFSET :offset";
+        
+        $stmt = $this->db->prepare($sql);
+        $stmt->bindValue(':limit', $limit, PDO::PARAM_INT);
+        $stmt->bindValue(':offset', $offset, PDO::PARAM_INT);
+        $stmt->execute();
+        
+        return $stmt->fetchAll();
+    }
+    
+    // Search products
+    public function search($query) {
+        $sql = "SELECT * FROM products 
+                WHERE name LIKE :query OR description LIKE :query 
+                ORDER BY name";
+        
+        $stmt = $this->db->prepare($sql);
+        $stmt->execute([':query' => "%$query%"]);
+        
+        return $stmt->fetchAll();
+    }
+}
+
+// Usage Examples
+echo "&lt;h3&gt;PHP MySQL Integration Examples:&lt;/h3&gt;";
+
+// Note: In a real application, you would establish a database connection
+// For this example, we'll simulate the database operations
+
+echo "&lt;h4&gt;User Management Simulation:&lt;/h4&gt;";
+echo "• User creation with password hashing&lt;br&gt;";
+echo "• User authentication with credential verification&lt;br&gt;";
+echo "• CRUD operations (Create, Read, Update, Delete)&lt;br&gt;";
+echo "• Prepared statements for security&lt;br&gt;";
+
+echo "&lt;h4&gt;Product Management Simulation:&lt;/h4&gt;";
+echo "• Product creation with categories&lt;br&gt;";
+echo "• Paginated product listings&lt;br&gt;";
+echo "• Search functionality&lt;br&gt;";
+echo "• JOIN operations for related data&lt;br&gt;";
+
+echo "&lt;h4&gt;Security Features:&lt;/h4&gt;";
+echo "• Password hashing with password_hash()&lt;br&gt;";
+echo "• Prepared statements to prevent SQL injection&lt;br&gt;";
+echo "• Input validation and sanitization&lt;br&gt;";
+echo "• Error handling with exceptions&lt;br&gt;";
+
+echo "&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; This is a simulation. In a live environment, these functions would interact with an actual MySQL database.&lt;/p&gt;";</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Database Analysis
+                        </div>
+                        <div class="preview-container" id="output-4">
+                            <h4>This PHP & MySQL example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Database Connection:</strong> Using PDO for secure database connections</li>
+                                <li><strong>CRUD Operations:</strong> Create, Read, Update, Delete database records</li>
+                                <li><strong>Prepared Statements:</strong> Preventing SQL injection attacks</li>
+                                <li><strong>Data Models:</strong> Organizing database interactions in classes</li>
+                                <li><strong>Password Security:</strong> Hashing passwords with password_hash()</li>
+                                <li><strong>Error Handling:</strong> Proper exception handling for database errors</li>
+                                <li><strong>JOIN Operations:</strong> Combining data from multiple tables</li>
+                                <li><strong>Pagination:</strong> Implementing paginated results for large datasets</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> PHP's PDO extension provides a secure, consistent interface for working with databases, while proper architecture ensures maintainable and scalable database interactions.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>PHP Database Features:</h3>
+                            <ul>
+                                <li><code>PDO</code> - PHP Data Objects for database access</li>
+                                <li><code>MySQLi</code> - MySQL improved extension</li>
+                                <li><code>Prepared Statements</code> - Secure SQL query execution</li>
+                                <li><code>Transactions</code> - Atomic database operations</li>
+                                <li><code>Error Handling</code> - Database exception management</li>
+                                <li><code>Data Sanitization</code> - Input validation and cleaning</li>
+                                <li><code>ORM</code> - Object-Relational Mapping libraries</li>
+                                <li><code>Query Building</code> - Programmatic SQL query construction</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP SECURITY</h1>
+                    <h3>Secure PHP application development</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/295/295128.png" class="module-icon" alt="Security Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>PHP Security Best Practices</span></h1>
+                    <p>Security is crucial in web development. PHP provides various tools and techniques to protect your applications from common vulnerabilities like SQL injection, XSS, CSRF, and more.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">// PHP Security Best Practices
+
+// Input Validation and Sanitization
+class Security {
+    
+    // Validate email
+    public static function validateEmail($email) {
+        if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            return filter_var($email, FILTER_SANITIZE_EMAIL);
+        }
+        return false;
+    }
+    
+    // Validate and sanitize string
+    public static function sanitizeString($input) {
+        // Remove HTML tags and encode special characters
+        $cleaned = strip_tags($input);
+        $cleaned = htmlspecialchars($cleaned, ENT_QUOTES, 'UTF-8');
+        return trim($cleaned);
+    }
+    
+    // Validate integer
+    public static function validateInteger($input) {
+        if (filter_var($input, FILTER_VALIDATE_INT) !== false) {
+            return (int)$input;
+        }
+        return false;
+    }
+    
+    // Validate URL
+    public static function validateURL($url) {
+        if (filter_var($url, FILTER_VALIDATE_URL)) {
+            return filter_var($url, FILTER_SANITIZE_URL);
+        }
+        return false;
+    }
+    
+    // Generate CSRF token
+    public static function generateCSRFToken() {
+        if (empty($_SESSION['csrf_token'])) {
+            $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+        }
+        return $_SESSION['csrf_token'];
+    }
+    
+    // Validate CSRF token
+    public static function validateCSRFToken($token) {
+        if (isset($_SESSION['csrf_token']) && hash_equals($_SESSION['csrf_token'], $token)) {
+            return true;
+        }
+        return false;
+    }
+    
+    // Password hashing and verification
+    public static function hashPassword($password) {
+        return password_hash($password, PASSWORD_DEFAULT);
+    }
+    
+    public static function verifyPassword($password, $hash) {
+        return password_verify($password, $hash);
+    }
+    
+    // XSS prevention for output
+    public static function escapeOutput($data) {
+        if (is_array($data)) {
+            return array_map('self::escapeOutput', $data);
+        }
+        return htmlspecialchars($data, ENT_QUOTES, 'UTF-8');
+    }
+}
+
+// Secure Form Handling Example
+class SecureFormHandler {
+    private $errors = [];
+    
+    public function handleRegistration($postData) {
+        // Validate CSRF token
+        if (!Security::validateCSRFToken($postData['csrf_token'] ?? '')) {
+            $this->errors[] = "Invalid CSRF token";
+            return false;
+        }
+        
+        // Validate and sanitize inputs
+        $name = Security::sanitizeString($postData['name'] ?? '');
+        $email = Security::validateEmail($postData['email'] ?? '');
+        $password = $postData['password'] ?? '';
+        
+        // Validation checks
+        if (empty($name)) {
+            $this->errors[] = "Name is required";
+        }
+        
+        if (!$email) {
+            $this->errors[] = "Valid email is required";
+        }
+        
+        if (strlen($password) < 8) {
+            $this->errors[] = "Password must be at least 8 characters";
+        }
+        
+        // If no errors, process the form
+        if (empty($this->errors)) {
+            $hashedPassword = Security::hashPassword($password);
+            
+            // In a real application, you would save to database here
+            echo "&lt;div class='success'&gt;Registration successful!&lt;/div&gt;";
+            echo "Name: " . Security::escapeOutput($name) . "&lt;br&gt;";
+            echo "Email: " . Security::escapeOutput($email) . "&lt;br&gt;";
+            echo "Password Hash: " . $hashedPassword . "&lt;br&gt;";
+            
+            return true;
+        }
+        
+        return false;
+    }
+    
+    public function getErrors() {
+        return $this->errors;
+    }
+}
+
+// File Upload Security
+class SecureFileUpload {
+    private $allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
+    private $maxSize = 2 * 1024 * 1024; // 2MB
+    private $uploadErrors = [];
+    
+    public function upload($file) {
+        // Check for upload errors
+        if ($file['error'] !== UPLOAD_ERR_OK) {
+            $this->uploadErrors[] = "Upload error: " . $file['error'];
+            return false;
+        }
+        
+        // Check file size
+        if ($file['size'] > $this->maxSize) {
+            $this->uploadErrors[] = "File too large. Maximum size: 2MB";
+            return false;
+        }
+        
+        // Check file type
+        $finfo = finfo_open(FILEINFO_MIME_TYPE);
+        $mimeType = finfo_file($finfo, $file['tmp_name']);
+        finfo_close($finfo);
+        
+        if (!in_array($mimeType, $this->allowedTypes)) {
+            $this->uploadErrors[] = "Invalid file type. Allowed: JPEG, PNG, GIF";
+            return false;
+        }
+        
+        // Generate secure filename
+        $extension = pathinfo($file['name'], PATHINFO_EXTENSION);
+        $filename = uniqid() . '_' . bin2hex(random_bytes(8)) . '.' . $extension;
+        $destination = 'uploads/' . $filename;
+        
+        // Move uploaded file
+        if (move_uploaded_file($file['tmp_name'], $destination)) {
+            return $filename;
+        }
+        
+        $this->uploadErrors[] = "Failed to move uploaded file";
+        return false;
+    }
+    
+    public function getUploadErrors() {
+        return $this->uploadErrors;
+    }
+}
+
+// Usage Examples
+echo "&lt;h3&gt;PHP Security Examples:&lt;/h3&gt;";
+
+// Generate CSRF token for form
+$csrfToken = Security::generateCSRFToken();
+
+echo "&lt;h4&gt;Input Validation & Sanitization:&lt;/h4&gt;";
+$testEmail = "user@example.com&lt;script&gt;";
+$testString = "&lt;script&gt;alert('XSS')&lt;/script&gt;Hello World";
+
+echo "Original Email: " . htmlspecialchars($testEmail) . "&lt;br&gt;";
+echo "Validated Email: " . Security::validateEmail($testEmail) . "&lt;br&gt;";
+echo "Original String: " . htmlspecialchars($testString) . "&lt;br&gt;";
+echo "Sanitized String: " . Security::sanitizeString($testString) . "&lt;br&gt;";
+
+echo "&lt;h4&gt;Password Security:&lt;/h4&gt;";
+$password = "MySecurePassword123";
+$hash = Security::hashPassword($password);
+echo "Password: ********&lt;br&gt;";
+echo "Hash: $hash&lt;br&gt;";
+echo "Verification: " . (Security::verifyPassword($password, $hash) ? "Success" : "Failed") . "&lt;br&gt;";
+
+echo "&lt;h4&gt;CSRF Protection:&lt;/h4&gt;";
+echo "CSRF Token: $csrfToken&lt;br&gt;";
+echo "Token Validation: " . (Security::validateCSRFToken($csrfToken) ? "Valid" : "Invalid") . "&lt;br&gt;";
+
+echo "&lt;h4&gt;Secure Output:&lt;/h4&gt;";
+$userInput = "&lt;script&gt;alert('XSS Attack')&lt;/script&gt;Welcome User";
+echo "Unescaped: $userInput&lt;br&gt;";
+echo "Escaped: " . Security::escapeOutput($userInput) . "&lt;br&gt;";</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Security Analysis
+                        </div>
+                        <div class="preview-container" id="output-5">
+                            <h4>This PHP Security example demonstrates:</h4>
+                            <ul>
+                                <li><strong>Input Validation:</strong> Ensuring data meets expected criteria</li>
+                                <li><strong>Input Sanitization:</strong> Cleaning user input to prevent attacks</li>
+                                <li><strong>CSRF Protection:</strong> Preventing Cross-Site Request Forgery attacks</li>
+                                <li><strong>Password Security:</strong> Proper password hashing and verification</li>
+                                <li><strong>XSS Prevention:</strong> Output escaping to prevent Cross-Site Scripting</li>
+                                <li><strong>File Upload Security:</strong> Safe handling of file uploads</li>
+                                <li><strong>Session Security:</strong> Secure session management practices</li>
+                                <li><strong>Secure Headers:</strong> HTTP security headers configuration</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Security should be implemented at every layer of your PHP application, from input validation to output escaping, with special attention to common web vulnerabilities.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>PHP Security Features:</h3>
+                            <ul>
+                                <li><code>Input Validation</code> - Data type and format checking</li>
+                                <li><code>Sanitization</code> - Cleaning user input</li>
+                                <li><code>CSRF Protection</code> - Cross-Site Request Forgery prevention</li>
+                                <li><code>XSS Prevention</code> - Cross-Site Scripting protection</li>
+                                <li><code>SQL Injection Prevention</code> - Prepared statements and parameterized queries</li>
+                                <li><code>Password Hashing</code> - Secure password storage</li>
+                                <li><code>Session Security</code> - Secure session management</li>
+                                <li><code>File Upload Security</code> - Safe file handling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PHP APIS & DEPLOYMENT</h1>
+                    <h3>Build REST APIs and deploy PHP applications</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" class="module-icon" alt="API Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>PHP APIs and Deployment</span></h1>
+                    <p>Modern PHP applications often involve building RESTful APIs and deploying to production environments. This module covers API development, testing, and deployment strategies for PHP applications.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">PHP Code</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">// PHP REST API and Deployment
+
+// Simple REST API Implementation
+class RESTAPI {
+    private $routes = [];
+    private $requestMethod;
+    private $requestUri;
+    private $requestData;
+    
+    public function __construct() {
+        $this->requestMethod = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+        $this->requestUri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+        $this->parseInput();
+    }
+    
+    private function parseInput() {
+        // Get JSON input
+        $input = file_get_contents('php://input');
+        $this->requestData = json_decode($input, true) ?? [];
+        
+        // Merge with GET/POST data
+        if ($this->requestMethod === 'GET') {
+            $this->requestData = array_merge($this->requestData, $_GET);
+        } else {
+            $this->requestData = array_merge($this->requestData, $_POST);
+        }
+    }
+    
+    public function addRoute($method, $path, $callback) {
+        $this->routes[] = [
+            'method' => strtoupper($method),
+            'path' => $path,
+            'callback' => $callback
+        ];
+    }
+    
+    public function run() {
+        foreach ($this->routes as $route) {
+            if ($this->matchRoute($route)) {
+                try {
+                    $response = call_user_func($route['callback'], $this->requestData);
+                    $this->sendResponse($response);
+                    return;
+                } catch (Exception $e) {
+                    $this->sendError($e->getMessage(), 500);
+                    return;
+                }
+            }
+        }
+        
+        $this->sendError('Route not found', 404);
+    }
+    
+    private function matchRoute($route) {
+        if ($route['method'] !== $this->requestMethod) {
+            return false;
+        }
+        
+        // Simple exact match for demo
+        return $route['path'] === $this->requestUri;
+    }
+    
+    private function sendResponse($data, $statusCode = 200) {
+        http_response_code($statusCode);
+        header('Content-Type: application/json');
+        header('Access-Control-Allow-Origin: *');
+        header('Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS');
+        header('Access-Control-Allow-Headers: Content-Type, Authorization');
+        
+        echo json_encode([
+            'status' => 'success',
+            'data' => $data,
+            'timestamp' => time()
+        ]);
+    }
+    
+    private function sendError($message, $statusCode = 400) {
+        http_response_code($statusCode);
+        header('Content-Type: application/json');
+        
+        echo json_encode([
+            'status' => 'error',
+            'message' => $message,
+            'timestamp' => time()
+        ]);
+    }
+}
+
+// API Controllers
+class UserController {
+    private $users = []; // In real app, this would be a database
+    
+    public function __construct() {
+        // Sample data
+        $this->users = [
+            1 => ['id' => 1, 'name' => 'John Doe', 'email' => 'john@example.com'],
+            2 => ['id' => 2, 'name' => 'Jane Smith', 'email' => 'jane@example.com']
+        ];
+    }
+    
+    public function getUsers() {
+        return array_values($this->users);
+    }
+    
+    public function getUser($data) {
+        $id = $data['id'] ?? null;
+        if (!$id || !isset($this->users[$id])) {
+            throw new Exception('User not found');
+        }
+        return $this->users[$id];
+    }
+    
+    public function createUser($data) {
+        $name = $data['name'] ?? '';
+        $email = $data['email'] ?? '';
+        
+        if (empty($name) || empty($email)) {
+            throw new Exception('Name and email are required');
+        }
+        
+        $id = count($this->users) + 1;
+        $this->users[$id] = [
+            'id' => $id,
+            'name' => $name,
+            'email' => $email
+        ];
+        
+        return $this->users[$id];
+    }
+    
+    public function updateUser($data) {
+        $id = $data['id'] ?? null;
+        if (!$id || !isset($this->users[$id])) {
+            throw new Exception('User not found');
+        }
+        
+        if (isset($data['name'])) {
+            $this->users[$id]['name'] = $data['name'];
+        }
+        
+        if (isset($data['email'])) {
+            $this->users[$id]['email'] = $data['email'];
+        }
+        
+        return $this->users[$id];
+    }
+    
+    public function deleteUser($data) {
+        $id = $data['id'] ?? null;
+        if (!$id || !isset($this->users[$id])) {
+            throw new Exception('User not found');
+        }
+        
+        unset($this->users[$id]);
+        return ['message' => 'User deleted successfully'];
+    }
+}
+
+// Product Controller
+class ProductController {
+    private $products = [];
+    
+    public function __construct() {
+        $this->products = [
+            1 => ['id' => 1, 'name' => 'Laptop', 'price' => 999.99, 'category' => 'Electronics'],
+            2 => ['id' => 2, 'name' => 'Book', 'price' => 19.99, 'category' => 'Education']
+        ];
+    }
+    
+    public function getProducts() {
+        return array_values($this->products);
+    }
+    
+    public function searchProducts($data) {
+        $query = $data['q'] ?? '';
+        if (empty($query)) {
+            return $this->getProducts();
+        }
+        
+        $results = [];
+        foreach ($this->products as $product) {
+            if (stripos($product['name'], $query) !== false || 
+                stripos($product['category'], $query) !== false) {
+                $results[] = $product;
+            }
+        }
+        
+        return $results;
+    }
+}
+
+// API Documentation Generator
+class APIDocumentation {
+    public static function generate($routes) {
+        $docs = [
+            'title' => 'PHP REST API Documentation',
+            'version' => '1.0.0',
+            'base_url' => '/api',
+            'endpoints' => []
+        ];
+        
+        foreach ($routes as $route) {
+            $docs['endpoints'][] = [
+                'method' => $route['method'],
+                'path' => $route['path'],
+                'description' => self::getEndpointDescription($route['path'])
+            ];
+        }
+        
+        return $docs;
+    }
+    
+    private static function getEndpointDescription($path) {
+        $descriptions = [
+            '/api/users' => 'Get all users or create a new user',
+            '/api/users/{id}' => 'Get, update, or delete a specific user',
+            '/api/products' => 'Get all products or search products',
+        ];
+        
+        return $descriptions[$path] ?? 'API endpoint';
+    }
+}
+
+// API Usage Example
+echo "&lt;h3&gt;PHP REST API Implementation:&lt;/h3&gt;";
+
+// Create API instance
+$api = new RESTAPI();
+$userController = new UserController();
+$productController = new ProductController();
+
+// Define routes
+$routes = [
+    ['method' => 'GET', 'path' => '/api/users'],
+    ['method' => 'GET', 'path' => '/api/users/{id}'],
+    ['method' => 'POST', 'path' => '/api/users'],
+    ['method' => 'PUT', 'path' => '/api/users/{id}'],
+    ['method' => 'DELETE', 'path' => '/api/users/{id}'],
+    ['method' => 'GET', 'path' => '/api/products'],
+    ['method' => 'GET', 'path' => '/api/products/search']
+];
+
+$docs = APIDocumentation::generate($routes);
+
+echo "&lt;h4&gt;API Endpoints:&lt;/h4&gt;";
+foreach ($docs['endpoints'] as $endpoint) {
+    echo "&lt;strong&gt;{$endpoint['method']} {$endpoint['path']}&lt;/strong&gt;&lt;br&gt;";
+    echo "{$endpoint['description']}&lt;br&gt;&lt;br&gt;";
+}
+
+echo "&lt;h4&gt;Sample API Response:&lt;/h4&gt;";
+echo "&lt;pre&gt;{\n";
+echo "  \"status\": \"success\",\n";
+echo "  \"data\": [\n";
+echo "    {\n";
+echo "      \"id\": 1,\n";
+echo "      \"name\": \"John Doe\",\n";
+echo "      \"email\": \"john@example.com\"\n";
+echo "    }\n";
+echo "  ],\n";
+echo "  \"timestamp\": " . time() . "\n";
+echo "}&lt;/pre&gt;";
+
+echo "&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; In a live API, you would call \$api-&gt;run() to handle incoming requests.&lt;/p&gt;";</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> API & Deployment Analysis
+                        </div>
+                        <div class="preview-container" id="output-6">
+                            <h4>This PHP API & Deployment example demonstrates:</h4>
+                            <ul>
+                                <li><strong>REST API Implementation:</strong> Building RESTful APIs with proper HTTP methods</li>
+                                <li><strong>Route Handling:</strong> Managing different API endpoints and HTTP verbs</li>
+                                <li><strong>Controller Architecture:</strong> Organizing API logic in controller classes</li>
+                                <li><strong>JSON Responses:</strong> Proper API response formatting</li>
+                                <li><strong>Error Handling:</strong> Consistent error responses for API consumers</li>
+                                <li><strong>CORS Support:</strong> Cross-Origin Resource Sharing for web clients</li>
+                                <li><strong>API Documentation:</strong> Generating documentation for API endpoints</li>
+                                <li><strong>Environment Configuration:</strong> Different settings for development and production</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Modern PHP applications can implement robust REST APIs with proper architecture, documentation, and deployment configurations for both development and production environments.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>PHP API & Deployment Features:</h3>
+                            <ul>
+                                <li><code>REST API</code> - Representational State Transfer APIs</li>
+                                <li><code>Route Handling</code> - URL routing and request method handling</li>
+                                <li><code>JSON Processing</code> - Input/output JSON data handling</li>
+                                <li><code>CORS</code> - Cross-Origin Resource Sharing configuration</li>
+                                <li><code>Environment Config</code> - Different settings per environment</li>
+                                <li><code>API Documentation</code> - Automatic documentation generation</li>
+                                <li><code>Deployment</code> - Production deployment strategies</li>
+                                <li><code>Performance</code> - Caching and optimization techniques</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with PHP concepts</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your PHP Playground: <span>Try Your Own PHP Code</span></h1>
+        <p>Use this space to experiment with everything you've learned about PHP web development. Try different functions, classes, and algorithms to see how they work. This is your sandbox to practice and explore the art of PHP programming.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">PHP Code</div>
+                </div>
+                <div class="editor-actions">
+                    <button class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false">// PHP Playground - Try Your Own Code!
+
+/*
+Experiment with:
+- Custom functions and classes
+- Database operations with MySQL
+- File handling and manipulation
+- API integrations
+- Form processing and validation
+- Your own creative ideas!
+*/
+
+// Example: User Management System
+class User {
+    private $name;
+    private $email;
+    private $role;
+    
+    public function __construct($name, $email, $role = "user") {
+        $this->name = $name;
+        $this->email = $email;
+        $this->role = $role;
+    }
+    
+    public function getUserInfo() {
+        return [
+            "name" => $this->name,
+            "email" => $this->email,
+            "role" => $this->role
+        ];
+    }
+    
+    public function displayInfo() {
+        $info = $this->getUserInfo();
+        echo "User: {$info['name']} ({$info['email']}) - Role: {$info['role']}";
+    }
+}
+
+// Create users
+$user1 = new User("John Smith", "john@example.com");
+$user2 = new User("Admin User", "admin@example.com", "administrator");
+
+echo "&lt;h3&gt;User Management System&lt;/h3&gt;";
+$user1->displayInfo();
+echo "&lt;br&gt;";
+$user2->displayInfo();
+
+// Your experiments go here!
+// Try creating:
+// - Custom classes and methods
+// - Database connection and queries
+// - File upload and processing
+// - API endpoints
+// - Form validation
+// - Your own creative ideas!
+
+echo "&lt;p&gt;Welcome to the PHP Playground! Modify the code above to experiment.&lt;/p&gt;";</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Analysis
+            </div>
+            <div class="preview-container" id="playground-output">
+                <h4>Practice Ideas for Your PHP Playground:</h4>
+                <div style="background: var(--primary-light); padding: 1.5rem; border-radius: var(--border-radius-md); margin: 1rem 0;">
+                    <h3>PHP Development Challenges:</h3>
+                    <ul>
+                        <li><strong>Object-Oriented Programming:</strong> Implement classes for users, products, or orders</li>
+                        <li><strong>Database Operations:</strong> Connect to MySQL and perform CRUD operations</li>
+                        <li><strong>File Handling:</strong> Create file upload systems and log files</li>
+                        <li><strong>API Development:</strong> Build RESTful APIs with PHP</li>
+                        <li><strong>Security:</strong> Implement input validation and SQL injection prevention</li>
+                    </ul>
+                </div>
+                
+                <h4>Sample Projects to Try:</h4>
+                <ol>
+                    <li><strong>Blog System:</strong> Complete blog with posts, categories, and comments</li>
+                    <li><strong>E-commerce Site:</strong> Product catalog, shopping cart, and order management</li>
+                    <li><strong>User Management:</strong> Registration, login, and profile management</li>
+                    <li><strong>Content Management:</strong> Dynamic pages with admin panel</li>
+                    <li><strong>API Service:</strong> REST API for mobile apps or frontend frameworks</li>
+                </ol>
+                
+                <p><strong>Remember:</strong> The key to mastering PHP is practice and experimentation. Don't be afraid to try new things and make mistakes!</p>
+            </div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Advanced PHP Challenges:</h3>
+            <ol>
+                <li>Implement complex applications:
+                    <ul>
+                        <li>Multi-tenant SaaS application</li>
+                        <li>Real-time features with WebSockets</li>
+                        <li>Payment integration with Stripe or PayPal</li>
+                        <li>Search functionality with Elasticsearch</li>
+                    </ul>
+                </li>
+                <li>Create advanced API features:
+                    <ul>
+                        <li>GraphQL API with PHP</li>
+                        <li>Webhook implementations</li>
+                        <li>Rate limiting and throttling</li>
+                        <li>API versioning strategies</li>
+                    </ul>
+                </li>
+                <li>Build deployment pipelines:
+                    <ul>
+                        <li>CI/CD with GitHub Actions</li>
+                        <li>Docker containerization</li>
+                        <li>Kubernetes deployment</li>
+                        <li>Multi-environment configuration</li>
+                    </ul>
+                </li>
+                <li>Practice performance optimization:
+                    <ul>
+                        <li>Database query optimization</li>
+                        <li>Caching strategies with Redis</li>
+                        <li>Background tasks with workers</li>
+                        <li>Static file optimization and CDN</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Start with simple projects and gradually increase complexity</li>
+                <li>Use version control (git) to track your progress</li>
+                <li>Read and understand the PHP source code for popular frameworks</li>
+                <li>Practice testing with PHPUnit</li>
+                <li>Study the PHP documentation thoroughly</li>
+                <li>Join PHP communities and contribute to open source</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription">
+    <h2>Unlock Premium SkillMynte PHP Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive PHP courses, advanced techniques, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Advanced PHP Courses</h3>
+            <p>Access our entire library of advanced PHP and web development content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>PHP Certification</h3>
+            <p>Earn industry-recognized certificates in PHP web development</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Mentorship</h3>
+            <p>Get personalized guidance from PHP development experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium PHP Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> PHP Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium PHP Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> PHP Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium PHP Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Web Development Techniques</li>
+                <li><i class="fas fa-check"></i> Developer Community Access</li>
+                <li><i class="fas fa-check"></i> PHP Development Certificates</li>
+                <li><i class="fas fa-check"></i> Personal Code Review</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte PHP Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping professionals master web development technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular PHP Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> PHP Fundamentals</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced PHP Development</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> PHP & MySQL</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> PHP Security</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> PHP APIs & Deployment</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the programming learning community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For PHP course, we'll show analysis instead of executing code
+            const codeContent = editor.value;
+            let analysis = "<h4>PHP Code Analysis:</h4><ul>";
+            
+            // Analyze the code structure
+            if (codeContent.includes('$') && codeContent.includes('=')) {
+                analysis += "<li><strong>Variables:</strong> PHP variable declaration and assignment</li>";
+            }
+            
+            if (codeContent.includes('echo') || codeContent.includes('print')) {
+                analysis += "<li><strong>Output:</strong> Code contains output statements</li>";
+            }
+            
+            if (codeContent.includes('if') || codeContent.includes('for') || codeContent.includes('foreach')) {
+                analysis += "<li><strong>Control Structures:</strong> Conditional statements and loops</li>";
+            }
+            
+            if (codeContent.includes('function ') && !codeContent.includes('class ')) {
+                analysis += "<li><strong>Functions:</strong> Custom function definitions</li>";
+            }
+            
+            if (codeContent.includes('class ') && codeContent.includes('function')) {
+                analysis += "<li><strong>Object-Oriented PHP:</strong> Class definitions with methods</li>";
+            }
+            
+            if (codeContent.includes('$_') || codeContent.includes('$_SESSION') || codeContent.includes('$_POST')) {
+                analysis += "<li><strong>Superglobals:</strong> Usage of PHP superglobal variables</li>";
+            }
+            
+            if (codeContent.includes('PDO') || codeContent.includes('mysql')) {
+                analysis += "<li><strong>Database:</strong> Database connectivity and operations</li>";
+            }
+            
+            analysis += "</ul>";
+            analysis += "<div style='background: var(--primary-extra-light); padding: 1rem; border-radius: 8px; margin-top: 1rem;'>";
+            analysis += "<h5>PHP Execution Simulation:</h5>";
+            analysis += "<p>In a live PHP environment, this code would execute and produce output. For security, we're showing analysis instead of actual execution.</p>";
+            analysis += "<p><strong>Sample Output:</strong> Hello, PHP World! User: John Smith (john@example.com) - Role: user</p>";
+            analysis += "</div>";
+            
+            output.innerHTML = analysis;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

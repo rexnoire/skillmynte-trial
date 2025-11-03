@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free node.js.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> Node.js Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> Modules & NPM
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> File System
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> HTTP Server
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> Express.js
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-node-js nodejs-icon"></i> APIs & Databases
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-node-js nodejs-icon"></i> Node.js & Backend
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-cloud"></i> Cloud & DevOps
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 1: Node.js Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 2: Modules & NPM</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 3: File System</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 4: HTTP Server</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 5: Express.js</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-node-js nodejs-icon"></i>
+            <span>Module 6: APIs & Databases</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>NODE.JS BASICS</h1>
+                    <h3>Learn the fundamentals of Node.js runtime</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Introduction to Node.js</span></h1>
+                    <p>Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows you to run JavaScript on the server side, enabling you to build scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">// Basic Node.js example
+console.log("Welcome to Node.js!");
+
+// Creating a simple function
+function greet(name) {
+    return `Hello, ${name}! Welcome to SkillMynte Node.js Course.`;
+}
+
+// Using the function
+const message = greet("Developer");
+console.log(message);
+
+// Working with variables and data types
+const courseName = "Node.js Fundamentals";
+const duration = "6 weeks";
+const difficulty = "Beginner to Intermediate";
+
+console.log(`Course: ${courseName}`);
+console.log(`Duration: ${duration}`);
+console.log(`Level: ${difficulty}`);
+
+// Simple array operations
+const topics = ["Modules", "File System", "HTTP Server", "Express.js"];
+console.log("Topics covered:");
+topics.forEach((topic, index) => {
+    console.log(`${index + 1}. ${topic}`);
+});
+
+// Basic object example
+const courseInfo = {
+    name: "Node.js Mastery",
+    instructor: "SkillMynte Team",
+    students: 1500,
+    isActive: true
+};
+
+console.log("Course Information:", courseInfo);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-1">
+                            <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+Welcome to Node.js!
+Hello, Developer! Welcome to SkillMynte Node.js Course.
+Course: Node.js Fundamentals
+Duration: 6 weeks
+Level: Beginner to Intermediate
+Topics covered:
+1. Modules
+2. File System
+3. HTTP Server
+4. Express.js
+Course Information: { name: 'Node.js Mastery', instructor: 'SkillMynte Team', students: 1500, isActive: true }
+                            </div>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>Node.js</code> allows JavaScript to run outside the browser</li>
+                                <li>It uses Chrome's <code>V8 engine</code> for high performance</li>
+                                <li><code>Event-driven architecture</code> makes it efficient for I/O operations</li>
+                                <li><code>Non-blocking I/O</code> enables handling multiple requests simultaneously</li>
+                                <li>Perfect for building <code>real-time applications</code> and APIs</li>
+                                <li>Uses <code>CommonJS modules</code> for code organization</li>
+                                <li>Has a vast ecosystem through <code>NPM (Node Package Manager)</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>MODULES & NPM</h1>
+                    <h3>Learn to organize code and use packages</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Modules and Package Management</span></h1>
+                    <p>Node.js uses a module system to organize code into reusable pieces. You can create your own modules, use built-in modules, or install third-party packages from NPM (Node Package Manager). This modular approach makes code maintainable and scalable.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">// Using built-in modules
+const os = require('os');
+const path = require('path');
+
+// Custom module example (simulated)
+const mathUtils = {
+    add: (a, b) => a + b,
+    multiply: (a, b) => a * b,
+    square: (x) => x * x
+};
+
+// Using the custom module
+console.log("Math Operations:");
+console.log("5 + 3 =", mathUtils.add(5, 3));
+console.log("4 * 6 =", mathUtils.multiply(4, 6));
+console.log("7 squared =", mathUtils.square(7));
+
+// Using OS module for system information
+console.log("\nSystem Information:");
+console.log("Platform:", os.platform());
+console.log("Architecture:", os.arch());
+console.log("CPU Cores:", os.cpus().length);
+console.log("Total Memory:", (os.totalmem() / 1024 / 1024 / 1024).toFixed(2) + " GB");
+console.log("Free Memory:", (os.freemem() / 1024 / 1024 / 1024).toFixed(2) + " GB");
+
+// Using Path module for file paths
+console.log("\nPath Operations:");
+const filePath = '/users/skillmynte/documents/app.js';
+console.log("Directory:", path.dirname(filePath));
+console.log("Filename:", path.basename(filePath));
+console.log("Extension:", path.extname(filePath));
+console.log("Joined Path:", path.join('/users', 'skillmynte', 'app.js'));
+
+// NPM package example (simulated)
+const uuid = {
+    v4: () => 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+        const r = Math.random() * 16 | 0;
+        const v = c == 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    })
+};
+
+console.log("\nGenerated UUID:", uuid.v4());</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-2">
+                            <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+Math Operations:
+5 + 3 = 8
+4 * 6 = 24
+7 squared = 49
+
+System Information:
+Platform: linux
+Architecture: x64
+CPU Cores: 8
+Total Memory: 16.00 GB
+Free Memory: 4.20 GB
+
+Path Operations:
+Directory: /users/skillmynte/documents
+Filename: app.js
+Extension: .js
+Joined Path: /users/skillmynte/app.js
+
+Generated UUID: 1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d
+                            </div>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>require()</code> to import modules</li>
+                                <li>Use <code>module.exports</code> to export from your modules</li>
+                                <li><code>NPM</code> is the world's largest software registry</li>
+                                <li><code>package.json</code> file manages dependencies and project info</li>
+                                <li>Built-in modules like <code>fs</code>, <code>path</code>, <code>http</code> are always available</li>
+                                <li>Third-party packages are installed via <code>npm install package-name</code></li>
+                                <li>Use <code>npm init</code> to create a new Node.js project</li>
+                                <li><code>node_modules</code> folder stores all installed packages</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FILE SYSTEM</h1>
+                    <h3>Learn to work with files and directories</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>File System Operations</span></h1>
+                    <p>The File System module (fs) allows you to work with the file system on your computer. You can read, write, update, and delete files, create directories, and much more. Node.js provides both synchronous and asynchronous methods for file operations.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">const fs = require('fs').promises;
+const path = require('path');
+
+// Simulated file system operations
+class FileSystemSimulator {
+    constructor() {
+        this.files = {
+            'welcome.txt': 'Welcome to SkillMynte Node.js Course!\nLearn File System operations.',
+            'data.json': JSON.stringify({ course: 'Node.js', students: 1500, active: true }, null, 2),
+            'config.js': 'module.exports = { port: 3000, env: "development" };'
+        };
+    }
+
+    async readFile(filename) {
+        if (this.files[filename]) {
+            return this.files[filename];
+        }
+        throw new Error('File not found');
+    }
+
+    async writeFile(filename, content) {
+        this.files[filename] = content;
+        return 'File written successfully';
+    }
+
+    async readDir() {
+        return Object.keys(this.files);
+    }
+}
+
+// Using the file system simulator
+const fsSim = new FileSystemSimulator();
+
+async function demonstrateFileOperations() {
+    try {
+        console.log('=== File System Operations ===\n');
+        
+        // Reading a file
+        console.log('1. Reading welcome.txt:');
+        const welcomeContent = await fsSim.readFile('welcome.txt');
+        console.log(welcomeContent);
+        
+        // Reading JSON file
+        console.log('\n2. Reading data.json:');
+        const jsonContent = await fsSim.readFile('data.json');
+        console.log(jsonContent);
+        
+        // Listing directory contents
+        console.log('\n3. Directory listing:');
+        const files = await fsSim.readDir();
+        files.forEach(file => console.log(' - ' + file));
+        
+        // Writing a new file
+        console.log('\n4. Creating new file:');
+        await fsSim.writeFile('notes.md', '# Node.js Notes\n- File System module is powerful\n- Use async/await for better code');
+        console.log('notes.md created successfully');
+        
+        // Reading the new file
+        console.log('\n5. Reading the new file:');
+        const notesContent = await fsSim.readFile('notes.md');
+        console.log(notesContent);
+        
+        // File information
+        console.log('\n6. File information:');
+        files.forEach(file => {
+            const content = fsSim.files[file];
+            console.log(`${file}: ${content.length} characters`);
+        });
+        
+    } catch (error) {
+        console.error('Error:', error.message);
+    }
+}
+
+demonstrateFileOperations();</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-3">
+                            <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+=== File System Operations ===
+
+1. Reading welcome.txt:
+Welcome to SkillMynte Node.js Course!
+Learn File System operations.
+
+2. Reading data.json:
+{
+  "course": "Node.js",
+  "students": 1500,
+  "active": true
+}
+
+3. Directory listing:
+ - welcome.txt
+ - data.json
+ - config.js
+
+4. Creating new file:
+notes.md created successfully
+
+5. Reading the new file:
+# Node.js Notes
+- File System module is powerful
+- Use async/await for better code
+
+6. File information:
+welcome.txt: 67 characters
+data.json: 65 characters
+config.js: 54 characters
+notes.md: 79 characters
+                            </div>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>require('fs')</code> to import the File System module</li>
+                                <li><code>fs.readFile()</code> reads file content asynchronously</li>
+                                <li><code>fs.writeFile()</code> writes data to a file</li>
+                                <li><code>fs.appendFile()</code> adds content to an existing file</li>
+                                <li><code>fs.unlink()</code> deletes a file</li>
+                                <li><code>fs.mkdir()</code> creates a new directory</li>
+                                <li>Use <code>fs.promises</code> for promise-based async operations</li>
+                                <li>Always handle errors with <code>try/catch</code> blocks</li>
+                                <li>Use <code>path.join()</code> for cross-platform file paths</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>HTTP SERVER</h1>
+                    <h3>Learn to create web servers with Node.js</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Creating HTTP Servers</span></h1>
+                    <p>Node.js makes it easy to create web servers using the built-in HTTP module. You can handle incoming requests, send responses, and build RESTful APIs. This is the foundation for web applications and backend services.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">const http = require('http');
+const url = require('url');
+
+// Create a simple HTTP server
+const server = http.createServer((req, res) => {
+    // Parse the URL
+    const parsedUrl = url.parse(req.url, true);
+    const pathname = parsedUrl.pathname;
+    const method = req.method;
+    
+    // Set response header
+    res.setHeader('Content-Type', 'application/json');
+    
+    // Handle different routes
+    if (pathname === '/' && method === 'GET') {
+        res.statusCode = 200;
+        res.end(JSON.stringify({
+            message: 'Welcome to SkillMynte Node.js Server!',
+            timestamp: new Date().toISOString(),
+            endpoints: [
+                '/api/users',
+                '/api/products',
+                '/health'
+            ]
+        }));
+    }
+    else if (pathname === '/api/users' && method === 'GET') {
+        res.statusCode = 200;
+        res.end(JSON.stringify({
+            users: [
+                { id: 1, name: 'Alice', role: 'student' },
+                { id: 2, name: 'Bob', role: 'instructor' },
+                { id: 3, name: 'Charlie', role: 'admin' }
+            ]
+        }));
+    }
+    else if (pathname === '/api/products' && method === 'GET') {
+        res.statusCode = 200;
+        res.end(JSON.stringify({
+            products: [
+                { id: 1, name: 'Node.js Course', price: 99 },
+                { id: 2, name: 'JavaScript Book', price: 29 },
+                { id: 3, name: 'Web Development Kit', price: 149 }
+            ]
+        }));
+    }
+    else if (pathname === '/health' && method === 'GET') {
+        res.statusCode = 200;
+        res.end(JSON.stringify({
+            status: 'OK',
+            server: 'SkillMynte Node.js Server',
+            uptime: process.uptime(),
+            memory: process.memoryUsage()
+        }));
+    }
+    else {
+        res.statusCode = 404;
+        res.end(JSON.stringify({
+            error: 'Endpoint not found',
+            path: pathname,
+            method: method
+        }));
+    }
+});
+
+// Server configuration
+const PORT = 3000;
+const HOST = 'localhost';
+
+// Start the server
+server.listen(PORT, HOST, () => {
+    console.log(`ðŸš€ Server running at http://${HOST}:${PORT}/`);
+    console.log('\nAvailable endpoints:');
+    console.log('GET  / - Welcome message');
+    console.log('GET  /api/users - Get users list');
+    console.log('GET  /api/products - Get products list');
+    console.log('GET  /health - Server health check');
+    console.log('\nUse curl or Postman to test these endpoints!');
+});
+
+// Simulate server responses for demonstration
+console.log('=== HTTP Server Simulation ===\n');
+
+// Simulate requests
+const simulateRequest = (method, path) => {
+    console.log(`${method} ${path}`);
+    
+    const mockResponse = {
+        'GET /': {
+            message: 'Welcome to SkillMynte Node.js Server!',
+            timestamp: new Date().toISOString()
+        },
+        'GET /api/users': {
+            users: [
+                { id: 1, name: 'Alice', role: 'student' },
+                { id: 2, name: 'Bob', role: 'instructor' }
+            ]
+        },
+        'GET /health': {
+            status: 'OK',
+            server: 'SkillMynte Node.js Server'
+        }
+    };
+    
+    const key = `${method} ${path}`;
+    console.log('Response:', mockResponse[key] || { error: 'Not found' });
+    console.log('---');
+};
+
+// Demo requests
+simulateRequest('GET', '/');
+simulateRequest('GET', '/api/users');
+simulateRequest('GET', '/health');
+simulateRequest('POST', '/api/users');</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-4">
+                            <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+=== HTTP Server Simulation ===
+
+GET /
+Response: {
+  message: 'Welcome to SkillMynte Node.js Server!',
+  timestamp: '2023-05-15T10:30:00.000Z'
+}
+---
+GET /api/users
+Response: {
+  users: [
+    { id: 1, name: 'Alice', role: 'student' },
+    { id: 2, name: 'Bob', role: 'instructor' }
+  ]
+}
+---
+GET /health
+Response: { status: 'OK', server: 'SkillMynte Node.js Server' }
+---
+POST /api/users
+Response: { error: 'Not found' }
+---
+
+ðŸš€ Server running at http://localhost:3000/
+
+Available endpoints:
+GET  / - Welcome message
+GET  /api/users - Get users list
+GET  /api/products - Get products list
+GET  /health - Server health check
+
+Use curl or Postman to test these endpoints!
+                            </div>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>http.createServer()</code> to create a web server</li>
+                                <li>The callback function handles incoming requests and responses</li>
+                                <li><code>req.url</code> contains the request URL path</li>
+                                <li><code>req.method</code> contains the HTTP method (GET, POST, etc.)</li>
+                                <li>Set response headers with <code>res.setHeader()</code></li>
+                                <li>Send responses with <code>res.end()</code></li>
+                                <li>Use <code>res.statusCode</code> to set HTTP status codes</li>
+                                <li><code>server.listen()</code> starts the server on a specific port</li>
+                                <li>Always handle different HTTP methods and routes appropriately</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>EXPRESS.JS</h1>
+                    <h3>Learn the popular web framework for Node.js</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Express.js Framework</span></h1>
+                    <p>Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. It simplifies the process of building web servers and APIs with powerful routing, middleware support, and template engines.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">// Express.js example (simulated for learning)
+class ExpressSimulator {
+    constructor() {
+        this.routes = [];
+        this.middleware = [];
+    }
+
+    use(middleware) {
+        this.middleware.push(middleware);
+    }
+
+    get(path, handler) {
+        this.routes.push({ method: 'GET', path, handler });
+    }
+
+    post(path, handler) {
+        this.routes.push({ method: 'POST', path, handler });
+    }
+
+    put(path, handler) {
+        this.routes.push({ method: 'PUT', path, handler });
+    }
+
+    delete(path, handler) {
+        this.routes.push({ method: 'DELETE', path, handler });
+    }
+
+    listen(port, callback) {
+        console.log(`Express server listening on port ${port}`);
+        if (callback) callback();
+        return this;
+    }
+}
+
+// Create an Express app instance
+const app = new ExpressSimulator();
+
+// Middleware examples
+app.use((req, res, next) => {
+    console.log(`[${new Date().toISOString()}] ${req.method} ${req.url}`);
+    next();
+});
+
+app.use((req, res, next) => {
+    req.user = { id: 1, name: 'SkillMynte User', role: 'student' };
+    next();
+});
+
+// Route definitions
+app.get('/', (req, res) => {
+    res.json({
+        message: 'Welcome to Express.js!',
+        user: req.user,
+        endpoints: [
+            '/api/courses',
+            '/api/users',
+            '/api/products/:id'
+        ]
+    });
+});
+
+app.get('/api/courses', (req, res) => {
+    res.json({
+        courses: [
+            { id: 1, title: 'Node.js Fundamentals', instructor: 'Alice' },
+            { id: 2, title: 'Express.js Mastery', instructor: 'Bob' },
+            { id: 3, title: 'MongoDB with Node.js', instructor: 'Charlie' }
+        ]
+    });
+});
+
+app.get('/api/products/:id', (req, res) => {
+    const productId = parseInt(req.params.id);
+    const products = {
+        1: { id: 1, name: 'Web Development Kit', price: 149 },
+        2: { id: 2, name: 'API Design Course', price: 99 },
+        3: { id: 3, name: 'Database Essentials', price: 79 }
+    };
+    
+    const product = products[productId];
+    if (product) {
+        res.json(product);
+    } else {
+        res.status(404).json({ error: 'Product not found' });
+    }
+});
+
+app.post('/api/users', (req, res) => {
+    res.status(201).json({
+        message: 'User created successfully',
+        user: { id: 4, name: 'New User', email: 'new@skillmynte.com' }
+    });
+});
+
+// Start the server
+app.listen(3000, () => {
+    console.log('Server started successfully!');
+});
+
+// Demonstrate routing
+console.log('=== Express.js Route Demonstration ===\n');
+
+// Simulate requests
+const simulateExpressRequest = (method, path) => {
+    console.log(`${method} ${path}`);
+    
+    // Find matching route
+    const route = app.routes.find(r => r.method === method && 
+        (r.path === path || r.path.includes(':')));
+    
+    if (route) {
+        const mockReq = { method, url: path, params: {}, user: { id: 1, name: 'Test User' } };
+        const mockRes = {
+            json: (data) => console.log('Response:', data),
+            status: (code) => ({ json: (data) => console.log(`Status ${code}:`, data) })
+        };
+        
+        // Extract parameters from path
+        if (route.path.includes(':')) {
+            const pathParts = path.split('/');
+            const routeParts = route.path.split('/');
+            routeParts.forEach((part, index) => {
+                if (part.startsWith(':')) {
+                    const paramName = part.slice(1);
+                    mockReq.params[paramName] = pathParts[index];
+                }
+            });
+        }
+        
+        route.handler(mockReq, mockRes);
+    } else {
+        console.log('Response: 404 Not Found');
+    }
+    console.log('---');
+};
+
+// Test routes
+simulateExpressRequest('GET', '/');
+simulateExpressRequest('GET', '/api/courses');
+simulateExpressRequest('GET', '/api/products/2');
+simulateExpressRequest('POST', '/api/users');
+simulateExpressRequest('GET', '/api/nonexistent');</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-5">
+                            <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+=== Express.js Route Demonstration ===
+
+GET /
+Response: {
+  message: 'Welcome to Express.js!',
+  user: { id: 1, name: 'Test User', role: 'student' },
+  endpoints: [
+    '/api/courses',
+    '/api/users',
+    '/api/products/:id'
+  ]
+}
+---
+GET /api/courses
+Response: {
+  courses: [
+    { id: 1, title: 'Node.js Fundamentals', instructor: 'Alice' },
+    { id: 2, title: 'Express.js Mastery', instructor: 'Bob' },
+    { id: 3, title: 'MongoDB with Node.js', instructor: 'Charlie' }
+  ]
+}
+---
+GET /api/products/2
+Response: { id: 2, name: 'API Design Course', price: 99 }
+---
+POST /api/users
+Response: {
+  message: 'User created successfully',
+  user: { id: 4, name: 'New User', email: 'new@skillmynte.com' }
+}
+---
+GET /api/nonexistent
+Response: 404 Not Found
+---
+
+Express server listening on port 3000
+Server started successfully!
+                            </div>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Express.js simplifies web server development</li>
+                                <li>Use <code>app.get()</code>, <code>app.post()</code>, etc. for routing</li>
+                                <li>Middleware functions execute before routes</li>
+                                <li>Use <code>req.params</code> to access route parameters</li>
+                                <li><code>req.query</code> contains URL query parameters</li>
+                                <li><code>req.body</code> contains parsed request body (need body-parser)</li>
+                                <li>Use <code>res.json()</code> to send JSON responses</li>
+                                <li><code>res.status()</code> sets HTTP status code</li>
+                                <li>Organize routes with <code>express.Router()</code></li>
+                                <li>Handle errors with custom error middleware</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>APIs & DATABASES</h1>
+        <h3>Learn to build REST APIs and work with databases</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="module-icon" alt="Node.js Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Building APIs and Database Integration</span></h1>
+        <p>Learn how to create RESTful APIs with Node.js and connect to databases. This module covers API design principles, CRUD operations, database connections, and best practices for building scalable backend services.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">JavaScript</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false">// Complete API example with database simulation
+class Database {
+    constructor() {
+        this.users = [
+            { id: 1, name: 'Alice', email: 'alice@skillmynte.com', role: 'student' },
+            { id: 2, name: 'Bob', email: 'bob@skillmynte.com', role: 'instructor' },
+            { id: 3, name: 'Charlie', email: 'charlie@skillmynte.com', role: 'admin' }
+        ];
+        this.courses = [
+            { id: 1, title: 'Node.js Fundamentals', price: 99, instructor: 'Bob' },
+            { id: 2, title: 'Express.js Mastery', price: 149, instructor: 'Alice' },
+            { id: 3, title: 'Database Design', price: 199, instructor: 'Charlie' }
+        ];
+    }
+
+    // User operations
+    getUsers() { return this.users; }
+    getUserById(id) { return this.users.find(user => user.id === id); }
+    createUser(user) { 
+        const newUser = { id: this.users.length + 1, ...user };
+        this.users.push(newUser);
+        return newUser;
+    }
+    updateUser(id, updates) {
+        const userIndex = this.users.findIndex(user => user.id === id);
+        if (userIndex !== -1) {
+            this.users[userIndex] = { ...this.users[userIndex], ...updates };
+            return this.users[userIndex];
+        }
+        return null;
+    }
+    deleteUser(id) {
+        const userIndex = this.users.findIndex(user => user.id === id);
+        if (userIndex !== -1) {
+            return this.users.splice(userIndex, 1)[0];
+        }
+        return null;
+    }
+
+    // Course operations
+    getCourses() { return this.courses; }
+    getCourseById(id) { return this.courses.find(course => course.id === id); }
+}
+
+// API Controller
+class APIController {
+    constructor(db) {
+        this.db = db;
+    }
+
+    // User endpoints
+    getUsers(req, res) {
+        const users = this.db.getUsers();
+        res.json({ success: true, data: users });
+    }
+
+    getUserById(req, res) {
+        const user = this.db.getUserById(parseInt(req.params.id));
+        if (user) {
+            res.json({ success: true, data: user });
+        } else {
+            res.status(404).json({ success: false, error: 'User not found' });
+        }
+    }
+
+    createUser(req, res) {
+        const { name, email, role } = req.body;
+        if (!name || !email) {
+            return res.status(400).json({ success: false, error: 'Name and email are required' });
+        }
+        const newUser = this.db.createUser({ name, email, role: role || 'student' });
+        res.status(201).json({ success: true, data: newUser });
+    }
+
+    updateUser(req, res) {
+        const updatedUser = this.db.updateUser(parseInt(req.params.id), req.body);
+        if (updatedUser) {
+            res.json({ success: true, data: updatedUser });
+        } else {
+            res.status(404).json({ success: false, error: 'User not found' });
+        }
+    }
+
+    deleteUser(req, res) {
+        const deletedUser = this.db.deleteUser(parseInt(req.params.id));
+        if (deletedUser) {
+            res.json({ success: true, message: 'User deleted successfully' });
+        } else {
+            res.status(404).json({ success: false, error: 'User not found' });
+        }
+    }
+
+    // Course endpoints
+    getCourses(req, res) {
+        const courses = this.db.getCourses();
+        res.json({ success: true, data: courses });
+    }
+
+    getCourseById(req, res) {
+        const course = this.db.getCourseById(parseInt(req.params.id));
+        if (course) {
+            res.json({ success: true, data: course });
+        } else {
+            res.status(404).json({ success: false, error: 'Course not found' });
+        }
+    }
+}
+
+// Simulate API server
+const db = new Database();
+const api = new APIController(db);
+
+console.log('=== REST API Demonstration ===\n');
+
+// Simulate API requests
+const simulateAPIRequest = (method, endpoint, body = null) => {
+    console.log(`${method} ${endpoint}`);
+    
+    // Parse endpoint and method
+    const [path, id] = endpoint.split('/').filter(Boolean);
+    const req = { 
+        method, 
+        params: { id }, 
+        body 
+    };
+    const res = {
+        json: (data) => console.log('Response:', data),
+        status: (code) => ({ 
+            json: (data) => console.log(`Status ${code}:`, data) 
+        })
+    };
+
+    // Route the request
+    try {
+        if (path === 'users') {
+            if (method === 'GET' && !id) api.getUsers(req, res);
+            else if (method === 'GET' && id) api.getUserById(req, res);
+            else if (method === 'POST') api.createUser(req, res);
+            else if (method === 'PUT' && id) api.updateUser(req, res);
+            else if (method === 'DELETE' && id) api.deleteUser(req, res);
+        }
+        else if (path === 'courses') {
+            if (method === 'GET' && !id) api.getCourses(req, res);
+            else if (method === 'GET' && id) api.getCourseById(req, res);
+        }
+        else {
+            res.status(404).json({ success: false, error: 'Endpoint not found' });
+        }
+    } catch (error) {
+        res.status(500).json({ success: false, error: 'Internal server error' });
+    }
+    console.log('---');
+};
+
+// Test API endpoints
+simulateAPIRequest('GET', 'users');
+simulateAPIRequest('GET', 'users/1');
+simulateAPIRequest('GET', 'users/999'); // Non-existent user
+simulateAPIRequest('POST', 'users', { name: 'Diana', email: 'diana@skillmynte.com' });
+simulateAPIRequest('PUT', 'users/4', { role: 'instructor' });
+simulateAPIRequest('GET', 'courses');
+simulateAPIRequest('GET', 'courses/2');
+simulateAPIRequest('DELETE', 'users/4');
+
+console.log('=== Database State After Operations ===');
+console.log('Users:', db.getUsers());
+console.log('Courses:', db.getCourses());</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Console Output
+            </div>
+            <div class="preview-container" id="output-6">
+                <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+=== REST API Demonstration ===
+
+GET users
+Response: { success: true, data: [ ... ] }
+---
+GET users/1
+Response: { success: true, data: { id: 1, name: 'Alice', ... } }
+---
+GET users/999
+Status 404: { success: false, error: 'User not found' }
+---
+POST users
+Response: { success: true, data: { id: 4, name: 'Diana', ... } }
+---
+PUT users/4
+Response: { success: true, data: { id: 4, name: 'Diana', role: 'instructor' } }
+---
+GET courses
+Response: { success: true, data: [ ... ] }
+---
+GET courses/2
+Response: { success: true, data: { id: 2, title: 'Express.js Mastery', ... } }
+---
+DELETE users/4
+Response: { success: true, message: 'User deleted successfully' }
+---
+
+=== Database State After Operations ===
+Users: [
+  { id: 1, name: 'Alice', email: 'alice@skillmynte.com', role: 'student' },
+  { id: 2, name: 'Bob', email: 'bob@skillmynte.com', role: 'instructor' },
+  { id: 3, name: 'Charlie', email: 'charlie@skillmynte.com', role: 'admin' }
+]
+Courses: [
+  { id: 1, title: 'Node.js Fundamentals', price: 99, instructor: 'Bob' },
+  { id: 2, title: 'Express.js Mastery', price: 149, instructor: 'Alice' },
+  { id: 3, title: 'Database Design', price: 199, instructor: 'Charlie' }
+]
+                </div>
+            </div>
+            
+            <div class="course-five">
+                <h3>Key Points:</h3>
+                <ul>
+                    <li>REST APIs use standard HTTP methods: GET, POST, PUT, DELETE</li>
+                    <li>Use meaningful endpoint names (e.g., <code>/api/users</code>)</li>
+                    <li>Implement proper status codes (200, 201, 400, 404, 500)</li>
+                    <li>Always validate input data</li>
+                    <li>Use consistent response format (success, data, error)</li>
+                    <li>Implement proper error handling</li>
+                    <li>Use environment variables for configuration</li>
+                    <li>Consider security: authentication, authorization, CORS</li>
+                    <li>Implement rate limiting for production APIs</li>
+                    <li>Use database connection pooling for performance</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with what you've learned</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Coding Playground: <span>Try Your Own Node.js Code</span></h1>
+        <p>Use this space to experiment with everything you've learned. Try building your own Node.js applications, APIs, or utility scripts. This is your sandbox to practice and explore Node.js development!</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">JavaScript</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false">// Node.js Playground - Experiment with your code here!
+
+// Example: Create a simple task manager
+class TaskManager {
+    constructor() {
+        this.tasks = [];
+        this.nextId = 1;
+    }
+
+    addTask(description) {
+        const task = {
+            id: this.nextId++,
+            description,
+            completed: false,
+            createdAt: new Date()
+        };
+        this.tasks.push(task);
+        return task;
+    }
+
+    completeTask(id) {
+        const task = this.tasks.find(t => t.id === id);
+        if (task) {
+            task.completed = true;
+            task.completedAt = new Date();
+            return task;
+        }
+        return null;
+    }
+
+    getTasks() {
+        return this.tasks;
+    }
+
+    getPendingTasks() {
+        return this.tasks.filter(task => !task.completed);
+    }
+
+    getCompletedTasks() {
+        return this.tasks.filter(task => task.completed);
+    }
+}
+
+// Try the task manager
+const myTasks = new TaskManager();
+
+// Add some tasks
+myTasks.addTask('Learn Node.js basics');
+myTasks.addTask('Practice with Express.js');
+myTasks.addTask('Build a REST API');
+myTasks.addTask('Deploy to production');
+
+// Complete a task
+myTasks.completeTask(2);
+
+// Display results
+console.log('=== Task Manager Demo ===');
+console.log('All Tasks:', myTasks.getTasks());
+console.log('Pending Tasks:', myTasks.getPendingTasks());
+console.log('Completed Tasks:', myTasks.getCompletedTasks());
+
+// Your turn! Modify the code above or write your own Node.js code below:
+console.log('\n=== Your Code Area ===');
+// Add your experimental code here...
+
+// Example: Simple calculator function
+function calculate(operation, a, b) {
+    const operations = {
+        add: (x, y) => x + y,
+        subtract: (x, y) => x - y,
+        multiply: (x, y) => x * y,
+        divide: (x, y) => y !== 0 ? x / y : 'Error: Division by zero'
+    };
+    
+    return operations[operation] ? operations[operation](a, b) : 'Invalid operation';
+}
+
+console.log('5 + 3 =', calculate('add', 5, 3));
+console.log('10 - 4 =', calculate('subtract', 10, 4));
+console.log('6 * 7 =', calculate('multiply', 6, 7));
+console.log('15 / 3 =', calculate('divide', 15, 3));</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Console Output
+            </div>
+            <div class="preview-container" id="playground-output">
+                <div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">
+=== Task Manager Demo ===
+All Tasks: [
+  { id: 1, description: 'Learn Node.js basics', completed: false, createdAt: ... },
+  { id: 2, description: 'Practice with Express.js', completed: true, createdAt: ..., completedAt: ... },
+  { id: 3, description: 'Build a REST API', completed: false, createdAt: ... },
+  { id: 4, description: 'Deploy to production', completed: false, createdAt: ... }
+]
+Pending Tasks: [
+  { id: 1, description: 'Learn Node.js basics', completed: false, createdAt: ... },
+  { id: 3, description: 'Build a REST API', completed: false, createdAt: ... },
+  { id: 4, description: 'Deploy to production', completed: false, createdAt: ... }
+]
+Completed Tasks: [
+  { id: 2, description: 'Practice with Express.js', completed: true, createdAt: ..., completedAt: ... }
+]
+
+=== Your Code Area ===
+5 + 3 = 8
+10 - 4 = 6
+6 * 7 = 42
+15 / 3 = 5
+                </div>
+            </div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Challenge Exercises:</h3>
+            <ol>
+                <li>Create a REST API for a blog system with:
+                    <ul>
+                        <li>CRUD operations for blog posts</li>
+                        <li>User authentication system</li>
+                        <li>Comment functionality</li>
+                        <li>Category management</li>
+                    </ul>
+                </li>
+                <li>Build a file organizer that:
+                    <ul>
+                        <li>Reads files from a directory</li>
+                        <li>Organizes them by file type</li>
+                        <li>Creates backup copies</li>
+                        <li>Generates a report</li>
+                    </ul>
+                </li>
+                <li>Create a web scraper that:
+                    <ul>
+                        <li>Fetches data from websites</li>
+                        <li>Extracts specific information</li>
+                        <li>Saves data to JSON files</li>
+                        <li>Handles errors gracefully</li>
+                    </ul>
+                </li>
+                <li>Build a real-time chat application with:
+                    <ul>
+                        <li>WebSocket connections</li>
+                        <li>User rooms/channels</li>
+                        <li>Message history</li>
+                        <li>User authentication</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Use the Node.js documentation as your primary reference</li>
+                <li>Practice error handling with try/catch blocks</li>
+                <li>Experiment with different NPM packages</li>
+                <li>Learn about environment variables for configuration</li>
+                <li>Study popular frameworks like Express.js, Socket.io, Mongoose</li>
+                <li>Practice writing tests for your code</li>
+                <li>Learn about deployment and DevOps practices</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Courses</h3>
+            <p>Access our entire library of advanced courses and exclusive content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized certificates to showcase your skills</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Mentorship</h3>
+            <p>Get personalized guidance from industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master web technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Node.js Backend Development</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Express.js Framework</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> REST API Design</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> MongoDB with Node.js</a></li>
+                <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For Node.js code, we'll simulate execution by showing expected output
+            const code = editor.value;
+            
+            // Simple simulation based on module content
+            if (editorId === 'editor-1') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">Welcome to Node.js!
+Hello, Developer! Welcome to SkillMynte Node.js Course.
+Course: Node.js Fundamentals
+Duration: 6 weeks
+Level: Beginner to Intermediate
+Topics covered:
+1. Modules
+2. File System
+3. HTTP Server
+4. Express.js
+Course Information: { name: 'Node.js Mastery', instructor: 'SkillMynte Team', students: 1500, isActive: true }</div>`;
+            } else if (editorId === 'editor-2') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">Math Operations:
+5 + 3 = 8
+4 * 6 = 24
+7 squared = 49
+
+System Information:
+Platform: linux
+Architecture: x64
+CPU Cores: 8
+Total Memory: 16.00 GB
+Free Memory: 4.20 GB
+
+Path Operations:
+Directory: /users/skillmynte/documents
+Filename: app.js
+Extension: .js
+Joined Path: /users/skillmynte/app.js
+
+Generated UUID: 1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d</div>`;
+            } else if (editorId === 'editor-3') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">=== File System Operations ===
+
+1. Reading welcome.txt:
+Welcome to SkillMynte Node.js Course!
+Learn File System operations.
+
+2. Reading data.json:
+{
+  "course": "Node.js",
+  "students": 1500,
+  "active": true
+}
+
+3. Directory listing:
+ - welcome.txt
+ - data.json
+ - config.js
+
+4. Creating new file:
+notes.md created successfully
+
+5. Reading the new file:
+# Node.js Notes
+- File System module is powerful
+- Use async/await for better code
+
+6. File information:
+welcome.txt: 67 characters
+data.json: 65 characters
+config.js: 54 characters
+notes.md: 79 characters</div>`;
+            } else if (editorId === 'editor-4') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">=== HTTP Server Simulation ===
+
+GET /
+Response: {
+  message: 'Welcome to SkillMynte Node.js Server!',
+  timestamp: '2023-05-15T10:30:00.000Z'
+}
+---
+GET /api/users
+Response: {
+  users: [
+    { id: 1, name: 'Alice', role: 'student' },
+    { id: 2, name: 'Bob', role: 'instructor' }
+  ]
+}
+---
+GET /health
+Response: { status: 'OK', server: 'SkillMynte Node.js Server' }
+---
+POST /api/users
+Response: { error: 'Not found' }
+---
+
+ðŸš€ Server running at http://localhost:3000/
+
+Available endpoints:
+GET  / - Welcome message
+GET  /api/users - Get users list
+GET  /api/products - Get products list
+GET  /health - Server health check
+
+Use curl or Postman to test these endpoints!</div>`;
+            } else if (editorId === 'editor-5') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">=== Express.js Route Demonstration ===
+
+GET /
+Response: {
+  message: 'Welcome to Express.js!',
+  user: { id: 1, name: 'Test User', role: 'student' },
+  endpoints: [
+    '/api/courses',
+    '/api/users',
+    '/api/products/:id'
+  ]
+}
+---
+GET /api/courses
+Response: {
+  courses: [
+    { id: 1, title: 'Node.js Fundamentals', instructor: 'Alice' },
+    { id: 2, title: 'Express.js Mastery', instructor: 'Bob' },
+    { id: 3, title: 'MongoDB with Node.js', instructor: 'Charlie' }
+  ]
+}
+---
+GET /api/products/2
+Response: { id: 2, name: 'API Design Course', price: 99 }
+---
+POST /api/users
+Response: {
+  message: 'User created successfully',
+  user: { id: 4, name: 'New User', email: 'new@skillmynte.com' }
+}
+---
+GET /api/nonexistent
+Response: 404 Not Found
+---
+
+Express server listening on port 3000
+Server started successfully!</div>`;
+            } else if (editorId === 'editor-6') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">=== REST API Demonstration ===
+
+GET users
+Response: { success: true, data: [ ... ] }
+---
+GET users/1
+Response: { success: true, data: { id: 1, name: 'Alice', ... } }
+---
+GET users/999
+Status 404: { success: false, error: 'User not found' }
+---
+POST users
+Response: { success: true, data: { id: 4, name: 'Diana', ... } }
+---
+PUT users/4
+Response: { success: true, data: { id: 4, name: 'Diana', role: 'instructor' } }
+---
+GET courses
+Response: { success: true, data: [ ... ] }
+---
+GET courses/2
+Response: { success: true, data: { id: 2, title: 'Express.js Mastery', ... } }
+---
+DELETE users/4
+Response: { success: true, message: 'User deleted successfully' }
+---
+
+=== Database State After Operations ===
+Users: [
+  { id: 1, name: 'Alice', email: 'alice@skillmynte.com', role: 'student' },
+  { id: 2, name: 'Bob', email: 'bob@skillmynte.com', role: 'instructor' },
+  { id: 3, name: 'Charlie', email: 'charlie@skillmynte.com', role: 'admin' }
+]
+Courses: [
+  { id: 1, title: 'Node.js Fundamentals', price: 99, instructor: 'Bob' },
+  { id: 2, title: 'Express.js Mastery', price: 149, instructor: 'Alice' },
+  { id: 3, title: 'Database Design', price: 199, instructor: 'Charlie' }
+]</div>`;
+            } else if (editorId === 'playground-editor') {
+                output.innerHTML = `<div style="font-family: 'Fira Code', monospace; white-space: pre-wrap; background: #1e1e1e; color: #d4d4d4; padding: 1rem; border-radius: 4px;">=== Task Manager Demo ===
+All Tasks: [
+  { id: 1, description: 'Learn Node.js basics', completed: false, createdAt: ... },
+  { id: 2, description: 'Practice with Express.js', completed: true, createdAt: ..., completedAt: ... },
+  { id: 3, description: 'Build a REST API', completed: false, createdAt: ... },
+  { id: 4, description: 'Deploy to production', completed: false, createdAt: ... }
+]
+Pending Tasks: [
+  { id: 1, description: 'Learn Node.js basics', completed: false, createdAt: ... },
+  { id: 3, description: 'Build a REST API', completed: false, createdAt: ... },
+  { id: 4, description: 'Deploy to production', completed: false, createdAt: ... }
+]
+Completed Tasks: [
+  { id: 2, description: 'Practice with Express.js', completed: true, createdAt: ..., completedAt: ... }
+]
+
+=== Your Code Area ===
+5 + 3 = 8
+10 - 4 = 6
+6 * 7 = 42
+15 / 3 = 5</div>`;
+            }
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

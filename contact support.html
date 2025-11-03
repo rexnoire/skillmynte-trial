@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillmynte - Contact Support</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="contact support.css"> 
+</head>
+<body>
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="form-container">
+                <h2 class="contact-heading">Need Help? Contact Skillmynte Support</h2>
+                <p class="contact-description">We're always here to help! Whether you have technical issues, billing questions, or need learning guidance, the Skillmynte Support Team is ready to assist you anytime.</p>
+                
+                <form action="https://formsubmit.co/Skillmynteofficial@gmail.com" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://skillmynte.com/thank-you.html">
+                    <button type="submit" class="send-btn">Send Message</button>
+                    <div class="success-message" id="successMessage">
+                        Thank you! Your message has been sent successfully.
+                    </div>
+                </form>
+            </div>
+            
+            <div class="info-container">
+                <div>
+                    <h3 class="info-heading">Get in Touch</h3>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>Skillmynteofficial@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>WhatsApp Group</h3>
+                                <a href="https://chat.whatsapp.com/YOUR_ACTUAL_GROUP_LINK" class="whatsapp-link" target="_blank">Join Skillmynte Support Group</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Media Section -->
+                    <div class="social-media">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024" class="social-icon facebook" target="_blank">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09" class="social-icon twitter" target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S" class="social-icon youtube" target="_blank">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA==" class="social-icon instagram" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>                  
+                </div>
+                
+                <div>  
+                    <div class="support-image">
+                        <svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="75" r="60" fill="rgba(255,255,255,0.1)"/>
+                            <circle cx="100" cy="75" r="45" fill="rgba(255,255,255,0.2)"/>
+                            <path d="M85 65C85 58.3726 90.3726 53 97 53H103C109.627 53 115 58.3726 115 65V85C115 91.6274 109.627 97 103 97H97C90.3726 97 85 91.6274 85 85V65Z" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="97" cy="70" r="3" fill="white"/>
+                            <circle cx="103" cy="70" r="3" fill="white"/>
+                            <path d="M95 80C95 78.3431 96.3431 77 98 77H102C103.657 77 105 78.3431 105 80C105 81.6569 103.657 83 102 83H98C96.3431 83 95 81.6569 95 80Z" fill="white"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Form submission handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            // In a real implementation, this would be handled by FormSubmit
+            // Here we're just showing the success message for demo purposes
+            e.preventDefault();
+            
+            // Show success message
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Reset form after 3 seconds and redirect (in real implementation)
+            setTimeout(function() {
+                document.querySelector('.contact-form').reset();
+                document.getElementById('successMessage').style.display = 'none';
+                
+                // In production, the form would redirect to the thank you page
+                // window.location.href = 'https://skillmynte.com/thank-you.html';
+            }, 3000);
+        });
+        
+        // Live chat button functionality
+        document.querySelector('.live-chat-btn').addEventListener('click', function() {
+            alert('Live chat feature would open here in the actual implementation.');
+        });
+    </script>
+</body>
+</html>

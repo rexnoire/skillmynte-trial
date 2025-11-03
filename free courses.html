@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Courses | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free courses.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+        <p>Loading SkillMynte Courses...</p>
+    </div>
+
+    <!-- Enhanced Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-badge">SM</span>
+            SKILLMYNTE
+        </a>
+        
+        <div class="nav-links" id="navLinks">
+            <a href="#">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#premium-subscription">Premium</a>
+            <a href="#contact">Contact</a>
+        </div>
+        
+        <div class="nav-actions">
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search courses...">
+                <button class="search-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <a href="skillmynte-ai.html" class="ai-button">
+                    <i class="fas fa-robot"></i> SkillMynte AI
+                </a>
+                
+                <a href="support page.html" class="support-btn">
+                    <i class="fas fa-heart"></i> Support
+                </a>
+            </div>
+        </div>
+        
+        <!-- Mobile Search Button -->
+        <button class="mobile-search-btn" id="mobileSearchBtn">
+            <i class="fas fa-search"></i>
+        </button>
+        
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <!-- Mobile Actions Menu (shown when mobile menu is open) -->
+    <div class="mobile-actions" id="mobileActions">
+        <a href="skillmynte-ai.html" class="ai-button">
+            <i class="fas fa-robot"></i> SkillMynte AI
+        </a>
+        <a href="support page.html" class="support-btn">
+            <i class="fas fa-heart"></i> Support
+        </a>
+    </div>
+
+    <!-- Mobile Search Overlay -->
+    <div class="mobile-search-overlay" id="mobileSearchOverlay">
+        <div class="mobile-search-container">
+            <input type="text" class="mobile-search-input" id="mobileSearchInput" placeholder="Search courses...">
+            <button class="mobile-search-close" id="mobileSearchClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Premium Learning Experience</span>
+                <h1 class="hero-title">Master In-Demand Tech Skills</h1>
+                <p class="hero-description">Browse our expertly crafted courses and start your learning journey today. Donate to support our mission of making quality education accessible to all.</p>
+                <div class="hero-cta">
+                    <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                    <a href="#premium-subscription" class="btn btn-outline">Premium Access</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <div class="container" id="courses">
+        <div class="courses-header">
+            <h2 class="section-title">Our Free Course Catalog</h2>
+            <p class="section-subtitle">Start learning with our free courses or unlock premium content with a subscription</p>
+        </div>
+
+        <!-- Search Results Info -->
+        <div class="search-results-info" id="searchResultsInfo"></div>
+
+        <div class="courses-container" id="coursesContainer">
+            <!-- HTML -->
+            <div class="course-card" data-name="Web Foundations HTML5" data-category="HTML5 Web Development">
+                <div class="course-icon-container">
+                    <i class="fab fa-html5 course-icon html-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Web Foundations</div>
+                    <div class="course-category">HTML5</div>
+                    <a href="free HTML Course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- CSS -->
+            <div class="course-card" data-name="Style Master CSS3" data-category="CSS3 Web Development">
+                <div class="course-icon-container">
+                    <i class="fab fa-css3-alt course-icon css-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Style Master</div>
+                    <div class="course-category">CSS3</div>
+                    <a href="free CSS Course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- JavaScript -->
+            <div class="course-card" data-name="JS Wizardry JavaScript" data-category="JavaScript Web Development">
+                <div class="course-icon-container">
+                    <i class="fab fa-js-square course-icon js-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">JS Wizardry</div>
+                    <div class="course-category">JavaScript</div>
+                    <a href="free JS Course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- PHP -->
+            <div class="course-card" data-name="Backend Pro PHP" data-category="PHP Backend Development">
+                <div class="course-icon-container">
+                    <i class="fab fa-php course-icon php-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Backend Pro</div>
+                    <div class="course-category">PHP</div>
+                    <a href="free php course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- C++ -->
+            <div class="course-card" data-name="System Craft C++" data-category="C++ Programming">
+                <div class="course-icon-container">
+                    <i class="fas fa-microchip course-icon cpp-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">System Craft</div>
+                    <div class="course-category">C++</div>
+                    <a href="free c++ course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Python -->
+            <div class="course-card" data-name="Python Pioneer Python" data-category="Python Programming">
+                <div class="course-icon-container">
+                    <i class="fab fa-python course-icon python-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Python Pioneer</div>
+                    <div class="course-category">Python</div>
+                    <a href="free python course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Java -->
+            <div class="course-card" data-name="Java Architect Java" data-category="Java Programming">
+                <div class="course-icon-container">
+                    <i class="fab fa-java course-icon java-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Java Architect</div>
+                    <div class="course-category">Java</div>
+                    <a href="free JAVA course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- TypeScript -->
+            <div class="course-card" data-name="TS Expert TypeScript" data-category="TypeScript Web Development">
+                <div class="course-icon-container">
+                    <i class="fas fa-code course-icon ts-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">TS Expert</div>
+                    <div class="course-category">TypeScript</div>
+                    <a href="free TS course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Csharp -->
+            <div class="course-card" data-name=".NET Master Csharp" data-category="Csharp Programming">
+                <div class="course-icon-container">
+                    <i class="fas fa-window-maximize course-icon csharp-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">.NET Master</div>
+                    <div class="course-category">Csharp</div>
+                    <a href="free Csharp course .html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Forex -->
+            <div class="course-card" data-name="Market Analyst Forex" data-category="Forex Trading">
+                <div class="course-icon-container">
+                    <i class="fas fa-chart-line course-icon forex-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Market Analyst</div>
+                    <div class="course-category">Forex</div>
+                    <a href="free forex  course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ruby -->
+            <div class="course-card" data-name="Ruby Developer Ruby" data-category="Ruby Programming">
+                <div class="course-icon-container">
+                    <i class="fas fa-gem course-icon ruby-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Ruby Developer</div>
+                    <div class="course-category">Ruby</div>
+                    <a href="free ruby course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Kotlin -->
+            <div class="course-card" data-name="Mobile Master Kotlin" data-category="Kotlin Mobile Development">
+                <div class="course-icon-container">
+                    <i class="fas fa-mobile-alt course-icon kotlin-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Mobile Master</div>
+                    <div class="course-category">Kotlin</div>
+                    <a href="free kotlin course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bootstrap -->
+            <div class="course-card" data-name="UI Framework Bootstrap" data-category="Bootstrap CSS Framework">
+                <div class="course-icon-container">
+                    <i class="fab fa-bootstrap course-icon bootstrap-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">UI Framework</div>
+                    <div class="course-category">Bootstrap</div>
+                    <a href="free bootstrap course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- C -->
+            <div class="course-card" data-name="System Programming C Language" data-category="C Programming">
+                <div class="course-icon-container">
+                    <i class="fas fa-copyright course-icon c-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">System Programming</div>
+                    <div class="course-category">C Language</div>
+                    <a href="free C course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Node.js -->
+            <div class="course-card" data-name="Server Side JS Node.js" data-category="Node.js Backend Development">
+                <div class="course-icon-container">
+                    <i class="fab fa-node-js course-icon node-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Server Side JS</div>
+                    <div class="course-category">Node.js</div>
+                    <a href="free node.js.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Django -->
+            <div class="course-card" data-name="Python Backend Django" data-category="Django Python Framework">
+                <div class="course-icon-container">
+                    <i class="fas fa-server course-icon django-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Python Backend</div>
+                    <div class="course-category">Django</div>
+                    <a href="free django course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Data Science -->
+            <div class="course-card" data-name="Data Analysis Data Science" data-category="Data Science Analytics">
+                <div class="course-icon-container">
+                    <i class="fas fa-chart-bar course-icon datascience-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Data Analysis</div>
+                    <div class="course-category">Data Science</div>
+                    <a href="free data scince course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="course-card" data-name="Math for Data Statistics" data-category="Statistics Mathematics">
+                <div class="course-icon-container">
+                    <i class="fas fa-calculator course-icon stats-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Math for Data</div>
+                    <div class="course-category">Statistics</div>
+                    <a href="statistics-course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Excel -->
+            <div class="course-card" data-name="Spreadsheet Pro Excel" data-category="Excel Spreadsheets">
+                <div class="course-icon-container">
+                    <i class="fas fa-file-excel course-icon excel-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Spreadsheet Pro</div>
+                    <div class="course-category">Excel</div>
+                    <a href="free excel course.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Intro to Programming -->
+            <div class="course-card" data-name="Coding Basics Beginner" data-category="Programming Beginner">
+                <div class="course-icon-container">
+                    <i class="fas fa-laptop-code course-icon intro-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">Coding Basics</div>
+                    <div class="course-category">Beginner</div>
+                    <a href="free coding basic.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- AI promting programming -->
+            <div class="course-card" data-name="AI Prompting AI" data-category="AI Programming">
+                <div class="course-icon-container">
+                    <i class="fas fa-robot course-icon ai-icon"></i>
+                </div>
+                <div class="course-content">
+                    <div class="course-name">AI Prompting</div>
+                    <div class="course-category">AI</div>
+                    <a href="Free AI prompting.html" class="course-link">
+                        Start Learning <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Premium Subscription CTA -->
+        <div class="premium-subscription" id="premium-subscription">
+            <h2>Unlock Premium SkillMynte AI Content</h2>
+            <p>Upgrade to SkillMynte Pro for exclusive AI courses, advanced prompting techniques, and personalized learning paths</p>
+            
+            <div class="premium-features">
+                <div class="premium-feature">
+                    <i class="fas fa-gem"></i>
+                    <h3>Advanced AI Courses</h3>
+                    <p>Access our entire library of advanced AI and prompt engineering content</p>
+                </div>
+                <div class="premium-feature">
+                    <i class="fas fa-trophy"></i>
+                    <h3>AI Certification</h3>
+                    <p>Earn industry-recognized certificates in AI prompting and engineering</p>
+                </div>
+                <div class="premium-feature">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Expert Mentorship</h3>
+                    <p>Get personalized guidance from AI industry experts</p>
+                </div>
+            </div>
+            
+            <div class="pricing-options">
+                <div class="pricing-option">
+                    <h3>Monthly</h3>
+                    <div class="price">₦2,500<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                        <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                        <li><i class="fas fa-check"></i> AI Community Access</li>
+                        <li><i class="fas fa-check"></i> AI Certificates</li>
+                        <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                    </ul>
+                    <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                </div>
+                
+                <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                    <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                    <div class="price">₦25,000<span>/year</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                        <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                        <li><i class="fas fa-check"></i> AI Community Access</li>
+                        <li><i class="fas fa-check"></i> AI Certificates</li>
+                        <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                    </ul>
+                    <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                </div>
+                
+                <div class="pricing-option">
+                    <h3>Lifetime</h3>
+                    <div class="price">₦800,000<span>/once</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                        <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                        <li><i class="fas fa-check"></i> AI Community Access</li>
+                        <li><i class="fas fa-check"></i> AI Certificates</li>
+                        <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                    </ul>
+                    <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                </div>
+            </div>
+            
+            <button class="premium-cta-btn">
+                <i class="fas fa-rocket"></i> Upgrade to SkillMynte AI Pro
+            </button>
+        </div>
+    </div>
+
+    <!-- Enhanced Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-badge">SM</span> SKILLMYNTE
+                </a>
+                <p>Empowering the next generation of tech professionals with industry-relevant skills and knowledge through high-quality, accessible education.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                    <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#premium-subscription">Subscription</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Popular Courses</h3>
+                <ul>
+                    <li><a href="premium courses.html">Web Development</a></li>
+                    <li><a href="premium courses.html">Data Science</a></li>
+                    <li><a href="premium courses.html">Mobile App Development</a></li>
+                    <li><a href="premium courses.html">UI/UX Design</a></li>
+                    <li><a href="premium courses.html">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Support</h3>
+                <ul>
+                    <a href="contact support.html" class="contact-button">Contact Support</a>
+                    <li><a href="FAQ page.html">FAQ</a></li>
+                    <li><a href="help center.html">Help Center</a></li>
+                    <li><a href="Terms of Service.html">Terms of Service</a></li>
+                    <li><a href="Privacy policy .html">Privacy Policy</a></li>
+                    <li><a href="Cookies skillmynte.html">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest course updates, tech insights, and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email" class="newsletter-input">
+                    <button type="submit" class="newsletter-button"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SkillMint. All Rights Reserved. Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> by SkillMint Team</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').classList.add('fade-out');
+            }, 1000);
+        });
+
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+        const mobileActions = document.getElementById('mobileActions');
+        
+        function toggleMobileMenu() {
+            const isActive = navLinks.classList.contains('active');
+            
+            navLinks.classList.toggle('active');
+            mobileMenuOverlay.classList.toggle('active');
+            mobileActions.classList.toggle('active');
+            
+            // Update menu button icon
+            mobileMenuBtn.innerHTML = isActive ? 
+                '<i class="fas fa-bars"></i>' : '<i class="fas fa-times"></i>';
+            
+            // Prevent body scroll when menu is open
+            document.body.style.overflow = isActive ? 'auto' : 'hidden';
+        }
+        
+        function closeMobileMenu() {
+            navLinks.classList.remove('active');
+            mobileMenuOverlay.classList.remove('active');
+            mobileActions.classList.remove('active');
+            mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            document.body.style.overflow = 'auto';
+        }
+        
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        
+        // Close mobile menu when clicking on overlay
+        mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+        
+        // Close mobile menu when window is resized to desktop size
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                closeMobileMenu();
+            }
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Show back to top button when scrolled down
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+
+        // Back to top functionality
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const searchIcon = document.getElementById('searchIcon');
+        const mobileSearchInput = document.getElementById('mobileSearchInput');
+        const coursesContainer = document.getElementById('coursesContainer');
+        const courseCards = document.querySelectorAll('.course-card');
+        const searchResultsInfo = document.getElementById('searchResultsInfo');
+        const mobileSearchOverlay = document.getElementById('mobileSearchOverlay');
+        const mobileSearchClose = document.getElementById('mobileSearchClose');
+        const mobileSearchBtn = document.getElementById('mobileSearchBtn');
+        
+        // Function to filter courses
+        function filterCourses(searchTerm) {
+            let resultsCount = 0;
+            searchTerm = searchTerm.toLowerCase().trim();
+            
+            courseCards.forEach(card => {
+                const courseName = card.getAttribute('data-name').toLowerCase();
+                const courseCategory = card.getAttribute('data-category').toLowerCase();
+                
+                if (courseName.includes(searchTerm) || courseCategory.includes(searchTerm)) {
+                    card.style.display = 'flex';
+                    resultsCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            
+            // Update search results info
+            if (searchTerm.length > 0) {
+                searchResultsInfo.textContent = resultsCount === 0 
+                    ? `No courses found for "${searchTerm}"` 
+                    : `Found ${resultsCount} course${resultsCount !== 1 ? 's' : ''} for "${searchTerm}"`;
+            } else {
+                searchResultsInfo.textContent = '';
+            }
+        }
+        
+        // Desktop search
+        searchInput.addEventListener('input', (e) => {
+            filterCourses(e.target.value);
+        });
+        
+        // Search icon click functionality
+        searchIcon.addEventListener('click', () => {
+            filterCourses(searchInput.value);
+        });
+        
+        // Mobile search
+        mobileSearchInput.addEventListener('input', (e) => {
+            filterCourses(e.target.value);
+        });
+        
+        // Mobile search overlay
+        mobileSearchBtn.addEventListener('click', () => {
+            mobileSearchOverlay.classList.add('active');
+            mobileSearchInput.focus();
+        });
+        
+        mobileSearchClose.addEventListener('click', () => {
+            mobileSearchOverlay.classList.remove('active');
+            mobileSearchInput.value = '';
+            filterCourses('');
+        });
+        
+        // Close mobile search when clicking outside
+        mobileSearchOverlay.addEventListener('click', (e) => {
+            if (e.target === mobileSearchOverlay) {
+                mobileSearchOverlay.classList.remove('active');
+                mobileSearchInput.value = '';
+                filterCourses('');
+            }
+        });
+        
+        // Close mobile search with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobileSearchOverlay.classList.contains('active')) {
+                mobileSearchOverlay.classList.remove('active');
+                mobileSearchInput.value = '';
+                filterCourses('');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    closeMobileMenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

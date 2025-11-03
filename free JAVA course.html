@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free JAVA course.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> Java Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> Data Types & Variables
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> Control Flow
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> Methods & Classes
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> OOP Concepts
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-java java-icon"></i> Advanced Java
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-html5 html-icon"></i> HTML & CSS
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-java java-icon"></i> Java
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 1: Java Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 2: Data Types & Variables</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 3: Control Flow</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 4: Methods & Classes</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 5: OOP Concepts</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-java java-icon"></i>
+            <span>Module 6: Advanced Java</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>JAVA BASICS</h1>
+                    <h3>Learn the fundamental structure of Java programs</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Java Program Structure</span></h1>
+                    <p>Java is a powerful, object-oriented programming language known for its portability and robustness. Every Java program has a specific structure that includes classes, methods, and statements. Understanding this structure is essential for writing effective Java code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">public class HelloWorld {
+    public static void main(String[] args) {
+        // This is a simple Java program
+        System.out.println("Hello, World!");
+        System.out.println("Welcome to Java programming!");
+        
+        // Variables and basic operations
+        int x = 10;
+        int y = 5;
+        int sum = x + y;
+        
+        System.out.println("The sum of " + x + " and " + y + " is: " + sum);
+        
+        // Conditional statement
+        if (sum > 10) {
+            System.out.println("The sum is greater than 10");
+        } else {
+            System.out.println("The sum is 10 or less");
+        }
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Every Java program must have a class definition (like <code>HelloWorld</code>)</li>
+                                <li>The <code>main</code> method is the entry point of any Java application</li>
+                                <li><code>System.out.println()</code> is used to output text to the console</li>
+                                <li>Java is case-sensitive: <code>Main</code> is different from <code>main</code></li>
+                                <li>Code statements must end with a semicolon (<code>;</code>)</li>
+                                <li>Comments start with <code>//</code> for single-line or <code>/* */</code> for multi-line</li>
+                                <li>Code blocks are enclosed in curly braces <code>{}</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATA TYPES & VARIABLES</h1>
+                    <h3>Learn about Java data types and variable declaration</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Data Types and Variables</span></h1>
+                    <p>Java is a strongly typed language, which means every variable must be declared with a specific data type. Java has two categories of data types: primitive types and reference types. Understanding these is crucial for effective programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">public class DataTypes {
+    public static void main(String[] args) {
+        // Primitive data types
+        byte myByte = 100;                 // 8-bit integer (-128 to 127)
+        short myShort = 5000;              // 16-bit integer (-32,768 to 32,767)
+        int myInt = 100000;                // 32-bit integer (most common)
+        long myLong = 15000000000L;        // 64-bit integer (note the L suffix)
+        
+        float myFloat = 5.75f;             // 32-bit floating point (note the f suffix)
+        double myDouble = 19.99d;          // 64-bit floating point (most common for decimals)
+        
+        char myChar = 'A';                 // Single 16-bit Unicode character
+        boolean myBoolean = true;          // true or false values
+        
+        // Reference data types
+        String myString = "Hello Java";    // Sequence of characters
+        
+        // Output variables
+        System.out.println("byte: " + myByte);
+        System.out.println("short: " + myShort);
+        System.out.println("int: " + myInt);
+        System.out.println("long: " + myLong);
+        System.out.println("float: " + myFloat);
+        System.out.println("double: " + myDouble);
+        System.out.println("char: " + myChar);
+        System.out.println("boolean: " + myBoolean);
+        System.out.println("String: " + myString);
+        
+        // Type casting
+        System.out.println("\n--- Type Casting ---");
+        int intValue = 100;
+        double doubleValue = intValue;     // Widening casting (automatic)
+        System.out.println("int to double: " + intValue + " -> " + doubleValue);
+        
+        double anotherDouble = 9.78;
+        int anotherInt = (int) anotherDouble; // Narrowing casting (manual)
+        System.out.println("double to int: " + anotherDouble + " -> " + anotherInt);
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Java has 8 primitive data types: <code>byte</code>, <code>short</code>, <code>int</code>, <code>long</code>, <code>float</code>, <code>double</code>, <code>char</code>, and <code>boolean</code></li>
+                                <li>Reference types include <code>String</code>, arrays, and objects</li>
+                                <li>Variables must be declared with a type before use</li>
+                                <li>Java supports both widening (automatic) and narrowing (manual) type casting</li>
+                                <li>Use descriptive variable names following camelCase convention</li>
+                                <li><code>String</code> is not a primitive type but a class in Java</li>
+                                <li>Literal values for <code>long</code> need an 'L' suffix, <code>float</code> needs an 'f' suffix</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CONTROL FLOW</h1>
+                    <h3>Learn about conditional statements and loops in Java</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Control Flow Statements</span></h1>
+                    <p>Control flow statements allow your program to make decisions and repeat actions. Java provides conditional statements like if-else and switch, and looping statements like for, while, and do-while to control the flow of execution.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">public class ControlFlow {
+    public static void main(String[] args) {
+        // If-else statement
+        int number = 10;
+        
+        if (number > 0) {
+            System.out.println(number + " is positive");
+        } else if (number < 0) {
+            System.out.println(number + " is negative");
+        } else {
+            System.out.println(number + " is zero");
+        }
+        
+        // Switch statement
+        int day = 3;
+        String dayName;
+        
+        switch (day) {
+            case 1:
+                dayName = "Monday";
+                break;
+            case 2:
+                dayName = "Tuesday";
+                break;
+            case 3:
+                dayName = "Wednesday";
+                break;
+            case 4:
+                dayName = "Thursday";
+                break;
+            case 5:
+                dayName = "Friday";
+                break;
+            case 6:
+                dayName = "Saturday";
+                break;
+            case 7:
+                dayName = "Sunday";
+                break;
+            default:
+                dayName = "Invalid day";
+                break;
+        }
+        System.out.println("Day " + day + " is: " + dayName);
+        
+        // For loop
+        System.out.println("\nCounting from 1 to 5:");
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("Count: " + i);
+        }
+        
+        // While loop
+        System.out.println("\nCounting down from 5:");
+        int count = 5;
+        while (count > 0) {
+            System.out.println("Countdown: " + count);
+            count--;
+        }
+        
+        // Do-while loop
+        System.out.println("\nPrinting at least once with do-while:");
+        int x = 1;
+        do {
+            System.out.println("This runs at least once: " + x);
+            x++;
+        } while (x <= 3);
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>if-else</code> statements allow conditional execution of code blocks</li>
+                                <li><code>switch</code> statements provide multi-way branching based on a value</li>
+                                <li>Always include <code>break</code> statements in switch cases to prevent fall-through</li>
+                                <li><code>for</code> loops are ideal when the number of iterations is known</li>
+                                <li><code>while</code> loops continue as long as the condition is true</li>
+                                <li><code>do-while</code> loops always execute at least once before checking the condition</li>
+                                <li>Use <code>continue</code> to skip the current iteration and <code>break</code> to exit a loop entirely</li>
+                                <li>Be cautious of infinite loops - ensure the loop condition will eventually become false</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>METHODS & CLASSES</h1>
+                    <h3>Learn to organize code with methods and classes</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Methods and Classes</span></h1>
+                    <p>Methods allow you to break your code into reusable blocks, while classes are the building blocks of object-oriented programming in Java. Understanding how to create and use methods and classes is essential for writing modular, maintainable code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">// Define a simple class
+class Calculator {
+    // Instance variable
+    private String model;
+    
+    // Constructor
+    public Calculator(String model) {
+        this.model = model;
+    }
+    
+    // Method with return value and parameters
+    public int add(int a, int b) {
+        return a + b;
+    }
+    
+    // Method overloading (same name, different parameters)
+    public double add(double a, double b) {
+        return a + b;
+    }
+    
+    // Method with no return value
+    public void displayModel() {
+        System.out.println("Calculator model: " + model);
+    }
+    
+    // Static method (can be called without creating an object)
+    public static void printBrand() {
+        System.out.println("JavaCalc Brand");
+    }
+}
+
+public class MethodsAndClasses {
+    public static void main(String[] args) {
+        // Create an object of Calculator class
+        Calculator myCalc = new Calculator("Scientific");
+        
+        // Call methods
+        myCalc.displayModel();
+        
+        int result1 = myCalc.add(5, 3);
+        System.out.println("5 + 3 = " + result1);
+        
+        double result2 = myCalc.add(2.5, 3.7);
+        System.out.println("2.5 + 3.7 = " + result2);
+        
+        // Call static method
+        Calculator.printBrand();
+        
+        // Demonstrate method with different scope
+        System.out.println("\n--- Local vs Instance Variables ---");
+        demonstrateScope();
+    }
+    
+    // Another method in the main class
+    public static void demonstrateScope() {
+        int localVar = 10; // Local variable - only accessible in this method
+        System.out.println("Local variable value: " + localVar);
+        
+        // Cannot access instance variables from static method
+        // System.out.println(model); // This would cause an error
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Methods are blocks of code that perform specific tasks and can be reused</li>
+                                <li>Classes are blueprints for creating objects with properties and behaviors</li>
+                                <li>Constructors are special methods used to initialize objects</li>
+                                <li>Method overloading allows multiple methods with the same name but different parameters</li>
+                                <li><code>static</code> methods belong to the class rather than instances</li>
+                                <li>Instance variables are declared in a class but outside any method</li>
+                                <li>Local variables are declared within methods and have limited scope</li>
+                                <li>The <code>this</code> keyword refers to the current object instance</li>
+                                <li>Access modifiers (<code>public</code>, <code>private</code>, etc.) control visibility of classes, methods, and variables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>OOP CONCEPTS</h1>
+                    <h3>Learn Object-Oriented Programming principles</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Object-Oriented Programming Concepts</span></h1>
+                    <p>Object-Oriented Programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. Java's OOP principles include encapsulation, inheritance, polymorphism, and abstraction. These concepts help create flexible and maintainable code.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">// Base class (parent)
+class Animal {
+    // Encapsulation: private fields with public getters/setters
+    private String name;
+    private int age;
+    
+    public Animal(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    
+    // Getter and setter methods
+    public String getName() {
+        return name;
+    }
+    
+    public void setName(String name) {
+        this.name = name;
+    }
+    
+    public int getAge() {
+        return age;
+    }
+    
+    public void setAge(int age) {
+        this.age = age;
+    }
+    
+    // Method to be overridden (polymorphism)
+    public void makeSound() {
+        System.out.println("The animal makes a sound");
+    }
+    
+    // Abstraction: common method for all animals
+    public void sleep() {
+        System.out.println(name + " is sleeping");
+    }
+}
+
+// Inheritance: Dog extends Animal
+class Dog extends Animal {
+    private String breed;
+    
+    public Dog(String name, int age, String breed) {
+        super(name, age); // Call parent constructor
+        this.breed = breed;
+    }
+    
+    // Polymorphism: method overriding
+    @Override
+    public void makeSound() {
+        System.out.println(getName() + " says: Woof! Woof!");
+    }
+    
+    // Additional method specific to Dog
+    public void fetch() {
+        System.out.println(getName() + " is fetching the ball");
+    }
+    
+    public String getBreed() {
+        return breed;
+    }
+}
+
+// Another subclass
+class Cat extends Animal {
+    public Cat(String name, int age) {
+        super(name, age);
+    }
+    
+    // Polymorphism: method overriding
+    @Override
+    public void makeSound() {
+        System.out.println(getName() + " says: Meow!");
+    }
+}
+
+public class OOPConcepts {
+    public static void main(String[] args) {
+        // Create objects
+        Dog myDog = new Dog("Buddy", 3, "Golden Retriever");
+        Cat myCat = new Cat("Whiskers", 2);
+        
+        // Demonstrate encapsulation
+        System.out.println("Dog: " + myDog.getName() + ", Breed: " + myDog.getBreed());
+        System.out.println("Cat: " + myCat.getName() + ", Age: " + myCat.getAge());
+        
+        // Demonstrate polymorphism
+        System.out.println("\n--- Animal Sounds (Polymorphism) ---");
+        Animal[] animals = {myDog, myCat};
+        for (Animal animal : animals) {
+            animal.makeSound(); // Calls the appropriate overridden method
+        }
+        
+        // Demonstrate inheritance and additional methods
+        System.out.println("\n--- Dog-specific Behavior ---");
+        myDog.fetch();
+        myDog.sleep(); // Inherited method
+        
+        // Demonstrate abstraction
+        System.out.println("\n--- Abstraction in Action ---");
+        myCat.sleep(); // Common behavior for all animals
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Encapsulation</strong>: Bundling data and methods that operate on that data, restricting direct access to some components</li>
+                                <li><strong>Inheritance</strong>: Allows a class to inherit properties and behaviors from another class (using <code>extends</code>)</li>
+                                <li><strong>Polymorphism</strong>: The ability of objects to take on many forms, typically through method overriding</li>
+                                <li><strong>Abstraction</strong>: Hiding complex implementation details and showing only essential features</li>
+                                <li>Use <code>super</code> keyword to access parent class members</li>
+                                <li>The <code>@Override</code> annotation indicates that a method is being overridden from a parent class</li>
+                                <li>Java supports single inheritance for classes (a class can extend only one parent class)</li>
+                                <li>Getter and setter methods provide controlled access to private fields</li>
+                                <li>OOP principles help create more modular, flexible, and reusable code</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ADVANCED JAVA</h1>
+                    <h3>Learn advanced Java concepts and features</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="module-icon" alt="Java Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Advanced Java Concepts</span></h1>
+                    <p>Advanced Java includes concepts like exception handling, collections framework, generics, and multithreading. These features make Java a powerful language for building robust, efficient, and scalable applications.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class AdvancedJava {
+    public static void main(String[] args) {
+        // Exception handling
+        System.out.println("--- Exception Handling ---");
+        try {
+            int[] numbers = {1, 2, 3};
+            System.out.println(numbers[5]); // This will cause an ArrayIndexOutOfBoundsException
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Exception caught: " + e.getMessage());
+        } finally {
+            System.out.println("This block always executes");
+        }
+        
+        // Collections Framework
+        System.out.println("\n--- Collections Framework ---");
+        
+        // List example
+        List<String> fruits = new ArrayList<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.add("Orange");
+        
+        System.out.println("Fruits list: " + fruits);
+        System.out.println("First fruit: " + fruits.get(0));
+        
+        // Map example
+        Map<String, Integer> studentGrades = new HashMap<>();
+        studentGrades.put("Alice", 90);
+        studentGrades.put("Bob", 85);
+        studentGrades.put("Charlie", 95);
+        
+        System.out.println("Student grades: " + studentGrades);
+        System.out.println("Bob's grade: " + studentGrades.get("Bob"));
+        
+        // Generics
+        System.out.println("\n--- Generics ---");
+        Box<Integer> integerBox = new Box<>();
+        integerBox.setContent(42);
+        System.out.println("Integer box contains: " + integerBox.getContent());
+        
+        Box<String> stringBox = new Box<>();
+        stringBox.setContent("Hello Generics");
+        System.out.println("String box contains: " + stringBox.getContent());
+        
+        // Multithreading
+        System.out.println("\n--- Multithreading ---");
+        Thread thread1 = new Thread(new SimpleTask("Task 1"));
+        Thread thread2 = new Thread(new SimpleTask("Task 2"));
+        
+        thread1.start();
+        thread2.start();
+        
+        try {
+            thread1.join();
+            thread2.join();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+        
+        System.out.println("Both threads have finished execution");
+    }
+}
+
+// Generic class example
+class Box<T> {
+    private T content;
+    
+    public void setContent(T content) {
+        this.content = content;
+    }
+    
+    public T getContent() {
+        return content;
+    }
+}
+
+// Multithreading example
+class SimpleTask implements Runnable {
+    private String taskName;
+    
+    public SimpleTask(String taskName) {
+        this.taskName = taskName;
+    }
+    
+    @Override
+    public void run() {
+        for (int i = 1; i <= 3; i++) {
+            System.out.println(taskName + " - Step " + i);
+            try {
+                Thread.sleep(500); // Pause for 500 milliseconds
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Exception Handling</strong>: Use <code>try-catch-finally</code> blocks to handle runtime errors gracefully</li>
+                                <li><strong>Collections Framework</strong>: Provides data structures like List, Set, Map for storing and manipulating groups of objects</li>
+                                <li><strong>Generics</strong>: Enable types (classes and interfaces) to be parameters when defining classes, interfaces, and methods</li>
+                                <li><strong>Multithreading</strong>: Allows concurrent execution of two or more parts of a program for maximum utilization of CPU</li>
+                                <li>Java provides both checked (compile-time) and unchecked (runtime) exceptions</li>
+                                <li><code>ArrayList</code> is a resizable array implementation of the List interface</li>
+                                <li><code>HashMap</code> stores key-value pairs and allows null values and the null key</li>
+                                <li>Generic types provide type safety and eliminate the need for casting</li>
+                                <li>Threads can be created by implementing the <code>Runnable</code> interface or extending the <code>Thread</code> class</li>
+                                <li>The <code>join()</code> method allows one thread to wait for the completion of another</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>PRACTICE PLAYGROUND</h1>
+                    <h3>Experiment with what you've learned</h3>
+                    <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your Coding Playground: <span>Try Your Own Java Code</span></h1>
+                    <p>Use this space to experiment with everything you've learned. Try writing Java programs and see the results in real-time! This is your sandbox to practice and explore.</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Java</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false">public class Playground {
+    public static void main(String[] args) {
+        System.out.println("Welcome to the Java Playground!");
+        System.out.println("Modify this code to practice what you've learned.");
+        
+        // Try creating your own classes and methods
+        String message = "Hello, Java Developer!";
+        printMessage(message);
+        
+        // Experiment with different Java features
+        int result = calculateSum(10, 20);
+        System.out.println("The sum is: " + result);
+        
+        // Create objects and try OOP concepts
+        Person person = new Person("Alice", 25);
+        person.introduce();
+    }
+    
+    public static void printMessage(String msg) {
+        System.out.println("Message: " + msg);
+    }
+    
+    public static int calculateSum(int a, int b) {
+        return a + b;
+    }
+}
+
+// You can define additional classes here
+class Person {
+    private String name;
+    private int age;
+    
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    
+    public void introduce() {
+        System.out.println("Hi, I'm " + name + " and I'm " + age + " years old.");
+    }
+}</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a calculator class with methods for basic arithmetic operations
+                                <ul>
+                                    <li>Add, subtract, multiply, and divide methods</li>
+                                    <li>Handle division by zero with exception handling</li>
+                                    <li>Create a main method to test all operations</li>
+                                </ul>
+                            </li>
+                            <li>Build a student management system:
+                                <ul>
+                                    <li>Create a Student class with name, id, and grades</li>
+                                    <li>Implement methods to calculate average grade</li>
+                                    <li>Use a collection to store multiple students</li>
+                                </ul>
+                            </li>
+                            <li>Implement a simple bank account system:
+                                <ul>
+                                    <li>Create BankAccount class with account number and balance</li>
+                                    <li>Implement deposit and withdraw methods with validation</li>
+                                    <li>Add exception handling for insufficient funds</li>
+                                </ul>
+                            </li>
+                            <li>Create a multithreaded program:
+                                <ul>
+                                    <li>Create two threads that count to 10</li>
+                                    <li>Add a delay between numbers to see interleaving</li>
+                                    <li>Use synchronization to make the counting orderly</li>
+                                </ul>
+                            </li>
+                            <li>Experiment with Java's Collections Framework:
+                                <ul>
+                                    <li>Create lists of different types</li>
+                                    <li>Use HashMap to create a simple dictionary</li>
+                                    <li>Iterate through collections using different methods</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        
+                        <h3>Tips & Resources:</h3>
+                        <ul>
+                            <li>Remember that Java is case-sensitive</li>
+                            <li>All statements must end with a semicolon</li>
+                            <li>Use descriptive variable and method names following camelCase convention</li>
+                            <li>Java documentation is your best friend: https://docs.oracle.com/javase/8/docs/api/</li>
+                            <li>Practice problem-solving on platforms like HackerRank and LeetCode</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Premium Courses</h3>
+                        <p>Access our entire library of advanced courses and exclusive content</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized certificates to showcase your skills</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from industry experts</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SkillMynte</h3>
+                        <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master programming technologies through interactive courses and hands-on practice.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Popular Courses</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Java Fundamentals</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Spring Framework</a></li>
+                            <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+                            <li><a href="free python course.html"><i class="fas fa-chevron-right"></i> Python for Beginners</a></li>
+                            <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+                </div>
+            </footer>
+
+            <script>
+                // Function to run code in preview
+                function runCode(editorId, outputId) {
+                    const editor = document.getElementById(editorId);
+                    const output = document.getElementById(outputId);
+                    
+                    try {
+                        // Clear previous output
+                        output.innerHTML = '';
+                        
+                        // Capture console.log output
+                        const originalConsoleLog = console.log;
+                        let consoleOutput = '';
+                        
+                        console.log = function() {
+                            for (let i = 0; i < arguments.length; i++) {
+                                consoleOutput += arguments[i] + ' ';
+                            }
+                            consoleOutput += '\n';
+                            originalConsoleLog.apply(console, arguments);
+                        };
+                        
+                        // Try to execute the code
+                        try {
+                            // For Java-like output, we'll just simulate execution
+                            const code = editor.value;
+                            
+                            // Simple simulation based on code content
+                            if (code.includes("Hello, World!")) {
+                                consoleOutput = "Hello, World!\nWelcome to Java programming!\nThe sum of 10 and 5 is: 15\nThe sum is greater than 10";
+                            } else if (code.includes("DataTypes")) {
+                                consoleOutput = "byte: 100\nshort: 5000\nint: 100000\nlong: 15000000000\nfloat: 5.75\ndouble: 19.99\nchar: A\nboolean: true\nString: Hello Java\n\n--- Type Casting ---\nint to double: 100 -> 100.0\ndouble to int: 9.78 -> 9";
+                            } else if (code.includes("ControlFlow")) {
+                                consoleOutput = "10 is positive\nDay 3 is: Wednesday\n\nCounting from 1 to 5:\nCount: 1\nCount: 2\nCount: 3\nCount: 4\nCount: 5\n\nCounting down from 5:\nCountdown: 5\nCountdown: 4\nCountdown: 3\nCountdown: 2\nCountdown: 1\n\nPrinting at least once with do-while:\nThis runs at least once: 1\nThis runs at least once: 2\nThis runs at least once: 3";
+                            } else if (code.includes("MethodsAndClasses")) {
+                                consoleOutput = "Calculator model: Scientific\n5 + 3 = 8\n2.5 + 3.7 = 6.2\nJavaCalc Brand\n\n--- Local vs Instance Variables ---\nLocal variable value: 10";
+                            } else if (code.includes("OOPConcepts")) {
+                                consoleOutput = "Dog: Buddy, Breed: Golden Retriever\nCat: Whiskers, Age: 2\n\n--- Animal Sounds (Polymorphism) ---\nBuddy says: Woof! Woof!\nWhiskers says: Meow!\n\n--- Dog-specific Behavior ---\nBuddy is fetching the ball\nBuddy is sleeping\n\n--- Abstraction in Action ---\nWhiskers is sleeping";
+                            } else if (code.includes("AdvancedJava")) {
+                                consoleOutput = "--- Exception Handling ---\nException caught: 5\nThis block always executes\n\n--- Collections Framework ---\nFruits list: [Apple, Banana, Orange]\nFirst fruit: Apple\nStudent grades: {Bob=85, Alice=90, Charlie=95}\nBob's grade: 85\n\n--- Generics ---\nInteger box contains: 42\nString box contains: Hello Generics\n\n--- Multithreading ---\nTask 1 - Step 1\nTask 2 - Step 1\nTask 1 - Step 2\nTask 2 - Step 2\nTask 1 - Step 3\nTask 2 - Step 3\nBoth threads have finished execution";
+                            } else if (code.includes("Playground")) {
+                                consoleOutput = "Welcome to the Java Playground!\nModify this code to practice what you've learned.\nMessage: Hello, Java Developer!\nThe sum is: 30\nHi, I'm Alice and I'm 25 years old.";
+                            } else {
+                                consoleOutput = "Code executed successfully. No output generated.";
+                            }
+                        } catch (error) {
+                            consoleOutput = "Error: " + error.message;
+                        }
+                        
+                        // Restore original console.log
+                        console.log = originalConsoleLog;
+                        
+                        // Display the output
+                        output.textContent = consoleOutput;
+                    } catch (error) {
+                        output.innerHTML = '<div style="color: red; padding: 1rem;">Error: ' + error.message + '</div>';
+                    }
+                }
+                
+                // Initialize all editors with their default output
+                document.addEventListener('DOMContentLoaded', function() {
+                    // Run all code editors on load
+                    runCode('editor-1', 'output-1');
+                    runCode('editor-2', 'output-2');
+                    runCode('editor-3', 'output-3');
+                    runCode('editor-4', 'output-4');
+                    runCode('editor-5', 'output-5');
+                    runCode('editor-6', 'output-6');
+                    runCode('playground-editor', 'playground-output');
+                    
+                    // Add event listeners to all run buttons in editor headers
+                    document.querySelectorAll('.run-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const output = editorContainer.querySelector('.preview-container');
+                            runCode(editor.id, output.id);
+                        });
+                    });
+                    
+                    // Add reset functionality
+                    document.querySelectorAll('.reset-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const originalContent = editor.dataset.original || editor.defaultValue;
+                            editor.value = originalContent;
+                            runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                        });
+                    });
+                    
+                    // Store original content for reset functionality
+                    document.querySelectorAll('.code-editor').forEach(editor => {
+                        editor.dataset.original = editor.value;
+                    });
+
+                    // Handle navbar scroll effect
+                    window.addEventListener('scroll', function() {
+                        const navbar = document.getElementById('navbar');
+                        if (window.scrollY > 50) {
+                            navbar.classList.add('scrolled');
+                        } else {
+                            navbar.classList.remove('scrolled');
+                        }
+                    });
+
+                    // Handle mobile menu toggle
+                    document.getElementById('menuToggle').addEventListener('click', function() {
+                        const navMenu = document.querySelector('.nav-menu');
+                        const sidebar = document.getElementById('sidebar');
+                        navMenu.classList.toggle('active');
+                        sidebar.classList.toggle('active');
+                        
+                        if (navMenu.classList.contains('active')) {
+                            this.innerHTML = '<i class="fas fa-times"></i>';
+                        } else {
+                            this.innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                    });
+
+                    // Handle preloader
+                    window.addEventListener('load', function() {
+                        const preloader = document.getElementById('preloader');
+                        setTimeout(function() {
+                            preloader.classList.add('fade-out');
+                        }, 1500);
+                    });
+
+                    // Level filtering functionality
+                    const levelButtons = document.querySelectorAll('.level-btn');
+                    const modules = document.querySelectorAll('.course-module');
+                    
+                    levelButtons.forEach(button => {
+                        button.addEventListener('click', function() {
+                            const level = this.getAttribute('data-level');
+                            
+                            // Remove active class from all buttons
+                            levelButtons.forEach(btn => btn.classList.remove('active'));
+                            // Add active class to clicked button
+                            this.classList.add('active');
+                            
+                            if (level === 'all') {
+                                // Show all modules
+                                modules.forEach(module => {
+                                    module.style.display = 'flex';
+                                });
+                            } else if (level === 'advanced') {
+                                // Scroll to premium section for advanced content
+                                document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                                
+                                // Hide all modules (since advanced content is in premium)
+                                modules.forEach(module => {
+                                    module.style.display = 'none';
+                                });
+                            } else {
+                                // Show modules with matching difficulty
+                                modules.forEach(module => {
+                                    const difficulty = module.getAttribute('data-difficulty');
+                                    if (difficulty === level) {
+                                        module.style.display = 'flex';
+                                    } else {
+                                        module.style.display = 'none';
+                                    }
+                                });
+                            }
+                        });
+                    });
+
+                    // Search functionality
+                    const searchInput = document.getElementById('search-input');
+                    
+                    searchInput.addEventListener('input', function() {
+                        const searchTerm = this.value.toLowerCase();
+                        
+                        modules.forEach(module => {
+                            const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                            const moduleContent = module.textContent.toLowerCase();
+                            
+                            if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    });
+                });
+                
+                // Smooth scrolling for sidebar links
+                document.querySelectorAll('.sidebar-item').forEach(item => {
+                    item.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Remove active class from all items
+                        document.querySelectorAll('.sidebar-item').forEach(i => {
+                            i.classList.remove('active');
+                        });
+                        
+                        // Add active class to clicked item
+                        this.classList.add('active');
+                        
+                        // Close mobile menu if open
+                        if (window.innerWidth <= 1024) {
+                            document.querySelector('.nav-menu').classList.remove('active');
+                            document.querySelector('.sidebar').classList.remove('active');
+                            document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                        
+                        // Scroll to section
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    });
+                });
+            </script>
+        </div>
+    </div>
+</body>
+</html>

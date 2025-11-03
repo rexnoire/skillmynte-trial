@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Courses | SkillMint</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="premium courses.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+        <p>Loading SkillMint Courses...</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <span style="
+    color: var(--primary-dark); 
+    font-weight: bold; 
+    font-size: 0.9em;              /* emoji-text size */
+    font-family: 'Arial Black', sans-serif; 
+    background: 
+        radial-gradient(circle at 30% 30%, var(--primary-light), transparent 30%),
+        radial-gradient(circle at 70% 70%, var(--secondary), transparent 40%),
+        linear-gradient(135deg, var(--primary-dark), var(--primary));
+    padding: 0.15em 0.35em;  
+    border-radius: 0.3em;  
+    display: inline-block;
+    box-shadow: 1px 1px 2px rgba(0,0,0,0.2), inset 0 0 2px rgba(255,255,255,0.2);
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255,255,255,0.4);   /* subtle border to make text pop */
+">
+    SM
+</span> SKILLMINT
+        </a>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#subscription">Subscription</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="explore-btn">
+                <i class="fas fa-crown"></i> Subscribe
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container" id="courses">
+            <div class="courses-header">
+                <h1>Master In-Demand Skills</h1>
+                <p>Browse our premium courses and start your learning journey today. Subscribe to unlock all content.</p>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <button class="filter-btn active">All Courses</button>
+                <button class="filter-btn">Web Development</button>
+                <button class="filter-btn">Programming</button>
+                <button class="filter-btn">Trading</button>
+                <button class="filter-btn">Beginner</button>
+                <button class="filter-btn">Advanced</button>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="courses-grid">
+                
+                <!-- HTML Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="HTML Course">
+                        <span class="course-badge">Web Dev</span>
+                        <span class="course-price">$49</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-html5 course-icon html-icon"></i>
+                        <span class="course-category">Web Development</span>
+                        <a href="#" class="course-title">Web Architect: HTML Mastery</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 20h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <span class="course-difficulty beginner">Beginner</span>
+                    </div>
+                </div>
+
+                <!-- JavaScript Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="JavaScript Course">
+                        <span class="course-badge">Popular</span>
+                        <span class="course-price">$79</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-js-square course-icon js-icon"></i>
+                        <span class="course-category">Web Development</span>
+                        <a href="#" class="course-title">JS Wizardry: From Basics to Advanced</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 35h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <span class="course-difficulty intermediate">Intermediate</span>
+                    </div>
+                </div> 
+
+                <!-- CSS Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="CSS Course">
+                        <span class="course-badge">Design</span>
+                        <span class="course-price">$59</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-css3-alt course-icon css-icon"></i>
+                        <span class="course-category">Web Development</span>
+                        <a href="#" class="course-title">CSS Artisan: Modern Styling Techniques</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 25h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <span class="course-difficulty beginner">Beginner</span>
+                    </div>
+                </div> 
+            
+                <!-- TS Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="TypeScript Course">
+                        <span class="course-badge">Modern</span>
+                        <span class="course-price">$69</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fas fa-code course-icon ts-icon"></i>
+                        <span class="course-category">Web Development</span>
+                        <a href="#" class="course-title">TypeScript Pro: Scalable JavaScript</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 30h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <span class="course-difficulty intermediate">Intermediate</span>
+                    </div>
+                </div> 
+
+                <!-- JAVA Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Java Course">
+                        <span class="course-badge">Enterprise</span>
+                        <span class="course-price">$89</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-java course-icon java-icon"></i>
+                        <span class="course-category">Programming</span>
+                        <a href="#" class="course-title">Java Jedi: Enterprise Development</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 40h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.6</span>
+                        </div>
+                        <span class="course-difficulty intermediate">Intermediate</span>
+                    </div>
+                </div> 
+
+                <!-- PYTHON Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Python Course">
+                        <span class="course-badge">AI/ML</span>
+                        <span class="course-price">$99</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-python course-icon python-icon"></i>
+                        <span class="course-category">Programming</span>
+                        <a href="#" class="course-title">Python Pioneer: From Basics to AI</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 35h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <span class="course-difficulty beginner">Beginner</span>
+                    </div>
+                </div> 
+
+                <!-- C++ Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="C++ Course">
+                        <span class="course-badge">System</span>
+                        <span class="course-price">$79</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fas fa-microchip course-icon cpp-icon"></i>
+                        <span class="course-category">Programming</span>
+                        <a href="#" class="course-title">C++ Craftsman: System Programming</a>
+                        <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 45h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <span class="course-difficulty advanced">Advanced</span>
+                    </div>
+                </div>
+
+                <!-- C# Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="C# Course">
+                        <span class="course-badge">.NET</span>
+                        <span class="course-price">$75</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fas fa-window-maximize course-icon csharp-icon"></i>
+                        <span class="course-category">Programming</span>
+                        <a href="#" class="course-title">C# Commander: .NET Mastery</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 30h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.7</span>
+                            </div>
+                        <span class="course-difficulty intermediate">Intermediate</span>
+                    </div>
+                </div> 
+
+                <!-- PHP Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="PHP Course">
+                        <span class="course-badge">Backend</span>
+                        <span class="course-price">$65</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fab fa-php course-icon php-icon"></i>
+                        <span class="course-category">Web Development</span>
+                        <a href="#" class="course-title">PHP Virtuoso: Server-Side Mastery</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 25h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.4</span>
+                        </div>
+                        <span class="course-difficulty intermediate">Intermediate</span>
+                    </div>
+                </div> 
+
+                <!-- FOREX Course -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Forex Course">
+                        <span class="course-badge">Finance</span>
+                        <span class="course-price">$109</span>
+                    </div>
+                    <div class="course-content">
+                        <i class="fas fa-chart-line course-icon forex-icon"></i>
+                        <span class="course-category">Trading</span>
+                        <a href="#" class="course-title">Forex Maverick: Trading Strategies</a>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 20h</span>
+                            <span class="course-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <span class="course-difficulty beginner">Beginner</span>
+                    </div>
+                </div> 
+            </div>    
+
+            <!-- Subscription CTA -->
+            <div class="subscription-cta" id="subscription">
+                <h2>Unlock All Courses</h2>
+                <p>Get unlimited access to our entire course library with a SkillMint subscription. Learn at your own pace, anytime, anywhere.</p>
+                <button class="cta-btn">Subscribe Now - $15/month</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="index.html" class="footer-logo">
+                    <i class="fas fa-graduation-cap"></i> SKILLMINT
+                </a>
+                <p>Empowering the next generation of tech professionals with industry-relevant skills and knowledge.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <h3>Popular Courses</h3>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Data Science</a></li>
+                    <li><a href="#">Mobile App Development</a></li>
+                    <li><a href="#">UI/UX Design</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest updates and course offerings.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email" class="newsletter-input">
+                    <button type="submit" class="newsletter-button"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SkillMint. All Rights Reserved. Designed with <i class="fas fa-heart" style="color: #ff0000;"></i> by SkillMint Team</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Coming Soon Overlay -->
+    <div class="coming-soon-overlay">
+        <div class="coming-soon-card">
+            <span class="coming-soon-icon">🚀</span>
+            <h2 class="coming-soon-title">Premium Courses Coming Soon</h2>
+            <p class="coming-soon-subtitle">Stay tuned, something amazing is on the way! We're working hard to bring you the best learning experience.</p>
+            <a href="contact support.html"><button class="notify-btn">
+                <i class="fas fa-bell"></i> Notify Me
+            </button></a>
+        </div>
+    </div>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').classList.add('fade-out');
+            }, 1000);
+        });
+
+        // Back to Top Button
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('visible');
+            } else {
+                backToTopButton.classList.remove('visible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Simple hover effect for course cards
+        const cards = document.querySelectorAll('.course-card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+                this.style.boxShadow = '0 15px 30px rgba(0, 0, 0, 0.15)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = '';
+                this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+            });
+        });
+
+        // Filter buttons interaction
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                // In a real implementation, you would filter the courses here
+                // For this example, we'll just simulate filtering with a console log
+                console.log(`Filtering by: ${button.textContent}`);
+            });
+        });
+
+        // Notify button interaction
+        const notifyBtn = document.querySelector('.notify-btn');
+        notifyBtn.addEventListener('click', () => {
+            alert("Thank you for your interest! We'll notify you when our premium courses are available.");
+        });
+    </script>
+</body>
+</html>

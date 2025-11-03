@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Net Master | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free Csharp course .css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-network-wired"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-network-wired network-icon"></i> Network Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-exchange-alt protocol-icon"></i> TCP/IP Protocols
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-shield-alt security-icon"></i> Network Security
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-route routing-icon"></i> Routing & Switching
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-wifi wireless-icon"></i> Wireless Networking
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-tools troubleshooting-icon"></i> Troubleshooting
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Lab
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-network-wired network-icon"></i> Networking
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-shield-alt security-icon"></i> Security
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-server"></i> Systems
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-cloud"></i> Cloud Computing
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code"></i> Programming
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-network-wired network-icon"></i>
+            <span>Module 1: Network Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-exchange-alt protocol-icon"></i>
+            <span>Module 2: TCP/IP Protocols</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-shield-alt security-icon"></i>
+            <span>Module 3: Network Security</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-route routing-icon"></i>
+            <span>Module 4: Routing & Switching</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-wifi wireless-icon"></i>
+            <span>Module 5: Wireless Networking</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-tools troubleshooting-icon"></i>
+            <span>Module 6: Troubleshooting</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Lab</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>NETWORK BASICS</h1>
+                    <h3>Learn the fundamental concepts of networking</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2843/2843247.png" class="module-icon" alt="Network Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Network Fundamentals</span></h1>
+                    <p>Networking is the practice of connecting computers and devices to share resources and communicate. Understanding network basics is essential for anyone working with technology, from home networks to enterprise infrastructure.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Network Config</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Simulate
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false"># Basic Network Configuration Example
+# This shows a simple network setup
+
+# Network Topology:
+# [Computer A] --- [Router] --- [Computer B]
+# IP Addresses:
+# Computer A: 192.168.1.10/24
+# Computer B: 192.168.1.20/24
+# Router: 192.168.1.1/24
+
+# Basic Connectivity Test
+ping 192.168.1.20  # From Computer A to Computer B
+
+# View Network Interface Configuration
+ip addr show
+# Expected output shows network interfaces and their IP addresses
+
+# Check Routing Table
+route -n
+# Shows how packets will be routed through the network
+
+# Test DNS Resolution
+nslookup google.com
+# Verifies DNS is working correctly</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Simulate Network
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Simulation Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>IP Address</code> - Unique identifier for devices on a network</li>
+                                <li><code>Subnet Mask</code> - Defines the network portion of an IP address</li>
+                                <li><code>Router</code> - Connects different networks together</li>
+                                <li><code>Switch</code> - Connects devices within the same network</li>
+                                <li><code>Protocol</code> - Rules for communication between devices</li>
+                                <li><code>DNS</code> - Translates domain names to IP addresses</li>
+                                <li><code>Gateway</code> - The exit point from a network</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>TCP/IP PROTOCOLS</h1>
+                    <h3>Learn the protocols that power the internet</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2306/2306127.png" class="module-icon" alt="Protocol Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>TCP/IP Protocol Suite</span></h1>
+                    <p>The TCP/IP protocol suite is the foundation of modern networking and the internet. It consists of multiple layers that work together to enable communication between devices across networks.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Protocol Analysis</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Analyze
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false"># TCP/IP Protocol Examples
+# Understanding different protocols in action
+
+# TCP Connection Example (Reliable, Connection-oriented)
+# Three-way handshake: SYN -> SYN-ACK -> ACK
+# Data transfer with sequencing and acknowledgments
+# Connection termination: FIN -> ACK
+
+# UDP Example (Unreliable, Connectionless)
+# Simple data transmission without guarantees
+# Used for DNS, VoIP, video streaming
+
+# Common TCP/IP Protocols:
+# HTTP (Port 80) - Web browsing
+# HTTPS (Port 443) - Secure web browsing
+# FTP (Port 21) - File transfer
+# SSH (Port 22) - Secure remote access
+# DNS (Port 53) - Domain name resolution
+# SMTP (Port 25) - Email sending
+
+# Protocol Analysis Commands:
+netstat -tuln  # Show listening ports
+tcpdump -i eth0 port 80  # Capture HTTP traffic
+telnet google.com 80  # Test TCP connection</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Analyze Protocols
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Analysis Results
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Protocols:</h3>
+                            <ul>
+                                <li><code>TCP</code> - Transmission Control Protocol (reliable, connection-oriented)</li>
+                                <li><code>UDP</code> - User Datagram Protocol (fast, connectionless)</li>
+                                <li><code>IP</code> - Internet Protocol (addressing and routing)</li>
+                                <li><code>HTTP/HTTPS</code> - Web communication (secure and non-secure)</li>
+                                <li><code>DNS</code> - Domain Name System (name to IP resolution)</li>
+                                <li><code>FTP/SFTP</code> - File Transfer Protocol (secure and non-secure)</li>
+                                <li><code>SSH</code> - Secure Shell (encrypted remote access)</li>
+                                <li><code>SMTP/POP3/IMAP</code> - Email protocols</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>NETWORK SECURITY</h1>
+                    <h3>Learn to protect networks from threats</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2342/2342001.png" class="module-icon" alt="Security Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Network Security Fundamentals</span></h1>
+                    <p>Network security involves implementing measures to protect the integrity, confidentiality, and availability of network resources. It's essential for preventing unauthorized access, misuse, or attacks on network infrastructure.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Security Config</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Secure
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false"># Network Security Configuration Examples
+# Basic firewall rules for network protection
+
+# Firewall Rules Example (iptables)
+# Allow established connections
+iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+
+# Allow loopback interface
+iptables -A INPUT -i lo -j ACCEPT
+
+# Allow SSH (port 22)
+iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+
+# Allow HTTP (port 80) and HTTPS (port 443)
+iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+iptables -A INPUT -p tcp --dport 443 -j ACCEPT
+
+# Drop all other incoming traffic
+iptables -A INPUT -j DROP
+
+# Network Scanning for Security Assessment
+nmap -sS 192.168.1.0/24  # TCP SYN scan
+nmap -sU 192.168.1.1     # UDP port scan
+
+# VPN Configuration Example
+# Creating a secure tunnel for remote access
+openvpn --config client.ovpn</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Apply Security
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Security Status
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Security Concepts:</h3>
+                            <ul>
+                                <li><code>Firewalls</code> - Control incoming and outgoing network traffic</li>
+                                <li><code>VPN</code> - Virtual Private Network for secure remote access</li>
+                                <li><code>Encryption</code> - Protecting data in transit</li>
+                                <li><code>Authentication</code> - Verifying user identities</li>
+                                <li><code>Access Control</code> - Restricting resource access</li>
+                                <li><code>Intrusion Detection</code> - Monitoring for suspicious activity</li>
+                                <li><code>Vulnerability Assessment</code> - Identifying security weaknesses</li>
+                                <li><code>Penetration Testing</code> - Simulating attacks to test defenses</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ROUTING & SWITCHING</h1>
+                    <h3>Learn how data moves through networks</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/3067/3067895.png" class="module-icon" alt="Routing Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Routing and Switching Concepts</span></h1>
+                    <p>Routing and switching are fundamental networking concepts that determine how data packets move from source to destination across networks. Routers connect different networks, while switches connect devices within the same network.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Router Config</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Configure
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false"># Basic Router Configuration Example
+# Configuring a Cisco-like router
+
+# Enter configuration mode
+configure terminal
+
+# Configure hostname
+hostname Office-Router
+
+# Configure interfaces
+interface gigabitethernet0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+
+interface gigabitethernet0/1
+ ip address 10.0.0.1 255.255.255.0
+ no shutdown
+
+# Configure routing protocol (OSPF)
+router ospf 1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.255 area 0
+
+# Configure DHCP pool for clients
+ip dhcp pool LAN-CLIENTS
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.1
+ dns-server 8.8.8.8
+
+# Save configuration
+write memory
+
+# Switch Configuration Example
+# Creating VLANs for network segmentation
+vlan 10
+ name SALES
+vlan 20
+ name ENGINEERING
+
+# Assign ports to VLANs
+interface fastethernet0/1
+ switchport mode access
+ switchport access vlan 10</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Configure Network
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Configuration Status
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Routing Tables</code> - Determine the best path for packets</li>
+                                <li><code>Switching Tables</code> - MAC address to port mappings</li>
+                                <li><code>VLANs</code> - Virtual LANs for network segmentation</li>
+                                <li><code>Routing Protocols</code> - OSPF, EIGRP, BGP for path determination</li>
+                                <li><code>STP</code> - Spanning Tree Protocol prevents switching loops</li>
+                                <li><code>ACLs</code> - Access Control Lists for traffic filtering</li>
+                                <li><code>NAT</code> - Network Address Translation for internet connectivity</li>
+                                <li><code>QoS</code> - Quality of Service for traffic prioritization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>WIRELESS NETWORKING</h1>
+                    <h3>Learn about Wi-Fi and wireless technologies</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2933/2933245.png" class="module-icon" alt="Wireless Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Wireless Networking Technologies</span></h1>
+                    <p>Wireless networking allows devices to connect without physical cables, using radio waves to transmit data. Understanding wireless technologies is essential for modern network design and implementation.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Wireless Config</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Configure
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false"># Wireless Access Point Configuration
+# Setting up a secure Wi-Fi network
+
+# Basic WAP Configuration
+interface dot11radio0
+ no shutdown
+ ssid Office-WiFi
+ authentication open
+ encryption mode ciphers aes-ccm
+
+# Channel and Power Settings
+channel 6
+power local 20
+
+# Security Configuration
+# WPA2 Enterprise with RADIUS
+authentication network-eap eap-radius
+dot1x credentials OFFICE-CREDENTIALS
+dot1x authentication OFFICE-AUTH
+
+# Guest Network Configuration
+interface dot11radio0.10
+ encapsulation dot1Q 10
+ ssid Guest-WiFi
+ authentication open
+ encryption mode ciphers aes-ccm
+ guest-mode
+
+# Wireless Site Survey Commands
+# Scan for available networks
+iwlist wlan0 scan
+
+# Check signal strength
+iwconfig wlan0
+
+# Monitor mode for analysis
+airmon-ng start wlan0
+airodump-ng wlan0mon</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Configure Wireless
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Wireless Status
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Wireless Concepts:</h3>
+                            <ul>
+                                <li><code>Wi-Fi Standards</code> - 802.11a/b/g/n/ac/ax (Wi-Fi 6)</li>
+                                <li><code>Frequency Bands</code> - 2.4GHz and 5GHz spectrum</li>
+                                <li><code>Channels</code> - Non-overlapping frequencies for multiple networks</li>
+                                <li><code>Security Protocols</code> - WEP, WPA, WPA2, WPA3</li>
+                                <li><code>SSID</code> - Service Set Identifier (network name)</li>
+                                <li><code>Access Points</code> - Devices that provide wireless connectivity</li>
+                                <li><code>Mesh Networking</code> - Multiple APs working together</li>
+                                <li><code>Wireless Site Survey</code> - Planning optimal AP placement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>TROUBLESHOOTING</h1>
+        <h3>Learn systematic network problem-solving</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/1995/1995578.png" class="module-icon" alt="Troubleshooting Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Network Troubleshooting Methodology</span></h1>
+        <p>Network troubleshooting is a systematic process used to identify and resolve network problems. Effective troubleshooting requires understanding network components, protocols, and using appropriate diagnostic tools.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Troubleshooting</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Diagnose
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false"># Network Troubleshooting Scenario
+# User reports: "Cannot access website example.com"
+
+# Step 1: Verify local connectivity
+ping 127.0.0.1  # Loopback test - checks TCP/IP stack
+ping 192.168.1.1  # Default gateway test
+
+# Step 2: Check DNS resolution
+nslookup example.com
+# If this fails, try alternative DNS server
+nslookup example.com 8.8.8.8
+
+# Step 3: Test network path
+traceroute example.com
+# Shows each hop to destination
+
+# Step 4: Check specific service availability
+telnet example.com 80  # Test HTTP service
+telnet example.com 443  # Test HTTPS service
+
+# Step 5: Analyze network configuration
+ipconfig /all  # Windows
+ifconfig  # Linux/macOS
+
+# Step 6: Check firewall rules
+iptables -L  # View current firewall rules
+
+# Step 7: Monitor network traffic
+tcpdump -i eth0 host example.com  # Capture traffic to/from website
+
+# Common Troubleshooting Commands:
+# ping - Tests connectivity
+# traceroute/tracert - Shows network path
+# netstat - Displays network connections
+# nslookup/dig - DNS diagnostics
+# ipconfig/ifconfig - Network interface info
+# arp - Address Resolution Protocol table</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Diagnose Issue
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Troubleshooting Results
+            </div>
+            <div class="preview-container" id="output-6"></div>
+            
+            <div class="course-five">
+                <h3>Troubleshooting Methodology:</h3>
+                <ul>
+                    <li><code>Identify the Problem</code> - Gather information and reproduce the issue</li>
+                    <li><code>Establish a Theory</code> - Consider probable causes based on symptoms</li>
+                    <li><code>Test the Theory</code> - Use diagnostic tools to verify the cause</li>
+                    <li><code>Establish a Plan of Action</code> - Develop solution options</li>
+                    <li><code>Implement the Solution</code> - Apply the chosen fix</li>
+                    <li><code>Verify Full System Functionality</code> - Ensure problem is resolved</li>
+                    <li><code>Document the Solution</code> - Record findings and actions taken</li>
+                    <li><code>OSI Model Approach</code> - Troubleshoot from physical layer up to application</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE LAB</h1>
+        <h3>Experiment with network configurations</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Networking Lab: <span>Try Your Own Configurations</span></h1>
+        <p>Use this space to experiment with everything you've learned. Try different network configurations and see the simulated results. This is your sandbox to practice and explore networking concepts.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Network Lab</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Simulate
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false"># Network Lab - Practice Your Skills
+# Design and test your own network configurations
+
+# Example: Small Office Network Design
+# Network: 192.168.10.0/24
+# Router: 192.168.10.1
+# DNS: 8.8.8.8, 8.8.4.4
+
+# Configure router interfaces
+interface gigabitethernet0/0
+ description WAN Connection
+ ip address 203.0.113.10 255.255.255.0
+
+interface gigabitethernet0/1
+ description LAN Connection
+ ip address 192.168.10.1 255.255.255.0
+
+# Set up DHCP for clients
+ip dhcp pool OFFICE-CLIENTS
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1
+ dns-server 8.8.8.8 8.8.4.4
+ domain-name skillmynte.local
+
+# Configure NAT for internet access
+ip nat inside source list 1 interface gigabitethernet0/0 overload
+access-list 1 permit 192.168.10.0 0.0.0.255
+
+# Basic firewall rules
+ip access-list extended FIREWALL-IN
+ permit tcp any any established
+ permit udp any any eq domain
+ permit tcp any any eq www
+ permit tcp any any eq 443
+ deny ip any any
+
+# Apply to interface
+interface gigabitethernet0/0
+ ip access-group FIREWALL-IN in
+
+# Test connectivity
+ping 8.8.8.8
+traceroute google.com</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Simulate Network
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Lab Results
+            </div>
+            <div class="preview-container" id="playground-output"></div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Lab Challenges:</h3>
+            <ol>
+                <li>Design a network for a small business with:
+                    <ul>
+                        <li>Separate VLANs for different departments</li>
+                        <li>Guest Wi-Fi with internet-only access</li>
+                        <li>VPN access for remote workers</li>
+                        <li>Basic security policies</li>
+                    </ul>
+                </li>
+                <li>Create a troubleshooting scenario for:
+                    <ul>
+                        <li>Internet connectivity issues</li>
+                        <li>Wireless network problems</li>
+                        <li>DNS resolution failures</li>
+                        <li>Slow network performance</li>
+                    </ul>
+                </li>
+                <li>Implement quality of service (QoS) for:
+                    <ul>
+                        <li>Prioritizing VoIP traffic</li>
+                        <li>Managing bandwidth during peak hours</li>
+                        <li>Ensuring critical application performance</li>
+                    </ul>
+                </li>
+                <li>Design a secure network infrastructure with:
+                    <ul>
+                        <li>Firewall rules for different services</li>
+                        <li>Intrusion detection/prevention</li>
+                        <li>Network access control</li>
+                        <li>Logging and monitoring</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Start with simple configurations and gradually add complexity</li>
+                <li>Always test connectivity after each configuration change</li>
+                <li>Use network simulation tools like Packet Tracer or GNS3 for practice</li>
+                <li>Document your configurations for future reference</li>
+                <li>Practice troubleshooting common network issues</li>
+                <li>Study real-world network designs and case studies</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Courses</h3>
+            <p>Access our entire library of advanced courses and exclusive content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized certificates to showcase your skills</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Mentorship</h3>
+            <p>Get personalized guidance from industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping IT professionals master networking technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Net Master Fundamentals</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> CCNA Preparation</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Network Security</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Wireless Networking</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Cloud Networking</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the IT community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For networking content, we'll simulate command output
+            const code = editor.value;
+            let simulatedOutput = "";
+            
+            if (code.includes("ping")) {
+                simulatedOutput += "PING 192.168.1.20 (192.168.1.20): 56 data bytes\n";
+                simulatedOutput += "64 bytes from 192.168.1.20: icmp_seq=0 ttl=64 time=1.123 ms\n";
+                simulatedOutput += "64 bytes from 192.168.1.20: icmp_seq=1 ttl=64 time=0.987 ms\n";
+                simulatedOutput += "64 bytes from 192.168.1.20: icmp_seq=2 ttl=64 time=1.045 ms\n";
+                simulatedOutput += "--- 192.168.1.20 ping statistics ---\n";
+                simulatedOutput += "3 packets transmitted, 3 packets received, 0.0% packet loss\n";
+            }
+            
+            if (code.includes("ip addr") || code.includes("ifconfig")) {
+                simulatedOutput += "\neth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500\n";
+                simulatedOutput += "        inet 192.168.1.10  netmask 255.255.255.0  broadcast 192.168.1.255\n";
+                simulatedOutput += "        ether 00:1a:2b:3c:4d:5e  txqueuelen 1000  (Ethernet)\n";
+            }
+            
+            if (code.includes("nslookup") || code.includes("dig")) {
+                simulatedOutput += "\nServer:         8.8.8.8\n";
+                simulatedOutput += "Address:        8.8.8.8#53\n\n";
+                simulatedOutput += "Non-authoritative answer:\n";
+                simulatedOutput += "Name:   example.com\n";
+                simulatedOutput += "Address: 93.184.216.34\n";
+            }
+            
+            if (code.includes("traceroute") || code.includes("tracert")) {
+                simulatedOutput += "\ntraceroute to example.com (93.184.216.34), 30 hops max\n";
+                simulatedOutput += " 1  192.168.1.1 (192.168.1.1)  1.234 ms  1.123 ms  1.089 ms\n";
+                simulatedOutput += " 2  10.10.10.1 (10.10.10.1)  5.678 ms  5.432 ms  5.321 ms\n";
+                simulatedOutput += " 3  203.0.113.1 (203.0.113.1)  15.123 ms  14.987 ms  15.234 ms\n";
+                simulatedOutput += " 4  93.184.216.34 (93.184.216.34)  25.678 ms  25.543 ms  25.432 ms\n";
+            }
+            
+            if (code.includes("netstat") || code.includes("ss")) {
+                simulatedOutput += "\nActive Internet connections (servers and established)\n";
+                simulatedOutput += "Proto Recv-Q Send-Q Local Address           Foreign Address         State\n";
+                simulatedOutput += "tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN\n";
+                simulatedOutput += "tcp        0      0 192.168.1.10:22         192.168.1.100:54321     ESTABLISHED\n";
+            }
+            
+            if (simulatedOutput === "") {
+                simulatedOutput = "Network configuration applied successfully.\n\nSimulation complete. All commands executed without errors.";
+            }
+            
+            output.innerHTML = `<pre style="color: var(--text-dark); font-family: 'Fira Code', monospace; white-space: pre-wrap;">${simulatedOutput}</pre>`;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

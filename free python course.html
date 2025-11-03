@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free python course .css">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Python Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Variables & Data Types
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Control Structures
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Functions & Modules
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Data Structures
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Object-Oriented Programming
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-html5 html-icon"></i> HTML & CSS
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-java java-icon"></i> Java
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 1: Python Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 2: Variables & Data Types</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 3: Control Structures</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 4: Functions & Modules</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 5: Data Structures</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 6: Object-Oriented Programming</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PYTHON BASICS</h1>
+                    <h3>Learn the fundamental syntax and structure of Python</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Python Syntax and Structure</span></h1>
+                    <p>Python is a high-level, interpreted programming language known for its simplicity and readability. It uses indentation to define code blocks instead of braces, making it easy to read and write. Every Python program follows a basic structure that helps organize code logically.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false"># This is a comment in Python
+print("Hello, World!")  # This prints text to the console
+
+# Variables store data
+name = "SkillMynte"
+age = 25
+
+# Print variables
+print("Welcome to", name)
+print("Python is", age, "years old!")
+
+# Basic arithmetic
+x = 10
+y = 5
+sum = x + y
+print("The sum of", x, "and", y, "is", sum)
+
+# Get user input
+user_name = input("What's your name? ")
+print("Hello, " + user_name + "! Welcome to Python programming!")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>print()</code> function displays output to the console</li>
+                                <li>Comments start with <code>#</code> and are ignored by Python</li>
+                                <li>Variables are created when you assign a value (<code>variable = value</code>)</li>
+                                <li>Python uses indentation (spaces/tabs) to define code blocks</li>
+                                <li><code>input()</code> function gets user input from the keyboard</li>
+                                <li>Strings can be concatenated with <code>+</code> operator</li>
+                                <li>Python supports basic arithmetic operations: <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>VARIABLES & DATA TYPES</h1>
+                    <h3>Learn about Python's data types and variable handling</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Variables and Data Types</span></h1>
+                    <p>Python has several built-in data types to store different kinds of information. The main types are integers, floats, strings, booleans, lists, tuples, dictionaries, and sets. Understanding these data types is essential for effective Python programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false"># Integer (whole numbers)
+age = 25
+year = 2023
+
+# Float (decimal numbers)
+price = 19.99
+temperature = 36.6
+
+# String (text)
+name = "Alice"
+message = 'Hello, World!'
+
+# Boolean (True/False)
+is_student = True
+is_working = False
+
+# List (ordered, mutable collection)
+fruits = ["apple", "banana", "cherry"]
+numbers = [1, 2, 3, 4, 5]
+
+# Tuple (ordered, immutable collection)
+coordinates = (10, 20)
+colors = ("red", "green", "blue")
+
+# Dictionary (key-value pairs)
+person = {
+    "name": "John",
+    "age": 30,
+    "city": "New York"
+}
+
+# Set (unordered, unique elements)
+unique_numbers = {1, 2, 3, 4, 5}
+
+# Displaying values
+print("Integer:", age)
+print("Float:", price)
+print("String:", name)
+print("Boolean:", is_student)
+print("List:", fruits)
+print("Tuple:", coordinates)
+print("Dictionary:", person)
+print("Set:", unique_numbers)
+
+# Type checking
+print("Type of age:", type(age))
+print("Type of name:", type(name))
+print("Type of is_student:", type(is_student))</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><strong>Integers</strong>: Whole numbers without decimals</li>
+                                <li><strong>Floats</strong>: Numbers with decimal points</li>
+                                <li><strong>Strings</strong>: Text enclosed in single or double quotes</li>
+                                <li><strong>Booleans</strong>: <code>True</code> or <code>False</code> values</li>
+                                <li><strong>Lists</strong>: Ordered, mutable collections (can be changed)</li>
+                                <li><strong>Tuples</strong>: Ordered, immutable collections (cannot be changed)</li>
+                                <li><strong>Dictionaries</strong>: Key-value pairs for storing related data</li>
+                                <li><strong>Sets</strong>: Unordered collections of unique elements</li>
+                                <li>Use <code>type()</code> function to check the data type of a variable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CONTROL STRUCTURES</h1>
+                    <h3>Learn to control program flow with conditionals and loops</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Conditionals and Loops</span></h1>
+                    <p>Control structures allow your program to make decisions and repeat actions. Python provides <code>if</code>, <code>elif</code>, and <code>else</code> statements for conditional execution, and <code>for</code> and <code>while</code> loops for repetition.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false"># If-elif-else statements
+age = 18
+
+if age < 13:
+    print("You are a child")
+elif age < 20:
+    print("You are a teenager")
+else:
+    print("You are an adult")
+
+# For loop with range
+print("\nCounting from 1 to 5:")
+for i in range(1, 6):
+    print(i)
+
+# For loop with list
+fruits = ["apple", "banana", "cherry"]
+print("\nMy favorite fruits:")
+for fruit in fruits:
+    print("I like", fruit)
+
+# While loop
+print("\nCountdown from 5:")
+count = 5
+while count > 0:
+    print(count)
+    count -= 1  # Same as count = count - 1
+print("Blast off!")
+
+# Nested control structures
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+print("\nEven numbers from 1 to 10:")
+for num in numbers:
+    if num % 2 == 0:  # Check if number is even
+        print(num, "is even")
+
+# Break and continue
+print("\nNumbers 1-10, skipping 5 and stopping at 8:")
+for i in range(1, 11):
+    if i == 5:
+        continue  # Skip the rest of this iteration
+    if i == 9:
+        break     # Exit the loop entirely
+    print(i)</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>if</code>, <code>elif</code>, and <code>else</code> control conditional execution</li>
+                                <li>Indentation defines which code belongs to each block</li>
+                                <li><code>for</code> loops iterate over sequences (lists, strings, ranges)</li>
+                                <li><code>while</code> loops repeat as long as a condition is true</li>
+                                <li><code>range(start, stop, step)</code> generates number sequences</li>
+                                <li><code>break</code> exits a loop immediately</li>
+                                <li><code>continue</code> skips the rest of the current iteration</li>
+                                <li>Comparison operators: <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code></li>
+                                <li>Logical operators: <code>and</code>, <code>or</code>, <code>not</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FUNCTIONS & MODULES</h1>
+                    <h3>Learn to organize code with functions and modules</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Functions and Modules</span></h1>
+                    <p>Functions allow you to group code into reusable blocks, while modules let you organize functions and variables into separate files. This makes your code more organized, readable, and maintainable.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false"># Basic function definition
+def greet():
+    print("Hello, welcome to Python functions!")
+
+# Function with parameters
+def greet_person(name):
+    print("Hello, " + name + "!")
+
+# Function with return value
+def add_numbers(a, b):
+    return a + b
+
+# Function with default parameters
+def create_greeting(name, greeting="Hello"):
+    return greeting + ", " + name + "!"
+
+# Function with multiple return values
+def calculate_rectangle(length, width):
+    area = length * width
+    perimeter = 2 * (length + width)
+    return area, perimeter
+
+# Calling functions
+greet()
+greet_person("Alice")
+greet_person("Bob")
+
+result = add_numbers(5, 3)
+print("5 + 3 =", result)
+
+print(create_greeting("Charlie"))
+print(create_greeting("Diana", "Hi"))
+
+area, perimeter = calculate_rectangle(4, 5)
+print("Rectangle area:", area, "perimeter:", perimeter)
+
+# Using built-in modules
+import math
+import random
+import datetime
+
+print("\nMath functions:")
+print("Square root of 16:", math.sqrt(16))
+print("Pi:", math.pi)
+
+print("\nRandom numbers:")
+print("Random integer:", random.randint(1, 10))
+print("Random choice:", random.choice(["apple", "banana", "cherry"]))
+
+print("\nDate and time:")
+now = datetime.datetime.now()
+print("Current date and time:", now)
+print("Formatted date:", now.strftime("%Y-%m-%d %H:%M:%S"))</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>def</code> keyword to define functions</li>
+                                <li>Functions can accept parameters (inputs) and return values</li>
+                                <li>Parameters can have default values for optional arguments</li>
+                                <li>Functions can return multiple values as tuples</li>
+                                <li>Use <code>import</code> to include built-in or custom modules</li>
+                                <li>Python has a rich standard library with useful modules</li>
+                                <li><code>math</code> module provides mathematical functions</li>
+                                <li><code>random</code> module generates random numbers</li>
+                                <li><code>datetime</code> module handles dates and times</li>
+                                <li>Organize code into functions for reusability and clarity</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATA STRUCTURES</h1>
+                    <h3>Learn to work with Python's advanced data structures</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Advanced Data Structures</span></h1>
+                    <p>Python provides powerful built-in data structures for organizing and manipulating data efficiently. Understanding how to work with lists, dictionaries, tuples, and sets is crucial for effective Python programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false"># List operations
+fruits = ["apple", "banana", "cherry"]
+print("Original list:", fruits)
+
+# Adding elements
+fruits.append("orange")
+fruits.insert(1, "blueberry")
+print("After adding:", fruits)
+
+# Removing elements
+fruits.remove("banana")
+popped = fruits.pop()
+print("After removal:", fruits)
+print("Popped element:", popped)
+
+# List slicing
+numbers = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+print("First 3:", numbers[:3])
+print("Last 3:", numbers[-3:])
+print("Middle:", numbers[3:7])
+print("Every second:", numbers[::2])
+
+# List comprehension (powerful feature!)
+squares = [x**2 for x in range(1, 6)]
+print("Squares:", squares)
+
+even_squares = [x**2 for x in range(1, 11) if x % 2 == 0]
+print("Even squares:", even_squares)
+
+# Dictionary operations
+student = {
+    "name": "Alice",
+    "age": 20,
+    "major": "Computer Science",
+    "grades": [85, 92, 78, 90]
+}
+
+print("\nStudent dictionary:")
+print("Name:", student["name"])
+print("Age:", student.get("age"))
+
+# Adding/updating dictionary
+student["year"] = "Junior"
+student["age"] = 21
+print("Updated student:", student)
+
+# Dictionary iteration
+print("\nStudent details:")
+for key, value in student.items():
+    print(f"{key}: {value}")
+
+# Set operations
+set_a = {1, 2, 3, 4, 5}
+set_b = {4, 5, 6, 7, 8}
+
+print("\nSet A:", set_a)
+print("Set B:", set_b)
+print("Union:", set_a | set_b)
+print("Intersection:", set_a & set_b)
+print("Difference (A-B):", set_a - set_b)
+print("Symmetric Difference:", set_a ^ set_b)</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Code Output
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Lists are ordered, mutable collections with various methods</li>
+                                <li>List slicing allows accessing subsets: <code>list[start:stop:step]</code></li>
+                                <li>List comprehensions provide concise way to create lists</li>
+                                <li>Dictionaries store key-value pairs for fast lookups</li>
+                                <li>Use <code>dict.get(key)</code> to safely access values</li>
+                                <li>Sets store unique elements and support mathematical operations</li>
+                                <li>Tuples are immutable sequences, often used for fixed data</li>
+                                <li>Each data structure has specific use cases and performance characteristics</li>
+                                <li>Choose the right structure based on your data access patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>OBJECT-ORIENTED PROGRAMMING</h1>
+        <h3>Learn Python's object-oriented programming concepts</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Object-Oriented Programming in Python</span></h1>
+        <p>Object-Oriented Programming (OOP) is a programming paradigm that uses objects and classes to organize code. Python supports OOP concepts like classes, objects, inheritance, encapsulation, and polymorphism, making it powerful for building complex applications.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Python</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false"># Basic class definition
+class Dog:
+    # Class attribute (shared by all instances)
+    species = "Canis familiaris"
+    
+    # Initializer (constructor)
+    def __init__(self, name, age):
+        # Instance attributes (unique to each instance)
+        self.name = name
+        self.age = age
+    
+    # Instance method
+    def description(self):
+        return f"{self.name} is {self.age} years old"
+    
+    # Another instance method
+    def speak(self, sound):
+        return f"{self.name} says {sound}"
+
+# Creating instances (objects)
+dog1 = Dog("Buddy", 5)
+dog2 = Dog("Milo", 3)
+
+print(dog1.description())
+print(dog2.description())
+print(dog1.speak("Woof Woof!"))
+print(dog2.speak("Bark Bark!"))
+
+print(f"Both dogs are {Dog.species}")
+
+# Inheritance example
+class Bulldog(Dog):  # Bulldog inherits from Dog
+    def run(self, speed="slowly"):
+        return f"{self.name} runs {speed}"
+
+class Dachshund(Dog):
+    def dig(self):
+        return f"{self.name} digs a hole"
+
+# Creating instances of child classes
+bulldog = Bulldog("Spike", 4)
+dachshund = Dachshund("Wiener", 2)
+
+print(bulldog.description())
+print(bulldog.run())
+print(dachshund.description())
+print(dachshund.dig())
+
+# Polymorphism example
+def animal_sound(animal):
+    print(animal.speak("Some sound"))
+
+animal_sound(dog1)
+animal_sound(bulldog)
+animal_sound(dachshund)
+
+# Encapsulation with private attributes
+class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self._balance = balance  # Protected attribute
+        self.__account_id = 12345  # Private attribute
+    
+    def deposit(self, amount):
+        self._balance += amount
+        return f"Deposited ${amount}. New balance: ${self._balance}"
+    
+    def withdraw(self, amount):
+        if amount <= self._balance:
+            self._balance -= amount
+            return f"Withdrew ${amount}. New balance: ${self._balance}"
+        else:
+            return "Insufficient funds"
+    
+    def get_balance(self):
+        return self._balance
+
+# Using the BankAccount class
+account = BankAccount("Alice", 1000)
+print(account.deposit(500))
+print(account.withdraw(200))
+print(account.withdraw(2000))  # Should show insufficient funds
+print(f"Current balance: ${account.get_balance()}")</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Output
+            </div>
+            <div class="preview-container" id="output-6"></div>
+            
+            <div class="course-five">
+                <h3>Key Points:</h3>
+                <ul>
+                    <li><strong>Classes</strong> are blueprints for creating objects</li>
+                    <li><strong>Objects</strong> are instances of classes with their own attributes</li>
+                    <li><code>__init__</code> method is the constructor that initializes objects</li>
+                    <li><code>self</code> refers to the current instance of the class</li>
+                    <li><strong>Inheritance</strong> allows creating new classes based on existing ones</li>
+                    <li><strong>Polymorphism</strong> enables using a common interface for different types</li>
+                    <li><strong>Encapsulation</strong> hides internal implementation details</li>
+                    <li>Single underscore <code>_attribute</code> indicates protected attributes</li>
+                    <li>Double underscore <code>__attribute</code> indicates private attributes</li>
+                    <li>OOP makes code more modular, reusable, and maintainable</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with what you've learned</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Coding Playground: <span>Try Your Own Python Code</span></h1>
+        <p>Use this space to experiment with everything you've learned. Try combining different Python concepts and see the results in real-time! This is your sandbox to practice and explore.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Python</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false"># Your Python code here
+print("Welcome to Your Python Playground!")
+print("=" * 40)
+
+# Try creating a simple calculator
+def calculator():
+    print("\nSimple Calculator")
+    print("1. Add")
+    print("2. Subtract")
+    print("3. Multiply")
+    print("4. Divide")
+    
+    choice = input("Enter choice (1/2/3/4): ")
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+    
+    if choice == '1':
+        result = num1 + num2
+        print(f"{num1} + {num2} = {result}")
+    elif choice == '2':
+        result = num1 - num2
+        print(f"{num1} - {num2} = {result}")
+    elif choice == '3':
+        result = num1 * num2
+        print(f"{num1} Ã— {num2} = {result}")
+    elif choice == '4':
+        if num2 != 0:
+            result = num1 / num2
+            print(f"{num1} Ã· {num2} = {result}")
+        else:
+            print("Error: Division by zero!")
+    else:
+        print("Invalid input")
+
+# Try working with lists and loops
+fruits = ["apple", "banana", "cherry", "date", "elderberry"]
+print("\nFavorite fruits:")
+for i, fruit in enumerate(fruits, 1):
+    print(f"{i}. {fruit}")
+
+# Try dictionary operations
+student = {
+    "name": "Alex",
+    "age": 22,
+    "courses": ["Math", "Science", "History"]
+}
+
+print("\nStudent Information:")
+for key, value in student.items():
+    print(f"{key.capitalize()}: {value}")
+
+# Try a simple class
+class Car:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
+    
+    def display_info(self):
+        return f"{self.year} {self.brand} {self.model}"
+
+my_car = Car("Toyota", "Camry", 2022)
+print(f"\nMy car: {my_car.display_info()}")
+
+print("\nHappy coding! Try modifying this code or writing your own!")</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Code Output
+            </div>
+            <div class="preview-container" id="playground-output"></div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Challenge Exercises:</h3>
+            <ol>
+                <li>Create a program that:
+                    <ul>
+                        <li>Asks for user's name and age</li>
+                        <li>Calculates the year they were born</li>
+                        <li>Prints a personalized message</li>
+                    </ul>
+                </li>
+                <li>Build a number guessing game where:
+                    <ul>
+                        <li>The computer picks a random number</li>
+                        <li>The user tries to guess it</li>
+                        <li>Provide hints (too high/too low)</li>
+                        <li>Count the number of attempts</li>
+                    </ul>
+                </li>
+                <li>Create a simple inventory system with:
+                    <ul>
+                        <li>A dictionary to store items and quantities</li>
+                        <li>Functions to add, remove, and display items</li>
+                        <li>Ability to search for specific items</li>
+                    </ul>
+                </li>
+                <li>Design a Student class with:
+                    <ul>
+                        <li>Attributes: name, age, grades</li>
+                        <li>Methods to calculate average grade</li>
+                        <li>Method to display student information</li>
+                    </ul>
+                </li>
+                <li>Combine all concepts into a complete application</li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Use meaningful variable names for better readability</li>
+                <li>Test your code frequently with small changes</li>
+                <li>Use print statements to debug and understand program flow</li>
+                <li>Practice with Python's built-in functions:
+                    <ul>
+                        <li><code>len()</code>, <code>type()</code>, <code>str()</code>, <code>int()</code>, <code>float()</code></li>
+                        <li><code>range()</code>, <code>enumerate()</code>, <code>zip()</code></li>
+                        <li><code>max()</code>, <code>min()</code>, <code>sum()</code>, <code>sorted()</code></li>
+                    </ul>
+                </li>
+                <li>For more practice, try solving coding challenges on platforms like HackerRank or LeetCode</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Courses</h3>
+            <p>Access our entire library of advanced courses and exclusive content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized certificates to showcase your skills</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Mentorship</h3>
+            <p>Get personalized guidance from industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master programming technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Python Fundamentals</a></li>
+                <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Data Science with Python</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Machine Learning Basics</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For Python code, we'll simulate output by showing the code
+            // In a real implementation, this would connect to a Python interpreter
+            const code = editor.value;
+            output.innerHTML = `<pre style="background: #f5f5f5; padding: 1rem; border-radius: 4px; overflow-x: auto;">${code}</pre>
+            <div style="margin-top: 1rem; padding: 1rem; background: var(--primary-extra-light); border-radius: 4px;">
+                <strong>Note:</strong> In a live environment, this would execute the Python code and show the output.
+            </div>`;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

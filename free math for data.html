@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free math for data.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+        <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Statistics Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-chart-bar"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-chart-bar stats-icon"></i> Statistics Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-chart-pie probability-icon"></i> Probability Theory
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-chart-line distributions-icon"></i> Distributions
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-chart-area regression-icon"></i> Regression Analysis
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-search hypothesis-icon"></i> Hypothesis Testing
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-database data-icon"></i> Data Analysis
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-calculator"></i> Statistics Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-bar stats-icon"></i> Statistics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-calculator"></i> Mathematics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-brain"></i> Machine Learning
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line"></i> Econometrics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-flask"></i> Research Methods
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-chart-bar stats-icon"></i>
+            <span>Module 1: Statistics Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-chart-pie probability-icon"></i>
+            <span>Module 2: Probability Theory</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-chart-line distributions-icon"></i>
+            <span>Module 3: Distributions</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-chart-area regression-icon"></i>
+            <span>Module 4: Regression Analysis</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-search hypothesis-icon"></i>
+            <span>Module 5: Hypothesis Testing</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-database data-icon"></i>
+            <span>Module 6: Data Analysis</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-calculator"></i>
+            <span>Statistics Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>STATISTICS BASICS</h1>
+                    <h3>Learn fundamental statistical concepts and terminology</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" class="module-icon" alt="Statistics Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Introduction to Statistics</span></h1>
+                    <p>Statistics is the science of collecting, analyzing, presenting, and interpreting data. It provides methods for making sense of data and drawing conclusions about populations based on samples. Statistics is used in virtually every field including business, medicine, social sciences, and more.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Statistical Concepts</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">&lt;div class="statistical-example"&gt;
+    &lt;h3&gt;Basic Statistical Measures&lt;/h3&gt;
+    
+    &lt;div class="data-set"&gt;
+        &lt;h4&gt;Sample Data: Student Test Scores&lt;/h4&gt;
+        &lt;p&gt;85, 92, 78, 96, 88, 82, 75, 90, 85, 79&lt;/p&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Mean (Average)&lt;/h5&gt;
+            &lt;p&gt;Sum of all values Ã· Number of values&lt;/p&gt;
+            &lt;p&gt;(85+92+78+96+88+82+75+90+85+79) Ã· 10 = &lt;strong&gt;85&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Median (Middle Value)&lt;/h5&gt;
+            &lt;p&gt;Arrange in order: 75, 78, 79, 82, 85, 85, 88, 90, 92, 96&lt;/p&gt;
+            &lt;p&gt;Middle values: 85 and 85 â†’ Average = &lt;strong&gt;85&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Mode (Most Frequent)&lt;/h5&gt;
+            &lt;p&gt;Value that appears most often: &lt;strong&gt;85&lt;/strong&gt; (appears twice)&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Range (Spread)&lt;/h5&gt;
+            &lt;p&gt;Highest value - Lowest value = 96 - 75 = &lt;strong&gt;21&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.statistical-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+.data-set {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--border-radius-sm);
+    border-left: 4px solid var(--primary);
+}
+.calculation {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: var(--border-radius-sm);
+}
+.calculation h5 {
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Population</code>: The entire group being studied</li>
+                                <li><code>Sample</code>: A subset of the population used for analysis</li>
+                                <li><code>Descriptive Statistics</code>: Methods for summarizing and describing data</li>
+                                <li><code>Inferential Statistics</code>: Methods for making predictions about populations based on samples</li>
+                                <li><code>Mean</code>: The average value of a dataset</li>
+                                <li><code>Median</code>: The middle value when data is ordered</li>
+                                <li><code>Mode</code>: The most frequently occurring value</li>
+                                <li><code>Range</code>: The difference between the highest and lowest values</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PROBABILITY THEORY</h1>
+                    <h3>Learn the fundamentals of probability and chance</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2933/2933246.png" class="module-icon" alt="Probability Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Probability Fundamentals</span></h1>
+                    <p>Probability is the measure of the likelihood that an event will occur. It quantifies uncertainty and is fundamental to statistical inference. Probability theory provides the mathematical foundation for making predictions and decisions under uncertainty.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Probability Examples</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">&lt;div class="probability-example"&gt;
+    &lt;h3&gt;Basic Probability Calculations&lt;/h3&gt;
+    
+    &lt;div class="scenario"&gt;
+        &lt;h4&gt;Scenario: Deck of Cards&lt;/h4&gt;
+        &lt;p&gt;A standard deck has 52 cards: 26 red, 26 black, 4 suits (hearts, diamonds, clubs, spades)&lt;/p&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of Drawing a Heart&lt;/h5&gt;
+            &lt;p&gt;P(Heart) = Number of hearts Ã· Total cards&lt;/p&gt;
+            &lt;p&gt;P(Heart) = 13 Ã· 52 = &lt;strong&gt;1/4 or 0.25&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of Drawing a Face Card&lt;/h5&gt;
+            &lt;p&gt;P(Face Card) = Number of face cards Ã· Total cards&lt;/p&gt;
+            &lt;p&gt;P(Face Card) = 12 Ã· 52 = &lt;strong&gt;3/13 or 0.231&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of Drawing a Red Queen&lt;/h5&gt;
+            &lt;p&gt;P(Red Queen) = Number of red queens Ã· Total cards&lt;/p&gt;
+            &lt;p&gt;P(Red Queen) = 2 Ã· 52 = &lt;strong&gt;1/26 or 0.038&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="scenario"&gt;
+        &lt;h4&gt;Scenario: Coin Toss&lt;/h4&gt;
+        &lt;p&gt;A fair coin has two equally likely outcomes: heads or tails&lt;/p&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of Heads in One Toss&lt;/h5&gt;
+            &lt;p&gt;P(Heads) = 1 Ã· 2 = &lt;strong&gt;0.5&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of Two Heads in Two Tosses&lt;/h5&gt;
+            &lt;p&gt;P(HH) = P(H) Ã— P(H) = 0.5 Ã— 0.5 = &lt;strong&gt;0.25&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="calculation"&gt;
+            &lt;h5&gt;Probability of At Least One Head in Two Tosses&lt;/h5&gt;
+            &lt;p&gt;P(At least one H) = 1 - P(TT) = 1 - 0.25 = &lt;strong&gt;0.75&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.probability-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.scenario {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+.calculation {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--border-radius-sm);
+    border-left: 3px solid var(--primary);
+}
+.calculation h5 {
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Probability</code>: A number between 0 and 1 representing likelihood</li>
+                                <li><code>Sample Space</code>: The set of all possible outcomes</li>
+                                <li><code>Event</code>: A subset of the sample space</li>
+                                <li><code>Independent Events</code>: Events where one doesn't affect the other</li>
+                                <li><code>Conditional Probability</code>: Probability of an event given another has occurred</li>
+                                <li><code>Bayes' Theorem</code>: A way to find conditional probability</li>
+                                <li><code>Expected Value</code>: The average outcome of a random variable</li>
+                                <li><code>Variance</code>: A measure of how spread out the values are</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DISTRIBUTIONS</h1>
+                    <h3>Learn about probability distributions and their properties</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135759.png" class="module-icon" alt="Distributions Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Probability Distributions</span></h1>
+                    <p>A probability distribution describes how the values of a random variable are distributed. Different types of distributions model different types of data and phenomena. Understanding distributions is crucial for statistical modeling and inference.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Distribution Examples</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">&lt;div class="distribution-example"&gt;
+    &lt;h3&gt;Common Probability Distributions&lt;/h3&gt;
+    
+    &lt;div class="distribution"&gt;
+        &lt;h4&gt;Normal Distribution (Gaussian)&lt;/h4&gt;
+        &lt;p&gt;Bell-shaped curve described by mean (Î¼) and standard deviation (Ïƒ)&lt;/p&gt;
+        
+        &lt;div class="characteristics"&gt;
+            &lt;h5&gt;Key Characteristics:&lt;/h5&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Symmetrical around the mean&lt;/li&gt;
+                &lt;li&gt;Mean = Median = Mode&lt;/li&gt;
+                &lt;li&gt;68-95-99.7 Rule:&lt;/li&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;68% of data within 1Ïƒ of mean&lt;/li&gt;
+                    &lt;li&gt;95% within 2Ïƒ&lt;/li&gt;
+                    &lt;li&gt;99.7% within 3Ïƒ&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="example"&gt;
+            &lt;h5&gt;Example: IQ Scores&lt;/h5&gt;
+            &lt;p&gt;Mean = 100, Standard Deviation = 15&lt;/p&gt;
+            &lt;p&gt;Probability of IQ &gt; 115: &lt;strong&gt;16%&lt;/strong&gt; (above 1Ïƒ)&lt;/p&gt;
+            &lt;p&gt;Probability of IQ &lt; 70: &lt;strong&gt;2.5%&lt;/strong&gt; (below 2Ïƒ)&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="distribution"&gt;
+        &lt;h4&gt;Binomial Distribution&lt;/h4&gt;
+        &lt;p&gt;Models the number of successes in a fixed number of independent trials&lt;/p&gt;
+        
+        &lt;div class="characteristics"&gt;
+            &lt;h5&gt;Parameters:&lt;/h5&gt;
+            &lt;ul&gt;
+                &lt;li&gt;n = number of trials&lt;/li&gt;
+                &lt;li&gt;p = probability of success on each trial&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="example"&gt;
+            &lt;h5&gt;Example: Coin Toss&lt;/h5&gt;
+            &lt;p&gt;n = 10 tosses, p = 0.5 (fair coin)&lt;/p&gt;
+            &lt;p&gt;Probability of exactly 5 heads: &lt;strong&gt;24.6%&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;Probability of at least 8 heads: &lt;strong&gt;5.5%&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="distribution"&gt;
+        &lt;h4&gt;Poisson Distribution&lt;/h4&gt;
+        &lt;p&gt;Models the number of events occurring in a fixed interval of time or space&lt;/p&gt;
+        
+        &lt;div class="characteristics"&gt;
+            &lt;h5&gt;Parameter:&lt;/h5&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Î» = average rate of occurrence&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="example"&gt;
+            &lt;h5&gt;Example: Customer Arrivals&lt;/h5&gt;
+            &lt;p&gt;Î» = 5 customers per hour&lt;/p&gt;
+            &lt;p&gt;Probability of exactly 3 customers in an hour: &lt;strong&gt;14.0%&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;Probability of more than 7 customers: &lt;strong&gt;13.3%&lt;/strong&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.distribution-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.distribution {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+.characteristics, .example {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--border-radius-sm);
+}
+.characteristics h5, .example h5 {
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Normal Distribution</code>: Bell-shaped curve for continuous data</li>
+                                <li><code>Binomial Distribution</code>: For counts of successes in fixed trials</li>
+                                <li><code>Poisson Distribution</code>: For counts of events in fixed intervals</li>
+                                <li><code>Uniform Distribution</code>: All outcomes equally likely</li>
+                                <li><code>Exponential Distribution</code>: Models time between events</li>
+                                <li><code>Central Limit Theorem</code>: Sample means approach normality</li>
+                                <li><code>Skewness</code>: Measure of distribution asymmetry</li>
+                                <li><code>Kurtosis</code>: Measure of distribution "tailedness"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>REGRESSION ANALYSIS</h1>
+                    <h3>Learn to model relationships between variables</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103632.png" class="module-icon" alt="Regression Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Regression and Correlation</span></h1>
+                    <p>Regression analysis examines the relationship between a dependent variable and one or more independent variables. It's used for prediction, forecasting, and understanding which factors influence outcomes. Correlation measures the strength and direction of relationships between variables.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Regression Examples</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">&lt;div class="regression-example"&gt;
+    &lt;h3&gt;Simple Linear Regression&lt;/h3&gt;
+    &lt;p&gt;Models the relationship between two variables using a straight line: y = a + bx&lt;/p&gt;
+    
+    &lt;div class="dataset"&gt;
+        &lt;h4&gt;Sample Data: Study Hours vs Exam Score&lt;/h4&gt;
+        &lt;table&gt;
+            &lt;tr&gt;&lt;th&gt;Hours Studied (x)&lt;/th&gt;&lt;th&gt;Exam Score (y)&lt;/th&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;65&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;75&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;85&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;10&lt;/td&gt;&lt;td&gt;98&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="calculation"&gt;
+        &lt;h5&gt;Regression Line Calculation&lt;/h5&gt;
+        &lt;p&gt;Using least squares method:&lt;/p&gt;
+        &lt;p&gt;Slope (b) = Î£[(x - xÌ„)(y - È³)] / Î£[(x - xÌ„)Â²] = &lt;strong&gt;4.2&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;Intercept (a) = È³ - b Ã— xÌ„ = &lt;strong&gt;67.4&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;Regression Equation: y = 67.4 + 4.2x&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="interpretation"&gt;
+        &lt;h5&gt;Interpretation&lt;/h5&gt;
+        &lt;p&gt;For each additional hour studied, exam score increases by &lt;strong&gt;4.2 points&lt;/strong&gt; on average&lt;/p&gt;
+        &lt;p&gt;Predicted score for 7 hours: 67.4 + 4.2Ã—7 = &lt;strong&gt;96.8&lt;/strong&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="correlation"&gt;
+        &lt;h4&gt;Correlation Coefficient (r)&lt;/h4&gt;
+        &lt;p&gt;Measures the strength and direction of the linear relationship&lt;/p&gt;
+        &lt;p&gt;r = Î£[(x - xÌ„)(y - È³)] / âˆš[Î£(x - xÌ„)Â² Ã— Î£(y - È³)Â²] = &lt;strong&gt;0.98&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;This indicates a &lt;strong&gt;strong positive correlation&lt;/strong&gt;&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.regression-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.dataset, .calculation, .interpretation, .correlation {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+th, td {
+    padding: 0.5rem;
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+th {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+.calculation h5, .interpretation h5, .correlation h4 {
+    color: var(--primary-dark);
+    margin-bottom: 0.5rem;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Dependent Variable</code>: The outcome being predicted (y)</li>
+                                <li><code>Independent Variable</code>: The predictor variable (x)</li>
+                                <li><code>Correlation Coefficient (r)</code>: Measures strength of linear relationship (-1 to 1)</li>
+                                <li><code>R-squared</code>: Proportion of variance explained by the model</li>
+                                <li><code>Residuals</code>: Differences between observed and predicted values</li>
+                                <li><code>Multiple Regression</code>: Models with multiple independent variables</li>
+                                <li><code>Coefficient of Determination</code>: How well the regression line fits the data</li>
+                                <li><code>Homoscedasticity</code>: Constant variance of residuals</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>HYPOTHESIS TESTING</h1>
+                    <h3>Learn to test statistical hypotheses and make inferences</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png" class="module-icon" alt="Hypothesis Testing Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Hypothesis Testing Framework</span></h1>
+                    <p>Hypothesis testing is a formal procedure for investigating ideas about the world using statistics. It allows researchers to make inferences about populations based on sample data. The process involves stating hypotheses, collecting data, and determining whether to reject the null hypothesis.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Hypothesis Testing Example</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">&lt;div class="hypothesis-example"&gt;
+    &lt;h3&gt;One-Sample t-Test Example&lt;/h3&gt;
+    &lt;p&gt;Testing whether a sample mean differs significantly from a known population mean&lt;/p&gt;
+    
+    &lt;div class="scenario"&gt;
+        &lt;h4&gt;Scenario: New Teaching Method&lt;/h4&gt;
+        &lt;p&gt;A school implements a new teaching method and wants to test if it improves test scores&lt;/p&gt;
+        &lt;p&gt;Population mean (old method): Î¼ = 75&lt;/p&gt;
+        &lt;p&gt;Sample size: n = 30 students&lt;/p&gt;
+        &lt;p&gt;Sample mean: xÌ„ = 78&lt;/p&gt;
+        &lt;p&gt;Sample standard deviation: s = 8&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="hypotheses"&gt;
+        &lt;h4&gt;Step 1: State Hypotheses&lt;/h4&gt;
+        &lt;p&gt;Null Hypothesis (Hâ‚€): Î¼ = 75 (new method has no effect)&lt;/p&gt;
+        &lt;p&gt;Alternative Hypothesis (Hâ‚): Î¼ &gt; 75 (new method improves scores)&lt;/p&gt;
+        &lt;p&gt;This is a &lt;strong&gt;one-tailed test&lt;/strong&gt; at Î± = 0.05 significance level&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="calculation"&gt;
+        &lt;h4&gt;Step 2: Calculate Test Statistic&lt;/h4&gt;
+        &lt;p&gt;t = (xÌ„ - Î¼) / (s/âˆšn)&lt;/p&gt;
+        &lt;p&gt;t = (78 - 75) / (8/âˆš30) = 3 / (8/5.477) = 3 / 1.461 = &lt;strong&gt;2.053&lt;/strong&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="decision"&gt;
+        &lt;h4&gt;Step 3: Make Decision&lt;/h4&gt;
+        &lt;p&gt;Critical t-value for Î±=0.05, df=29 (one-tailed): &lt;strong&gt;1.699&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;Since our t-statistic (2.053) &gt; critical value (1.699)&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;We reject the null hypothesis&lt;/strong&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="conclusion"&gt;
+        &lt;h4&gt;Step 4: Conclusion&lt;/h4&gt;
+        &lt;p&gt;There is sufficient evidence at the 0.05 significance level to conclude that the new teaching method improves test scores&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="p-value"&gt;
+        &lt;h4&gt;p-Value Interpretation&lt;/h4&gt;
+        &lt;p&gt;p-value for t=2.053, df=29: approximately &lt;strong&gt;0.025&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;Since p &lt; 0.05, we reject Hâ‚€&lt;/p&gt;
+        &lt;p&gt;The probability of observing these results if Hâ‚€ were true is only 2.5%&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.hypothesis-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.scenario, .hypotheses, .calculation, .decision, .conclusion, .p-value {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+.hypotheses p, .calculation p, .decision p, .conclusion p, .p-value p {
+    margin: 0.5rem 0;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Null Hypothesis (Hâ‚€)</code>: The hypothesis of no effect or no difference</li>
+                                <li><code>Alternative Hypothesis (Hâ‚)</code>: The hypothesis researchers want to prove</li>
+                                <li><code>Type I Error</code>: Rejecting Hâ‚€ when it's actually true (false positive)</li>
+                                <li><code>Type II Error</code>: Failing to reject Hâ‚€ when it's false (false negative)</li>
+                                <li><code>Significance Level (Î±)</code>: Probability of Type I error (usually 0.05)</li>
+                                <li><code>p-value</code>: Probability of obtaining results as extreme as observed if Hâ‚€ is true</li>
+                                <li><code>Test Statistic</code>: A value calculated from sample data used in hypothesis testing</li>
+                                <li><code>Critical Value</code>: The threshold for rejecting Hâ‚€</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATA ANALYSIS</h1>
+                    <h3>Learn practical data analysis techniques and interpretation</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" class="module-icon" alt="Data Analysis Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Data Analysis and Interpretation</span></h1>
+                    <p>Data analysis involves inspecting, cleaning, transforming, and modeling data to discover useful information, draw conclusions, and support decision-making. Proper analysis requires understanding both statistical techniques and the context of the data.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Data Analysis Example</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">&lt;div class="data-analysis-example"&gt;
+    &lt;h3&gt;Comprehensive Data Analysis Workflow&lt;/h3&gt;
+    
+    &lt;div class="step"&gt;
+        &lt;h4&gt;Step 1: Data Collection and Cleaning&lt;/h4&gt;
+        &lt;p&gt;Sample dataset: Customer satisfaction survey results (n=200)&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Checked for missing values: 5 records removed&lt;/li&gt;
+            &lt;li&gt;Identified outliers using IQR method: 3 records adjusted&lt;/li&gt;
+            &lt;li&gt;Standardized rating scales (1-5 to 0-100)&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="step"&gt;
+        &lt;h4&gt;Step 2: Descriptive Statistics&lt;/h4&gt;
+        &lt;table&gt;
+            &lt;tr&gt;&lt;th&gt;Variable&lt;/th&gt;&lt;th&gt;Mean&lt;/th&gt;&lt;th&gt;Median&lt;/th&gt;&lt;th&gt;Std Dev&lt;/th&gt;&lt;th&gt;Min&lt;/th&gt;&lt;th&gt;Max&lt;/th&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Overall Satisfaction&lt;/td&gt;&lt;td&gt;78.2&lt;/td&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;12.4&lt;/td&gt;&lt;td&gt;45&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Product Quality&lt;/td&gt;&lt;td&gt;82.5&lt;/td&gt;&lt;td&gt;85&lt;/td&gt;&lt;td&gt;10.8&lt;/td&gt;&lt;td&gt;50&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Customer Service&lt;/td&gt;&lt;td&gt;75.8&lt;/td&gt;&lt;td&gt;75&lt;/td&gt;&lt;td&gt;15.2&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Price Satisfaction&lt;/td&gt;&lt;td&gt;70.3&lt;/td&gt;&lt;td&gt;70&lt;/td&gt;&lt;td&gt;18.6&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="step"&gt;
+        &lt;h4&gt;Step 3: Correlation Analysis&lt;/h4&gt;
+        &lt;p&gt;Examining relationships between satisfaction dimensions:&lt;/p&gt;
+        &lt;table&gt;
+            &lt;tr&gt;&lt;th&gt;Variables&lt;/th&gt;&lt;th&gt;Correlation (r)&lt;/th&gt;&lt;th&gt;Strength&lt;/th&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Product Quality Ã— Overall Satisfaction&lt;/td&gt;&lt;td&gt;0.72&lt;/td&gt;&lt;td&gt;Strong&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Customer Service Ã— Overall Satisfaction&lt;/td&gt;&lt;td&gt;0.65&lt;/td&gt;&lt;td&gt;Moderate-Strong&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Price Satisfaction Ã— Overall Satisfaction&lt;/td&gt;&lt;td&gt;0.48&lt;/td&gt;&lt;td&gt;Moderate&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Product Quality Ã— Price Satisfaction&lt;/td&gt;&lt;td&gt;0.25&lt;/td&gt;&lt;td&gt;Weak&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="step"&gt;
+        &lt;h4&gt;Step 4: Regression Analysis&lt;/h4&gt;
+        &lt;p&gt;Predicting Overall Satisfaction from other factors:&lt;/p&gt;
+        &lt;p&gt;Multiple R: &lt;strong&gt;0.84&lt;/strong&gt;&lt;/p&gt;
+        &lt;p&gt;R-squared: &lt;strong&gt;0.71&lt;/strong&gt; (71% of variance explained)&lt;/p&gt;
+        &lt;p&gt;Regression Equation: Overall Satisfaction = 15.2 + 0.42(Product Quality) + 0.31(Customer Service) + 0.18(Price Satisfaction)&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="step"&gt;
+        &lt;h4&gt;Step 5: Interpretation and Recommendations&lt;/h4&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Product quality has the strongest impact on overall satisfaction&lt;/li&gt;
+            &lt;li&gt;Customer service is also highly influential&lt;/li&gt;
+            &lt;li&gt;Price satisfaction has moderate impact&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Recommendation:&lt;/strong&gt; Focus on improving product quality and customer service for maximum impact on satisfaction&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.data-analysis-example {
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.step {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--primary-extra-light);
+    border-radius: var(--border-radius-md);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+th, td {
+    padding: 0.7rem;
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+th {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+.step h4 {
+    color: var(--primary-dark);
+    margin-bottom: 1rem;
+}
+&lt;/style&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>Data Cleaning</code>: Identifying and correcting errors in datasets</li>
+                                <li><code>Exploratory Data Analysis (EDA)</code>: Initial investigation of data</li>
+                                <li><code>Data Visualization</code>: Using charts and graphs to understand data</li>
+                                <li><code>Statistical Modeling</code>: Creating mathematical representations of relationships</li>
+                                <li><code>Model Validation</code>: Assessing how well models perform</li>
+                                <li><code>Interpretation</code>: Drawing meaningful conclusions from analysis</li>
+                                <li><code>Ethical Considerations</code>: Ensuring proper use of data and methods</li>
+                                <li><code>Reporting</code>: Communicating findings effectively to stakeholders</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>STATISTICS PLAYGROUND</h1>
+                    <h3>Experiment with statistical concepts and calculations</h3>
+                    <i class="fas fa-calculator course-icon" style="color: var(--primary);"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your Statistics Playground: <span>Try Your Own Calculations</span></h1>
+                    <p>Use this space to experiment with statistical concepts you've learned. Try different calculations, create your own datasets, and see the results in real-time! This is your sandbox to practice and explore statistics.</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Statistics Playground</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false">&lt;div class="statistics-playground"&gt;
+    &lt;h2 style="color: var(--primary); text-align: center;"&gt;Statistics Playground&lt;/h2&gt;
+    &lt;p style="text-align: center; max-width: 600px; margin: 0 auto 2rem;"&gt;
+        Edit this code to create your own statistical examples and calculations.
+        Try different datasets, formulas, and interpretations!
+    &lt;/p&gt;
+
+    &lt;div style="background: var(--primary-light); 
+                padding: 1.5rem; 
+                border-radius: var(--border-radius-md);
+                margin: 0 auto;
+                max-width: 600px;"&gt;
+        &lt;h3&gt;Sample Statistical Exercise:&lt;/h3&gt;
+        &lt;p&gt;Create a dataset and calculate basic statistics:&lt;/p&gt;
+        
+        &lt;div style="margin: 1rem 0;"&gt;
+            &lt;h4&gt;Dataset: Monthly Sales (in thousands)&lt;/h4&gt;
+            &lt;p&gt;45, 52, 48, 55, 60, 58, 62, 59, 65, 70, 68, 72&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div style="margin: 1rem 0;"&gt;
+            &lt;h4&gt;Calculations:&lt;/h4&gt;
+            &lt;p&gt;Mean: (45+52+48+55+60+58+62+59+65+70+68+72) Ã· 12 = &lt;strong&gt;59.5&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;Median: Middle values = 59 and 60 â†’ Average = &lt;strong&gt;59.5&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;Range: 72 - 45 = &lt;strong&gt;27&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;Standard Deviation: &lt;strong&gt;8.2&lt;/strong&gt; (approximate)&lt;/p&gt;
+        &lt;/div&gt;
+        
+        &lt;div style="margin: 1rem 0;"&gt;
+            &lt;h4&gt;Interpretation:&lt;/h4&gt;
+            &lt;p&gt;Sales show an upward trend with moderate variability. The mean and median are equal, suggesting a symmetric distribution.&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div style="text-align: center; margin-top: 2rem;"&gt;
+        &lt;h3&gt;Try These Exercises:&lt;/h3&gt;
+        &lt;ul style="text-align: left; display: inline-block; margin: 0 auto;"&gt;
+            &lt;li&gt;Create a probability problem and solution&lt;/li&gt;
+            &lt;li&gt;Design a hypothesis test scenario&lt;/li&gt;
+            &lt;li&gt;Calculate correlation between two variables&lt;/li&gt;
+            &lt;li&gt;Perform a regression analysis&lt;/li&gt;
+            &lt;li&gt;Create a confidence interval example&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a complete statistical analysis report with:
+                                <ul>
+                                    <li>Descriptive statistics for a dataset</li>
+                                    <li>Correlation analysis between variables</li>
+                                    <li>Hypothesis test with interpretation</li>
+                                    <li>Regression model with predictions</li>
+                                </ul>
+                            </li>
+                            <li>Design a probability problem involving conditional probability</li>
+                            <li>Create a confidence interval example and interpret the results</li>
+                            <li>Build a chi-square test for independence example</li>
+                            <li>Design an ANOVA test comparing multiple groups</li>
+                        </ol>
+                        
+                        <h3>Tips & Resources:</h3>
+                        <ul>
+                            <li>Use proper statistical notation in your examples</li>
+                            <li>Include both calculations and interpretations</li>
+                            <li>Create realistic datasets relevant to your field of interest</li>
+                            <li>Practice explaining statistical concepts in simple terms</li>
+                            <li>For advanced practice, try creating interactive statistical visualizations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive courses, advanced statistical methods, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Advanced Statistics</h3>
+                        <p>Access our entire library of advanced statistical methods and real-world applications</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized certificates to showcase your statistical expertise</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from statistics experts and data scientists</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Statistical Software Tutorials</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Statistical Software Tutorials</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Statistical Software Tutorials</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+            
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SkillMynte</h3>
+                        <p>SkillMynte is a premium learning platform dedicated to helping students and professionals master statistics and data analysis through interactive courses and hands-on practice.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Popular Courses</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Statistics Fundamentals</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Probability Theory</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Regression Analysis</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Hypothesis Testing</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Data Visualization</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the statistics community</p>
+                </div>
+            </footer>
+
+            <script>
+                // Function to run code in preview
+                function runCode(editorId, outputId) {
+                    const editor = document.getElementById(editorId);
+                    const output = document.getElementById(outputId);
+                    
+                    try {
+                        output.innerHTML = editor.value;
+                    } catch (error) {
+                        output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+                    }
+                }
+                
+                // Initialize all editors with their default output
+                document.addEventListener('DOMContentLoaded', function() {
+                    // Run all code editors on load
+                    runCode('editor-1', 'output-1');
+                    runCode('editor-2', 'output-2');
+                    runCode('editor-3', 'output-3');
+                    runCode('editor-4', 'output-4');
+                    runCode('editor-5', 'output-5');
+                    runCode('editor-6', 'output-6');
+                    runCode('playground-editor', 'playground-output');
+                    
+                    // Add event listeners to all run buttons in editor headers
+                    document.querySelectorAll('.run-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const output = editorContainer.querySelector('.preview-container');
+                            runCode(editor.id, output.id);
+                        });
+                    });
+                    
+                    // Add reset functionality
+                    document.querySelectorAll('.reset-editor').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            const editorContainer = this.closest('.code-editor-container');
+                            const editor = editorContainer.querySelector('.code-editor');
+                            const originalContent = editor.dataset.original || editor.defaultValue;
+                            editor.value = originalContent;
+                            runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                        });
+                    });
+                    
+                    // Store original content for reset functionality
+                    document.querySelectorAll('.code-editor').forEach(editor => {
+                        editor.dataset.original = editor.value;
+                    });
+
+                    // Handle navbar scroll effect
+                    window.addEventListener('scroll', function() {
+                        const navbar = document.getElementById('navbar');
+                        if (window.scrollY > 50) {
+                            navbar.classList.add('scrolled');
+                        } else {
+                            navbar.classList.remove('scrolled');
+                        }
+                    });
+
+                    // Handle mobile menu toggle
+                    document.getElementById('menuToggle').addEventListener('click', function() {
+                        const navMenu = document.querySelector('.nav-menu');
+                        const sidebar = document.getElementById('sidebar');
+                        navMenu.classList.toggle('active');
+                        sidebar.classList.toggle('active');
+                        
+                        if (navMenu.classList.contains('active')) {
+                            this.innerHTML = '<i class="fas fa-times"></i>';
+                        } else {
+                            this.innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                    });
+
+                    // Handle preloader
+                    window.addEventListener('load', function() {
+                        const preloader = document.getElementById('preloader');
+                        setTimeout(function() {
+                            preloader.classList.add('fade-out');
+                        }, 1500);
+                    });
+
+                    // Level filtering functionality
+                    const levelButtons = document.querySelectorAll('.level-btn');
+                    const modules = document.querySelectorAll('.course-module');
+                    
+                    levelButtons.forEach(button => {
+                        button.addEventListener('click', function() {
+                            const level = this.getAttribute('data-level');
+                            
+                            // Remove active class from all buttons
+                            levelButtons.forEach(btn => btn.classList.remove('active'));
+                            // Add active class to clicked button
+                            this.classList.add('active');
+                            
+                            if (level === 'all') {
+                                // Show all modules
+                                modules.forEach(module => {
+                                    module.style.display = 'flex';
+                                });
+                            } else if (level === 'advanced') {
+                                // Scroll to premium section for advanced content
+                                document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                                
+                                // Hide all modules (since advanced content is in premium)
+                                modules.forEach(module => {
+                                    module.style.display = 'none';
+                                });
+                            } else {
+                                // Show modules with matching difficulty
+                                modules.forEach(module => {
+                                    const difficulty = module.getAttribute('data-difficulty');
+                                    if (difficulty === level) {
+                                        module.style.display = 'flex';
+                                    } else {
+                                        module.style.display = 'none';
+                                    }
+                                });
+                            }
+                        });
+                    });
+
+                    // Search functionality
+                    const searchInput = document.getElementById('search-input');
+                    
+                    searchInput.addEventListener('input', function() {
+                        const searchTerm = this.value.toLowerCase();
+                        
+                        modules.forEach(module => {
+                            const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                            const moduleContent = module.textContent.toLowerCase();
+                            
+                            if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    });
+                });
+                
+                // Smooth scrolling for sidebar links
+                document.querySelectorAll('.sidebar-item').forEach(item => {
+                    item.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Remove active class from all items
+                        document.querySelectorAll('.sidebar-item').forEach(i => {
+                            i.classList.remove('active');
+                        });
+                        
+                        // Add active class to clicked item
+                        this.classList.add('active');
+                        
+                        // Close mobile menu if open
+                        if (window.innerWidth <= 1024) {
+                            document.querySelector('.nav-menu').classList.remove('active');
+                            document.querySelector('.sidebar').classList.remove('active');
+                            document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                        
+                        // Scroll to section
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    });
+                });
+            </script>
+        </body>
+        </html>

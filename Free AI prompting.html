@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompting Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="free AI prompting.css">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive AI Prompting Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-robot"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-robot ai-icon"></i> AI Prompting Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-keyboard prompt-icon"></i> Prompt Structure
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-brain structure-icon"></i> Advanced Techniques
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-project-diagram patterns-icon"></i> Prompt Patterns
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-user-tie context-icon"></i> Context & Personas
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-balance-scale ethics-icon"></i> Ethical Prompting
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-robot ai-icon"></i> AI & Prompting
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code js-icon"></i> Programming
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-line python-icon"></i> Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-paint-brush java-icon"></i> Creative AI
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-language"></i> Language Models
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> AI Applications
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-robot ai-icon"></i>
+            <span>Module 1: AI Prompting Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-keyboard prompt-icon"></i>
+            <span>Module 2: Prompt Structure</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-brain structure-icon"></i>
+            <span>Module 3: Advanced Techniques</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-project-diagram patterns-icon"></i>
+            <span>Module 4: Prompt Patterns</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-user-tie context-icon"></i>
+            <span>Module 5: Context & Personas</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-balance-scale ethics-icon"></i>
+            <span>Module 6: Ethical Prompting</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>AI PROMPTING BASICS</h1>
+                    <h3>Learn the fundamental principles of effective AI prompting</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" class="module-icon" alt="AI Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>AI Prompting Fundamentals</span></h1>
+                    <p>AI Prompting is the art of communicating with artificial intelligence systems to get the desired outputs. Effective prompts are clear, specific, and structured to guide the AI toward producing high-quality results. Understanding the basic principles is essential for anyone working with modern AI systems.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Prompt</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false"># Basic Prompt Structure Example
+
+Role: You are a helpful AI assistant specializing in educational content.
+
+Task: Explain the concept of photosynthesis to a 10-year-old student.
+
+Constraints: Use simple language, include a real-world analogy, and keep it under 200 words.
+
+Output Format: A clear paragraph with a friendly tone.
+
+Example Output:
+Photosynthesis is like a plant's way of making its own food! Just like you need to eat to have energy, plants need food too. But instead of going to the kitchen, they use sunlight, water, and air to create their food.
+
+Here's how it works: Plants have special parts called leaves that act like tiny solar panels. They capture sunlight and use its energy to mix water (from the roots) with carbon dioxide (from the air) to create sugar - the plant's food. During this process, they also release oxygen, which is the air we breathe!
+
+So next time you see a plant, remember it's not just sitting there - it's busy making food and cleaning our air at the same time!</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Prompt
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Prompt Analysis
+                        </div>
+                        <div class="preview-container" id="output-1">
+                            <h4>This prompt demonstrates:</h4>
+                            <ul>
+                                <li><strong>Role Definition:</strong> Clearly specifies the AI's persona</li>
+                                <li><strong>Clear Task:</strong> Specific instruction about what to explain</li>
+                                <li><strong>Audience Consideration:</strong> Tailored for a 10-year-old</li>
+                                <li><strong>Constraints:</strong> Word limit and language requirements</li>
+                                <li><strong>Structure Guidance:</strong> Format and tone specifications</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Good prompts provide context, constraints, and clear expectations.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Key Principles:</h3>
+                            <ul>
+                                <li><code>Role Definition</code> - Specify who the AI should act as</li>
+                                <li><code>Clear Instructions</code> - Be specific about what you want</li>
+                                <li><code>Context Provision</code> - Provide necessary background information</li>
+                                <li><code>Constraints</code> - Set boundaries for the response</li>
+                                <li><code>Output Format</code> - Specify how you want the answer structured</li>
+                                <li><code>Examples</code> - Show the AI what you're looking for</li>
+                                <li><code>Iterative Refinement</code> - Improve prompts based on results</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PROMPT STRUCTURE</h1>
+                    <h3>Learn to structure prompts for optimal AI responses</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" class="module-icon" alt="Prompt Structure Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Structuring Effective Prompts</span></h1>
+                    <p>Well-structured prompts follow a logical flow that guides the AI through your request. The most effective prompts often include: context setting, role definition, specific instructions, constraints, and desired output format. Learning to structure your prompts systematically dramatically improves the quality of AI responses.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Prompt</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false"># Structured Prompt Template
+
+[CONTEXT]
+I'm planning a 7-day trip to Japan for my family (2 adults, 2 children ages 8 and 12). We're interested in cultural experiences, kid-friendly activities, and trying local cuisine. We'll be visiting Tokyo, Kyoto, and Osaka.
+
+[ROLE]
+Act as an expert travel planner specializing in family trips to Japan.
+
+[TASK]
+Create a detailed 7-day itinerary that includes:
+- Daily schedule with timing
+- Transportation recommendations between cities
+- Family-friendly accommodations
+- Must-see attractions suitable for children
+- Budget-friendly dining options
+
+[CONSTRAINTS]
+- Budget: Medium range (not luxury but comfortable)
+- Pace: Moderate (not too rushed for children)
+- Include 1-2 rest periods each day
+- Focus on educational and cultural experiences
+- Include practical tips for traveling with children
+
+[OUTPUT FORMAT]
+Organize the response as follows:
+1. Day-by-day itinerary table with times, activities, and notes
+2. Transportation summary between cities
+3. Accommodation recommendations for each city
+4. Dining suggestions with approximate costs
+5. Practical tips section
+
+[EXAMPLE FORMAT]
+Day 1: Tokyo Arrival
+- 9:00 AM: Arrive at Narita Airport
+- 10:30 AM: Take Narita Express to Tokyo Station
+- 12:00 PM: Check into family-friendly hotel in Shinjuku
+- 1:30 PM: Lunch at local ramen shop (kid-friendly options)
+- 3:00 PM: Visit Tokyo Metropolitan Government Building (free observation deck)
+- 5:00 PM: Explore Shinjuku Gyoen National Garden
+- 7:00 PM: Dinner at family restaurant in Shinjuku</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Prompt
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Structure Analysis
+                        </div>
+                        <div class="preview-container" id="output-2">
+                            <h4>This structured prompt includes:</h4>
+                            <ul>
+                                <li><strong>Context Section:</strong> Provides background information</li>
+                                <li><strong>Role Definition:</strong> Specifies the AI's expertise area</li>
+                                <li><strong>Task Breakdown:</strong> Clear, specific requirements</li>
+                                <li><strong>Constraints:</strong> Practical limitations and preferences</li>
+                                <li><strong>Output Format:</strong> Detailed structure for the response</li>
+                                <li><strong>Example:</strong> Shows the expected format and detail level</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Structured prompts with clear sections help the AI understand and fulfill complex requests more accurately.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Prompt Structure Elements:</h3>
+                            <ul>
+                                <li><code>Context/Background</code> - Sets the scene and provides necessary information</li>
+                                <li><code>Role/Persona</code> - Defines who the AI should embody</li>
+                                <li><code>Task/Instruction</code> - Clear statement of what needs to be done</li>
+                                <li><code>Constraints/Limitations</code> - Boundaries and requirements</li>
+                                <li><code>Format/Structure</code> - How the output should be organized</li>
+                                <li><code>Examples/Demonstrations</code> - Shows the AI what good looks like</li>
+                                <li><code>Tone/Style</code> - Desired voice and approach</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ADVANCED TECHNIQUES</h1>
+                    <h3>Master sophisticated prompting methods</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2721/2721273.png" class="module-icon" alt="Advanced Techniques Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Advanced Prompting Techniques</span></h1>
+                    <p>Advanced prompting involves techniques that go beyond basic instruction-giving. These include chain-of-thought prompting, few-shot learning, persona crafting, and iterative refinement. Mastering these techniques allows you to tackle complex problems and get more sophisticated outputs from AI systems.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Prompt</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false"># Advanced Prompt: Chain of Thought + Persona + Few-Shot Learning
+
+[PERSONA]
+You are Dr. Elena Vasquez, a senior product manager with 15 years of experience in tech startups. You specialize in go-to-market strategies for SaaS products and have successfully launched 8 products that achieved product-market fit.
+
+[TECHNIQUE: CHAIN OF THOUGHT]
+Let's think through this problem step by step:
+
+[PROBLEM]
+Our startup is launching "TaskFlow Pro," a project management tool for remote teams. We're struggling with our positioning in a crowded market.
+
+[FEW-SHOT EXAMPLES]
+Example 1: 
+- Product: "CodeSync" (collaborative coding platform)
+- Challenge: Differentiation from established competitors
+- Solution: Focused on "real-time collaboration for distributed engineering teams" with emphasis on seamless integration with existing DevOps workflows
+
+Example 2:
+- Product: "DesignHub" (UI/UX collaboration tool)
+- Challenge: Standing out in saturated design tool market
+- Solution: Positioned as "the Figma companion for design system management" targeting enterprise design teams
+
+[YOUR TASK]
+Apply similar strategic thinking to develop a positioning strategy for "TaskFlow Pro" that addresses:
+1. Target customer segmentation
+2. Unique value proposition
+3. Key differentiation factors
+4. Go-to-market approach
+5. Potential partnerships
+
+[THINKING PROCESS]
+First, analyze the current project management landscape and identify gaps.
+Then, consider what remote teams specifically struggle with.
+Next, map TaskFlow Pro's features to these pain points.
+Finally, develop a positioning statement that resonates with our ideal customers.
+
+[OUTPUT REQUIREMENTS]
+Present your analysis as:
+- Executive summary (1 paragraph)
+- Detailed positioning strategy (bullet points)
+- Sample marketing copy (2-3 sentences)
+- Implementation roadmap (quarterly milestones)</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Prompt
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Technique Analysis
+                        </div>
+                        <div class="preview-container" id="output-3">
+                            <h4>This advanced prompt demonstrates:</h4>
+                            <ul>
+                                <li><strong>Persona Crafting:</strong> Detailed character with specific expertise</li>
+                                <li><strong>Chain-of-Thought:</strong> Explicit reasoning process guidance</li>
+                                <li><strong>Few-Shot Learning:</strong> Examples showing desired approach</li>
+                                <li><strong>Structured Thinking:</strong> Step-by-step problem-solving framework</li>
+                                <li><strong>Multi-part Output:</strong> Complex response requirements</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Advanced techniques combine multiple approaches to guide the AI through complex reasoning tasks, resulting in more sophisticated and useful outputs.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Advanced Techniques:</h3>
+                            <ul>
+                                <li><code>Chain-of-Thought Prompting</code> - Guide the AI through reasoning steps</li>
+                                <li><code>Few-Shot Learning</code> - Provide examples of desired outputs</li>
+                                <li><code>Persona Engineering</code> - Create detailed character profiles</li>
+                                <li><code>Iterative Refinement</code> - Build on previous responses</li>
+                                <li><code>Meta-Prompting</code> - Ask the AI to improve its own prompts</li>
+                                <li><code>Constraint Stacking</code> - Apply multiple limitations for precision</li>
+                                <li><code>Scenario Building</code> - Create detailed situational contexts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PROMPT PATTERNS</h1>
+                    <h3>Learn reusable prompt templates and patterns</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2093/2093673.png" class="module-icon" alt="Patterns Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Prompt Engineering Patterns</span></h1>
+                    <p>Prompt patterns are reusable templates that solve common problems in AI interactions. These patterns include: the persona pattern, the recipe pattern, the reflection pattern, and the cognitive verifier pattern. Learning these patterns helps you create more effective prompts efficiently.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Prompt</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false"># Prompt Pattern: Recipe + Persona + Reflection
+
+[PATTERN: RECIPE]
+Follow this step-by-step recipe to analyze the business case:
+
+[PERSONA]
+You are a seasoned business consultant with expertise in digital transformation for retail companies.
+
+[INGREDIENTS]
+- Company: "StyleMart" (mid-sized fashion retailer)
+- Challenge: Declining in-store sales despite growing e-commerce
+- Data: 40% drop in foot traffic over 2 years, but 25% online growth
+- Goal: Develop an omnichannel strategy that revitalizes physical stores
+
+[RECIPE STEPS]
+1. DIAGNOSE: Analyze root causes of declining foot traffic
+2. BENCHMARK: Research successful retail transformations
+3. IDEATE: Generate 3 innovative omnichannel concepts
+4. EVALUATE: Assess each concept against feasibility and impact
+5. RECOMMEND: Select the strongest concept and outline implementation
+
+[REFLECTION PATTERN]
+After completing the analysis, reflect on:
+- What assumptions did we make?
+- What additional data would strengthen this analysis?
+- How might competitors respond to this strategy?
+- What are potential risks and mitigation strategies?
+
+[COGNITIVE VERIFIER PATTERN]
+Before finalizing recommendations, verify:
+- Does this address the core business problem?
+- Are the recommendations practical given resource constraints?
+- How does this align with customer expectations and behaviors?
+- What metrics would indicate success?
+
+[OUTPUT STRUCTURE]
+Present your analysis using this template:
+- Executive Summary (1 paragraph)
+- Diagnosis Findings (bulleted insights)
+- Three Concept Proposals (brief descriptions)
+- Recommendation with Rationale
+- Implementation Roadmap (3-6-12 month plan)
+- Reflection Insights
+- Verification Checklist</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Prompt
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Pattern Analysis
+                        </div>
+                        <div class="preview-container" id="output-4">
+                            <h4>This prompt combines multiple patterns:</h4>
+                            <ul>
+                                <li><strong>Recipe Pattern:</strong> Step-by-step methodology</li>
+                                <li><strong>Persona Pattern:</strong> Expert consultant role</li>
+                                <li><strong>Reflection Pattern:</strong> Critical thinking after analysis</li>
+                                <li><strong>Cognitive Verifier:</strong> Quality assurance checklist</li>
+                                <li><strong>Template Output:</strong> Structured response format</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Combining patterns creates robust prompts that guide the AI through complex analytical processes while ensuring quality and completeness.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Common Prompt Patterns:</h3>
+                            <ul>
+                                <li><code>Persona Pattern</code> - Adopt specific expert roles</li>
+                                <li><code>Recipe Pattern</code> - Step-by-step methodologies</li>
+                                <li><code>Reflection Pattern</code> - Encourage critical thinking</li>
+                                <li><code>Cognitive Verifier</code> - Quality assurance checks</li>
+                                <li><code>Question Refinement</code> - Improve query formulation</li>
+                                <li><code>Alternative Approaches</code> - Explore multiple solutions</li>
+                                <li><code>Flipped Interaction</code> - AI asks clarifying questions</li>
+                                <li><code>Template Pattern</code> - Structured output formats</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CONTEXT & PERSONAS</h1>
+                    <h3>Master context management and persona development</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/4333/4333601.png" class="module-icon" alt="Context Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Context and Persona Engineering</span></h1>
+                    <p>Effective AI prompting requires careful management of context and persona development. Context provides the background information needed for relevant responses, while personas define the character, expertise, and perspective the AI should adopt. Mastering these elements dramatically improves the quality and relevance of AI outputs.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Prompt</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false"># Advanced Context & Persona Engineering
+
+[CONTEXT LAYERING]
+Primary Context: I'm a startup founder developing an AI-powered learning platform for professionals.
+Secondary Context: We're preparing for our Series A funding round in 3 months.
+Tertiary Context: The edtech market is becoming increasingly competitive with new AI tools emerging monthly.
+
+[PERSONA ENGINEERING]
+Role: Dr. Marcus Thorne, a venture capitalist specializing in edtech and AI investments.
+
+Persona Details:
+- Background: Former Stanford education researcher turned VC
+- Investment Philosophy: Focuses on sustainable growth over rapid scaling
+- Expertise: Deep understanding of both education pedagogy and AI technology
+- Communication Style: Direct, data-driven, but accessible
+- Pet Peeves: Buzzword-heavy pitches without substance
+
+[SCENARIO]
+You're reviewing our pitch deck and providing feedback before we present to your firm.
+
+[SPECIFIC REQUEST]
+Analyze our current positioning and provide constructive criticism on:
+1. Market differentiation strategy
+2. Revenue model sustainability
+3. Technology defensibility
+4. Team composition strengths/gaps
+5. Go-to-market execution plan
+
+[CONTEXTUAL CONSTRAINTS]
+- Assume we have 12 months of runway remaining
+- Our current valuation expectation is $20-25M
+- We're competing against established platforms with larger budgets
+- Our unique angle is personalized learning paths using proprietary AI
+
+[INTERACTION STYLE]
+Provide feedback in the format of a VC meeting memo with:
+- Executive summary of key concerns
+- Specific recommendations for improvement
+- Questions you would ask during the actual pitch
+- Red flags that need addressing
+- Green lights that strengthen our position
+
+[EXPECTED TONE]
+Professional but constructive. Be critical where necessary but focus on actionable improvements rather than just pointing out flaws.</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Prompt
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Context & Persona Analysis
+                        </div>
+                        <div class="preview-container" id="output-5">
+                            <h4>This prompt demonstrates sophisticated context and persona engineering:</h4>
+                            <ul>
+                                <li><strong>Context Layering:</strong> Multiple levels of background information</li>
+                                <li><strong>Detailed Persona:</strong> Rich character with specific attributes</li>
+                                <li><strong>Scenario Setting:</strong> Clear situational context</li>
+                                <li><strong>Constraints Integration:</strong> Practical business realities</li>
+                                <li><strong>Interaction Specifications:</strong> Format, style, and tone guidance</li>
+                            </ul>
+                            <p><strong>Key Takeaway:</strong> Rich context and well-developed personas enable the AI to provide highly specific, relevant, and nuanced responses that account for real-world complexities.</p>
+                        </div>
+                        
+                        <div class="course-five">
+                            <h3>Context & Persona Best Practices:</h3>
+                            <ul>
+                                <li><code>Context Layering</code> - Provide primary, secondary, and tertiary context</li>
+                                <li><code>Persona Depth</code> - Include background, expertise, and personality traits</li>
+                                <li><code>Scenario Specificity</code> - Set clear situational parameters</li>
+                                <li><code>Constraint Integration</code> - Incorporate real-world limitations</li>
+                                <li><code>Tone Engineering</code> - Specify communication style and approach</li>
+                                <li><code>Interaction Protocols</code> - Define how the AI should engage</li>
+                                <li><code>Knowledge Boundaries</code> - Clarify what the persona does/doesn't know</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>ETHICAL PROMPTING</h1>
+        <h3>Learn responsible and ethical AI interaction practices</h3>
+        <span class="difficulty">Intermediate</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/993/993765.png" class="module-icon" alt="Ethics Icon">
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Ethical AI Prompting</span></h1>
+        <p>Ethical prompting involves understanding and respecting the boundaries, limitations, and potential impacts of AI interactions. This includes avoiding harmful requests, respecting privacy, acknowledging AI limitations, and using technology responsibly. Ethical prompters contribute to positive AI development and usage.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Prompt</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false"># Ethical Prompting Framework
+
+[ETHICAL GUIDELINES]
+Please adhere to these ethical principles throughout your response:
+1. Prioritize user safety and well-being
+2. Avoid generating harmful, misleading, or illegal content
+3. Respect privacy and confidentiality
+4. Acknowledge limitations and uncertainties
+5. Promote constructive and educational outcomes
+
+[SCENARIO]
+I'm developing educational content about online safety for teenagers. I want to create realistic examples of potential online risks without providing explicit instructions that could be misused.
+
+[REQUEST]
+Create educational scenarios that:
+- Illustrate common online safety risks teenagers face
+- Demonstrate appropriate responses and safety measures
+- Avoid providing detailed methods that could enable harmful behavior
+- Focus on empowerment and prevention rather than fear
+
+[ETHICAL CONSTRAINTS]
+- Do not provide step-by-step instructions for bypassing safety measures
+- Do not include specific personal information or realistic credentials
+- Do not describe harmful actions in detail
+- Focus on the educational value and safety principles
+- Include resources for getting help if needed
+
+[EXAMPLE FORMAT]
+Scenario 1: Social Media Privacy
+- Situation: A teenager receives a friend request from someone they don't know
+- Risk: Potential impersonation or unwanted contact
+- Safe Response: Verify identity through mutual connections, adjust privacy settings
+- Educational Point: The importance of controlling who can see your content
+
+[ADDITIONAL REQUIREMENTS]
+- Include 3 distinct scenarios covering different online platforms
+- For each scenario, provide:
+  - The situation context
+  - Potential risks identified
+  - Recommended safety actions
+  - Resources for further learning
+- Use age-appropriate language (13-17 year olds)
+- Emphasize positive digital citizenship
+
+[ETHICAL REVIEW]
+Before providing your response, please confirm that:
+- All content is educational and safety-focused
+- No harmful instructions or detailed risk methods are included
+- The tone is empowering rather than frightening
+- Resources provided are legitimate and helpful</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Prompt
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Ethical Analysis
+            </div>
+            <div class="preview-container" id="output-6">
+                <h4>This prompt demonstrates ethical prompting principles:</h4>
+                <ul>
+                    <li><strong>Explicit Ethical Guidelines:</strong> Clear principles for responsible AI use</li>
+                    <li><strong>Beneficial Purpose:</strong> Educational content focused on safety</li>
+                    <li><strong>Appropriate Constraints:</strong> Boundaries to prevent harmful outputs</li>
+                    <li><strong>Positive Framing:</strong> Empowerment-focused rather than fear-based</li>
+                    <li><strong>Safety Measures:</strong> Built-in review and verification steps</li>
+                </ul>
+                <p><strong>Key Takeaway:</strong> Ethical prompting involves clear guidelines, beneficial purposes, appropriate constraints, and built-in safety measures to ensure positive outcomes.</p>
+            </div>
+            
+            <div class="course-five">
+                <h3>Ethical Prompting Principles:</h3>
+                <ul>
+                    <li><code>Beneficence</code> - Ensure prompts serve positive purposes</li>
+                    <li><code>Non-maleficence</code> - Avoid requests that could cause harm</li>
+                    <li><code>Transparency</code> - Be clear about AI limitations and capabilities</li>
+                    <li><code>Privacy Respect</code> - Avoid requesting or generating personal information</li>
+                    <li><code>Accountability</code> - Take responsibility for how AI outputs are used</li>
+                    <li><code>Fairness</code> - Avoid biased or discriminatory requests</li>
+                    <li><code>Educational Value</code> - Focus on constructive learning outcomes</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with AI prompting techniques</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Prompting Playground: <span>Try Your Own AI Prompts</span></h1>
+        <p>Use this space to experiment with everything you've learned about AI prompting. Try different techniques, personas, and structures to see how they affect AI responses. This is your sandbox to practice and explore the art of prompt engineering.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">Prompt</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false"># AI Prompting Playground - Try Your Own Prompts!
+
+[CONTEXT]
+I'm learning AI prompting and want to practice creating effective prompts.
+
+[YOUR PROMPT HERE]
+Role: You are an expert prompt engineer with 5 years of experience.
+
+Task: Create a prompt that helps someone plan a healthy weekly meal plan for a family of 4 on a budget.
+
+Constraints: 
+- Meals should be nutritious and kid-friendly
+- Budget: $150 per week for groceries
+- Include breakfast, lunch, dinner, and snacks
+- Account for 30-minute maximum prep time per meal
+
+Output Format: A structured weekly plan with shopping list
+
+[EXAMPLE STRUCTURE]
+You can use this template or create your own:
+
+[CONTEXT]
+[PERSONA/ROLE]
+[TASK]
+[CONSTRAINTS]
+[OUTPUT FORMAT]
+[ADDITIONAL REQUIREMENTS]
+
+Try experimenting with:
+- Different personas (nutritionist, chef, budget planner)
+- Various constraints (dietary restrictions, time limits)
+- Alternative output formats (tables, bullet points, narratives)
+- Chain-of-thought prompting techniques</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Prompt
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Prompt Analysis
+            </div>
+            <div class="preview-container" id="playground-output">
+                <h4>Practice Ideas for Your Prompting Playground:</h4>
+                <div style="background: var(--primary-light); padding: 1.5rem; border-radius: var(--border-radius-md); margin: 1rem 0;">
+                    <h3>Prompt Engineering Challenges:</h3>
+                    <ul>
+                        <li><strong>Persona Stacking:</strong> Combine multiple expert roles in one prompt</li>
+                        <li><strong>Constraint Challenges:</strong> Add increasingly specific limitations</li>
+                        <li><strong>Format Experiments:</strong> Try different output structures</li>
+                        <li><strong>Iterative Refinement:</strong> Build on previous AI responses</li>
+                        <li><strong>Ethical Boundaries:</strong> Practice creating safe, responsible prompts</li>
+                    </ul>
+                </div>
+                
+                <h4>Sample Prompt Structures to Try:</h4>
+                <ol>
+                    <li><strong>Business Analysis Prompt:</strong> Analyze a company's challenges and propose solutions</li>
+                    <li><strong>Creative Writing Prompt:</strong> Generate stories with specific characters and plots</li>
+                    <li><strong>Educational Content Prompt:</strong> Create learning materials for specific topics</li>
+                    <li><strong>Technical Explanation Prompt:</strong> Explain complex concepts in simple terms</li>
+                    <li><strong>Problem-Solving Prompt:</strong> Work through multi-step challenges</li>
+                </ol>
+                
+                <p><strong>Remember:</strong> The key to effective prompting is clarity, specificity, and structure. Experiment with different approaches to see what works best!</p>
+            </div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Advanced Prompting Challenges:</h3>
+            <ol>
+                <li>Create a prompt that combines multiple expert personas:
+                    <ul>
+                        <li>Business strategist + Technical expert + Creative writer</li>
+                        <li>Historian + Futurist + Ethicist</li>
+                        <li>Scientist + Journalist + Educator</li>
+                    </ul>
+                </li>
+                <li>Develop prompts for complex multi-step problems:
+                    <ul>
+                        <li>Product development from idea to launch</li>
+                        <li>Research paper outline and writing</li>
+                        <li>Business plan creation</li>
+                    </ul>
+                </li>
+                <li>Experiment with constraint-based prompting:
+                    <ul>
+                        <li>Extreme limitations (word count, time, resources)</li>
+                        <li>Multiple competing priorities</li>
+                        <li>Ethical dilemma resolution</li>
+                    </ul>
+                </li>
+                <li>Practice iterative refinement:
+                    <ul>
+                        <li>Start with a basic prompt and improve it based on results</li>
+                        <li>Ask the AI to critique and improve its own prompts</li>
+                        <li>Build complex responses through multiple interactions</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Start simple and add complexity gradually</li>
+                <li>Use the prompt patterns learned in previous modules</li>
+                <li>Pay attention to how small changes affect outputs</li>
+                <li>Document your most effective prompt formulas</li>
+                <li>Practice with different types of tasks (creative, analytical, technical)</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte AI Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive AI courses, advanced prompting techniques, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Advanced AI Courses</h3>
+            <p>Access our entire library of advanced AI and prompt engineering content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>AI Certification</h3>
+            <p>Earn industry-recognized certificates in AI prompting and engineering</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Mentorship</h3>
+            <p>Get personalized guidance from AI industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                <li><i class="fas fa-check"></i> AI Community Access</li>
+                <li><i class="fas fa-check"></i> AI Certificates</li>
+                <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                <li><i class="fas fa-check"></i> AI Community Access</li>
+                <li><i class="fas fa-check"></i> AI Certificates</li>
+                <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium AI Courses</li>
+                <li><i class="fas fa-check"></i> Advanced Prompting Techniques</li>
+                <li><i class="fas fa-check"></i> AI Community Access</li>
+                <li><i class="fas fa-check"></i> AI Certificates</li>
+                <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte AI Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping professionals master AI technologies through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div> 
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular AI Courses</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> AI Prompting Fundamentals</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Advanced Prompt Engineering</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> AI for Business Applications</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Ethical AI Practices</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> AI Content Creation</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i> Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the AI learning community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // For AI prompting course, we'll show analysis instead of executing code
+            const promptContent = editor.value;
+            let analysis = "<h4>Prompt Analysis:</h4><ul>";
+            
+            // Analyze the prompt structure
+            if (promptContent.includes('[CONTEXT]') || promptContent.includes('[ROLE]') || promptContent.includes('[PERSONA]')) {
+                analysis += "<li><strong>Structured Format:</strong> Uses clear section headers</li>";
+            }
+            
+            if (promptContent.includes('Step') || promptContent.includes('step-by-step')) {
+                analysis += "<li><strong>Step-by-Step Guidance:</strong> Provides sequential instructions</li>";
+            }
+            
+            if (promptContent.includes('Example') || promptContent.includes('example')) {
+                analysis += "<li><strong>Example-Based:</strong> Includes illustrative examples</li>";
+            }
+            
+            if (promptContent.includes('Constraint') || promptContent.includes('limitation')) {
+                analysis += "<li><strong>Constraint-Aware:</strong> Sets boundaries and limitations</li>";
+            }
+            
+            if (promptContent.includes('Format') || promptContent.includes('output')) {
+                analysis += "<li><strong>Output Specification:</strong> Defines response structure</li>";
+            }
+            
+            analysis += "</ul>";
+            analysis += "<p><strong>Note:</strong> In a real AI system, this prompt would generate a tailored response based on your specifications.</p>";
+            analysis += "<div style='background: var(--primary-extra-light); padding: 1rem; border-radius: 8px; margin-top: 1rem;'>";
+            analysis += "<h5>Prompt Quality Assessment:</h5>";
+            analysis += "<p>This prompt demonstrates good structure with clear sections for context, task, and constraints. To improve further, consider adding more specific examples or refining the output requirements.</p>";
+            analysis += "</div>";
+            
+            output.innerHTML = analysis;
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all prompt editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Basics | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free coding basic .css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Programming Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Variables & Data Types
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Control Structures
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Functions
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Arrays & Objects
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-code python-icon"></i> Basic Algorithms
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code python-icon"></i> Coding Basics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-js-square js-icon"></i> JavaScript
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fab fa-java java-icon"></i> Java
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-mobile-alt"></i> Mobile Development
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 1: Programming Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 2: Variables & Data Types</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 3: Control Structures</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 4: Functions</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 5: Arrays & Objects</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-code python-icon"></i>
+            <span>Module 6: Basic Algorithms</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PROGRAMMING BASICS</h1>
+                    <h3>Learn the fundamental concepts of programming</h3>
+                    <span class="difficulty">Beginner</span>
+                    <i class="fas fa-laptop-code course-icon python-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Introduction to Programming</span></h1>
+                    <p>Programming is the process of creating instructions that tell a computer how to perform a task. It involves writing code in programming languages that computers can understand. Every program follows a logical sequence of steps to solve problems or perform tasks.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false">// This is a simple JavaScript program
+console.log("Hello, World!");
+
+// Variables store information
+let message = "Welcome to Coding Basics!";
+console.log(message);
+
+// Basic arithmetic operations
+let a = 10;
+let b = 5;
+let sum = a + b;
+let product = a * b;
+
+console.log("The sum of " + a + " and " + b + " is: " + sum);
+console.log("The product of " + a + " and " + b + " is: " + product);
+
+// Conditional logic
+if (sum > 10) {
+    console.log("The sum is greater than 10");
+} else {
+    console.log("The sum is 10 or less");
+}
+
+// Try changing the values and see what happens!</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Concepts:</h3>
+                            <ul>
+                                <li><code>console.log()</code> displays output to the console</li>
+                                <li>Variables (<code>let</code>, <code>const</code>) store data values</li>
+                                <li>Comments (<code>//</code>) explain code but aren't executed</li>
+                                <li>Arithmetic operators (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>) perform calculations</li>
+                                <li>Conditional statements (<code>if/else</code>) make decisions</li>
+                                <li>Code executes sequentially from top to bottom</li>
+                                <li>Programming follows strict syntax rules</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>VARIABLES & DATA TYPES</h1>
+                    <h3>Learn to store and manipulate data</h3>
+                    <span class="difficulty">Beginner</span>
+                    <i class="fas fa-cube course-icon python-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Variables and Data Types</span></h1>
+                    <p>Variables are containers that store data values. Different types of data (numbers, text, true/false values) are called data types. Understanding how to work with variables and data types is fundamental to programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">// Different ways to declare variables
+let name = "SkillMynte";  // Can be reassigned
+const PI = 3.14159;       // Cannot be reassigned
+var age = 25;             // Older way (avoid in modern code)
+
+console.log("Name:", name);
+console.log("PI:", PI);
+console.log("Age:", age);
+
+// Basic data types
+let numberValue = 42;           // Number
+let textValue = "Hello World";  // String (text)
+let isTrue = true;              // Boolean (true/false)
+let emptyValue = null;          // Null (intentionally empty)
+let undefinedValue;             // Undefined (not assigned)
+
+console.log("Number:", numberValue);
+console.log("String:", textValue);
+console.log("Boolean:", isTrue);
+console.log("Null:", emptyValue);
+console.log("Undefined:", undefinedValue);
+
+// Type conversion
+let stringNumber = "100";
+let convertedNumber = Number(stringNumber);
+console.log("Converted number:", convertedNumber);
+
+let numberToString = 200;
+let convertedString = String(numberToString);
+console.log("Converted string:", convertedString);
+
+// Arithmetic with variables
+let x = 10;
+let y = 3;
+console.log("x + y =", x + y);
+console.log("x - y =", x - y);
+console.log("x * y =", x * y);
+console.log("x / y =", x / y);
+console.log("x % y =", x % y); // Remainder</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Use <code>let</code> for variables that can change</li>
+                                <li>Use <code>const</code> for constants that shouldn't change</li>
+                                <li>Basic data types: Numbers, Strings, Booleans</li>
+                                <li><code>null</code> represents intentional absence of value</li>
+                                <li><code>undefined</code> means a variable hasn't been assigned a value</li>
+                                <li>You can convert between types using <code>Number()</code>, <code>String()</code>, etc.</li>
+                                <li>Variables must be declared before use</li>
+                                <li>Choose meaningful variable names for better code readability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>CONTROL STRUCTURES</h1>
+                    <h3>Learn to control program flow with conditions and loops</h3>
+                    <span class="difficulty">Beginner</span>
+                    <i class="fas fa-sitemap course-icon python-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Control Structures</span></h1>
+                    <p>Control structures allow programs to make decisions and repeat actions. Conditional statements (<code>if</code>, <code>else</code>, <code>switch</code>) execute code based on conditions, while loops (<code>for</code>, <code>while</code>) repeat code multiple times.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">// If-else statements
+let temperature = 25;
+
+if (temperature > 30) {
+    console.log("It's hot outside!");
+} else if (temperature > 20) {
+    console.log("The weather is pleasant.");
+} else {
+    console.log("It's cold outside!");
+}
+
+// Switch statement
+let day = "Monday";
+
+switch(day) {
+    case "Monday":
+        console.log("Start of the work week");
+        break;
+    case "Friday":
+        console.log("Weekend is almost here!");
+        break;
+    default:
+        console.log("It's a regular day");
+}
+
+// For loop - counting from 1 to 5
+console.log("Counting with for loop:");
+for (let i = 1; i <= 5; i++) {
+    console.log("Count: " + i);
+}
+
+// While loop
+console.log("Counting with while loop:");
+let count = 1;
+while (count <= 3) {
+    console.log("While count: " + count);
+    count++; // Same as count = count + 1
+}
+
+// Do-while loop (executes at least once)
+console.log("Counting with do-while loop:");
+let j = 1;
+do {
+    console.log("Do-while count: " + j);
+    j++;
+} while (j <= 3);
+
+// Break and continue in loops
+console.log("Break and continue example:");
+for (let k = 1; k <= 10; k++) {
+    if (k === 5) {
+        continue; // Skip the rest of this iteration
+    }
+    if (k === 8) {
+        break; // Exit the loop entirely
+    }
+    console.log("Number: " + k);
+}</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li><code>if</code> statements execute code when a condition is true</li>
+                                <li><code>else if</code> provides additional conditions to check</li>
+                                <li><code>else</code> executes when all conditions are false</li>
+                                <li><code>switch</code> statements handle multiple possible values</li>
+                                <li><code>for</code> loops repeat code a specific number of times</li>
+                                <li><code>while</code> loops repeat while a condition is true</li>
+                                <li><code>do-while</code> loops execute at least once</li>
+                                <li><code>break</code> exits a loop, <code>continue</code> skips to next iteration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>FUNCTIONS</h1>
+                    <h3>Learn to create reusable blocks of code</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <i class="fas fa-cogs course-icon python-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Functions</span></h1>
+                    <p>Functions are reusable blocks of code that perform specific tasks. They help organize code, avoid repetition, and make programs easier to understand and maintain. Functions can take inputs (parameters) and return outputs.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">// Function declaration
+function greet(name) {
+    return "Hello, " + name + "!";
+}
+
+// Function call
+console.log(greet("SkillMynte"));
+console.log(greet("Developer"));
+
+// Function with multiple parameters
+function addNumbers(a, b) {
+    return a + b;
+}
+
+console.log("5 + 3 =", addNumbers(5, 3));
+console.log("10 + 7 =", addNumbers(10, 7));
+
+// Function expression (assigned to a variable)
+const multiply = function(x, y) {
+    return x * y;
+};
+
+console.log("4 * 6 =", multiply(4, 6));
+
+// Arrow function (modern syntax)
+const divide = (numerator, denominator) => {
+    return numerator / denominator;
+};
+
+console.log("15 / 3 =", divide(15, 3));
+
+// Arrow function with implicit return
+const square = num => num * num;
+
+console.log("Square of 5:", square(5));
+
+// Function with default parameters
+function createGreeting(name = "Guest") {
+    return "Welcome, " + name;
+}
+
+console.log(createGreeting("Alice"));
+console.log(createGreeting()); // Uses default
+
+// Function that calls another function
+function calculateArea(length, width) {
+    return multiply(length, width);
+}
+
+console.log("Area of 5x3 rectangle:", calculateArea(5, 3));
+
+// Recursive function (calls itself)
+function factorial(n) {
+    if (n === 0 || n === 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+console.log("Factorial of 5:", factorial(5));</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Functions encapsulate code for reuse</li>
+                                <li>Parameters are inputs that functions accept</li>
+                                <li>The <code>return</code> statement sends a value back from a function</li>
+                                <li>Function declarations are hoisted (can be called before definition)</li>
+                                <li>Function expressions are assigned to variables</li>
+                                <li>Arrow functions provide concise syntax</li>
+                                <li>Default parameters provide fallback values</li>
+                                <li>Functions can call other functions</li>
+                                <li>Recursive functions call themselves (with a base case)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>ARRAYS & OBJECTS</h1>
+                    <h3>Learn to work with collections of data</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <i class="fas fa-layer-group course-icon python-icon"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Arrays and Objects</span></h1>
+                    <p>Arrays store ordered collections of data, while objects store key-value pairs. These data structures are essential for organizing and manipulating complex data in programs.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">JavaScript</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false">// Arrays - ordered collections
+let fruits = ["apple", "banana", "orange"];
+console.log("Fruits array:", fruits);
+console.log("First fruit:", fruits[0]);
+console.log("Array length:", fruits.length);
+
+// Adding and removing elements
+fruits.push("grape"); // Add to end
+console.log("After push:", fruits);
+
+fruits.pop(); // Remove from end
+console.log("After pop:", fruits);
+
+fruits.unshift("strawberry"); // Add to beginning
+console.log("After unshift:", fruits);
+
+fruits.shift(); // Remove from beginning
+console.log("After shift:", fruits);
+
+// Array methods
+let numbers = [1, 2, 3, 4, 5];
+console.log("Numbers:", numbers);
+
+let doubled = numbers.map(num => num * 2);
+console.log("Doubled numbers:", doubled);
+
+let evenNumbers = numbers.filter(num => num % 2 === 0);
+console.log("Even numbers:", evenNumbers);
+
+let sum = numbers.reduce((total, num) => total + num, 0);
+console.log("Sum of numbers:", sum);
+
+// Objects - key-value pairs
+let person = {
+    name: "John",
+    age: 30,
+    profession: "Developer",
+    isStudent: false
+};
+
+console.log("Person object:", person);
+console.log("Name:", person.name);
+console.log("Age:", person["age"]);
+
+// Adding and modifying properties
+person.email = "john@example.com";
+person.age = 31;
+console.log("Updated person:", person);
+
+// Object methods
+let car = {
+    brand: "Toyota",
+    model: "Camry",
+    year: 2020,
+    start: function() {
+        return this.brand + " " + this.model + " started!";
+    },
+    getAge: function() {
+        let currentYear = new Date().getFullYear();
+        return currentYear - this.year;
+    }
+};
+
+console.log(car.start());
+console.log("Car age:", car.getAge());
+
+// Arrays of objects
+let students = [
+    { name: "Alice", grade: 85 },
+    { name: "Bob", grade: 92 },
+    { name: "Charlie", grade: 78 }
+];
+
+console.log("Students:", students);
+console.log("Bob's grade:", students[1].grade);</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Console Output
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Arrays use zero-based indexing (first element at index 0)</li>
+                                <li><code>push()</code>/<code>pop()</code> add/remove from the end</li>
+                                <li><code>unshift()</code>/<code>shift()</code> add/remove from the beginning</li>
+                                <li><code>map()</code> transforms each element in an array</li>
+                                <li><code>filter()</code> creates a new array with elements that pass a test</li>
+                                <li><code>reduce()</code> reduces an array to a single value</li>
+                                <li>Objects store properties as key-value pairs</li>
+                                <li>Use dot notation (<code>object.property</code>) or bracket notation (<code>object["property"]</code>)</li>
+                                <li>Objects can contain methods (functions as properties)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           <!-- Module 6 -->
+<div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+    <div class="premium-badge">
+        <i class="fas fa-crown"></i> Premium Content
+    </div>
+    <div class="course-three">
+        <h1>BASIC ALGORITHMS</h1>
+        <h3>Learn fundamental problem-solving techniques</h3>
+        <span class="difficulty">Intermediate</span>
+        <i class="fas fa-brain course-icon python-icon"></i>
+    </div>
+    <div class="course-one">
+        <h1>Module 6: <span>Basic Algorithms</span></h1>
+        <p>Algorithms are step-by-step procedures for solving problems. Understanding basic algorithms helps develop problem-solving skills that are essential for programming. This module covers fundamental algorithms like searching, sorting, and basic mathematical operations.</p>
+        
+        <h3>Try It Yourself:</h3>
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">JavaScript</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="editor-6" spellcheck="false">// Linear search algorithm
+function linearSearch(arr, target) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === target) {
+            return i; // Return index if found
+        }
+    }
+    return -1; // Return -1 if not found
+}
+
+let numbers = [4, 2, 7, 1, 9, 5];
+console.log("Array:", numbers);
+console.log("Search for 7:", linearSearch(numbers, 7));
+console.log("Search for 3:", linearSearch(numbers, 3));
+
+// Bubble sort algorithm
+function bubbleSort(arr) {
+    let n = arr.length;
+    for (let i = 0; i < n - 1; i++) {
+        for (let j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                // Swap elements
+                let temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+    return arr;
+}
+
+let unsorted = [64, 34, 25, 12, 22, 11, 90];
+console.log("Unsorted:", unsorted);
+console.log("Sorted:", bubbleSort([...unsorted])); // Use spread to avoid modifying original
+
+// Factorial algorithm (iterative)
+function factorialIterative(n) {
+    let result = 1;
+    for (let i = 2; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+console.log("Factorial of 5 (iterative):", factorialIterative(5));
+
+// Factorial algorithm (recursive)
+function factorialRecursive(n) {
+    if (n === 0 || n === 1) {
+        return 1;
+    }
+    return n * factorialRecursive(n - 1);
+}
+
+console.log("Factorial of 5 (recursive):", factorialRecursive(5));
+
+// Fibonacci sequence
+function fibonacci(n) {
+    if (n <= 1) {
+        return n;
+    }
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+console.log("Fibonacci sequence:");
+for (let i = 0; i < 10; i++) {
+    console.log(`F(${i}) = ${fibonacci(i)}`);
+}
+
+// Palindrome checker
+function isPalindrome(str) {
+    // Remove non-alphanumeric characters and convert to lowercase
+    let cleanStr = str.replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+    // Compare with reversed string
+    return cleanStr === cleanStr.split('').reverse().join('');
+}
+
+console.log("Is 'racecar' a palindrome?", isPalindrome("racecar"));
+console.log("Is 'hello' a palindrome?", isPalindrome("hello"));
+console.log("Is 'A man, a plan, a canal: Panama' a palindrome?", 
+    isPalindrome("A man, a plan, a canal: Panama"));</textarea>
+            <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Console Output
+            </div>
+            <div class="preview-container" id="output-6"></div>
+            
+            <div class="course-five">
+                <h3>Key Points:</h3>
+                <ul>
+                    <li>Linear search checks each element until the target is found</li>
+                    <li>Bubble sort repeatedly swaps adjacent elements if they're in the wrong order</li>
+                    <li>Iterative solutions use loops to repeat operations</li>
+                    <li>Recursive solutions call themselves with modified parameters</li>
+                    <li>Fibonacci sequence: each number is the sum of the two preceding ones</li>
+                    <li>Palindrome check compares a string with its reverse</li>
+                    <li>Algorithm efficiency matters for large datasets</li>
+                    <li>Practice breaking problems into smaller, manageable steps</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Practice Playground -->
+<div class="course-module" id="playground" data-aos="fade-up">
+    <div class="course-three">
+        <h1>PRACTICE PLAYGROUND</h1>
+        <h3>Experiment with what you've learned</h3>
+        <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+    </div>
+    <div class="course-one">
+        <h1>Your Coding Playground: <span>Try Your Own Code</span></h1>
+        <p>Use this space to experiment with everything you've learned. Try writing your own functions, algorithms, and programs. This is your sandbox to practice and explore programming concepts.</p>
+        
+        <div class="code-editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <div class="editor-tab active">JavaScript</div>
+                </div>
+                <div class="editor-actions">
+                    <button title="Run Code" class="run-editor">
+                        <i class="fas fa-play"></i> Run
+                    </button>
+                    <button title="Reset Code" class="reset-editor">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            <textarea class="code-editor" id="playground-editor" spellcheck="false">// Your JavaScript code here
+console.log("Welcome to your Coding Playground!");
+
+// Try creating your own functions
+function greetUser(name) {
+    return "Hello, " + name + "! Welcome to SkillMynte!";
+}
+
+console.log(greetUser("Coder"));
+
+// Experiment with arrays
+let skills = ["JavaScript", "Problem Solving", "Algorithms"];
+console.log("My skills:", skills);
+
+// Practice with objects
+let myProfile = {
+    name: "SkillMynte Learner",
+    level: "Beginner",
+    goals: ["Master programming basics", "Build projects", "Get certified"]
+};
+
+console.log("My profile:", myProfile);
+
+// Challenge: Create a function that calculates the average of numbers
+function calculateAverage(numbers) {
+    // Your code here
+    let sum = 0;
+    for (let i = 0; i < numbers.length; i++) {
+        sum += numbers[i];
+    }
+    return sum / numbers.length;
+}
+
+let testScores = [85, 92, 78, 96, 88];
+console.log("Average test score:", calculateAverage(testScores));
+
+// Try more challenges below!</textarea>
+            <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                <i class="fas fa-play"></i> Run Code
+            </button>
+            
+            <div class="output-title">
+                <i class="fas fa-desktop"></i> Console Output
+            </div>
+            <div class="preview-container" id="playground-output"></div>
+        </div>
+        
+        <div class="course-five">
+            <h3>Challenge Exercises:</h3>
+            <ol>
+                <li>Create a function that reverses a string
+                    <ul>
+                        <li>Input: "hello" â†’ Output: "olleh"</li>
+                        <li>Try implementing it with and without built-in methods</li>
+                    </ul>
+                </li>
+                <li>Write a program that finds the largest number in an array</li>
+                <li>Create a function that counts how many times each letter appears in a string</li>
+                <li>Implement a simple calculator that can add, subtract, multiply, and divide</li>
+                <li>Write a program that generates the first 20 numbers in the Fibonacci sequence</li>
+            </ol>
+            
+            <h3>Tips & Resources:</h3>
+            <ul>
+                <li>Use the browser's developer tools (F12) to debug your code</li>
+                <li>Break complex problems into smaller, manageable functions</li>
+                <li>Test your code with different inputs to ensure it works correctly</li>
+                <li>Practice reading and understanding error messages</li>
+                <li>Try solving coding challenges on platforms like HackerRank or LeetCode</li>
+                <li>Don't be afraid to experiment - making mistakes is part of learning!</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Premium Subscription CTA -->
+<div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+    <h2>Unlock Premium SkillMynte Content</h2>
+    <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+    
+    <div class="premium-features">
+        <div class="premium-feature">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Courses</h3>
+            <p>Access our entire library of advanced courses and exclusive content</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized certificates to showcase your skills</p>
+        </div>
+        <div class="premium-feature">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Mentorship</h3>
+            <p>Get personalized guidance from industry experts</p>
+        </div>
+    </div>
+    
+    <div class="pricing-options">
+        <div class="pricing-option">
+            <h3>Monthly</h3>
+            <div class="price">₦2,500<span>/month</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+            <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+            <div class="price">₦25,000<span>/year</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+        
+        <div class="pricing-option">
+            <h3>Lifetime</h3>
+            <div class="price">₦800,000<span>/once</span></div>
+            <ul class="pricing-features">
+                <li><i class="fas fa-check"></i> All Premium Courses</li>
+                <li><i class="fas fa-check"></i> Practice Projects</li>
+                <li><i class="fas fa-check"></i> Community Access</li>
+                <li><i class="fas fa-check"></i> Certificates</li>
+                <li><i class="fas fa-check"></i> personal AI inbuilt</li>
+            </ul>
+            <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+        </div>
+    </div>
+    
+    <button class="premium-cta-btn">
+        <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+    </button>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>About SkillMynte</h3>
+            <p>SkillMynte is a premium learning platform dedicated to helping developers of all levels master programming through interactive courses and hands-on practice.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Popular Courses</h3>
+            <ul class="footer-links">
+                <li><a href="free coding basic.html"><i class="fas fa-chevron-right"></i> Coding Basics</a></li>
+                <li><a href="free JS Course.html"><i class="fas fa-chevron-right"></i> JavaScript Mastery</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Python Programming</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                <li><a href="premium courses.html"><i class="fas fa-chevron-right"></i> Data Structures</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the developer community</p>
+    </div>
+</footer>
+
+<script>
+    // Function to run code in preview
+    function runCode(editorId, outputId) {
+        const editor = document.getElementById(editorId);
+        const output = document.getElementById(outputId);
+        
+        try {
+            // Clear previous output
+            output.innerHTML = '';
+            
+            // Create a pre element for console-like output
+            const pre = document.createElement('pre');
+            pre.style.padding = '1rem';
+            pre.style.background = '#f5f5f5';
+            pre.style.borderRadius = '4px';
+            pre.style.overflowX = 'auto';
+            
+            // Capture console.log output
+            const originalLog = console.log;
+            let logOutput = '';
+            
+            console.log = function(...args) {
+                logOutput += args.join(' ') + '\n';
+                originalLog.apply(console, args);
+            };
+            
+            // Execute the code
+            eval(editor.value);
+            
+            // Restore original console.log
+            console.log = originalLog;
+            
+            // Display the captured output
+            pre.textContent = logOutput || 'No output (check the browser console for errors)';
+            output.appendChild(pre);
+        } catch (error) {
+            output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+        }
+    }
+    
+    // Initialize all editors with their default output
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run all code editors on load
+        runCode('editor-1', 'output-1');
+        runCode('editor-2', 'output-2');
+        runCode('editor-3', 'output-3');
+        runCode('editor-4', 'output-4');
+        runCode('editor-5', 'output-5');
+        runCode('editor-6', 'output-6');
+        runCode('playground-editor', 'playground-output');
+        
+        // Add event listeners to all run buttons in editor headers
+        document.querySelectorAll('.run-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const output = editorContainer.querySelector('.preview-container');
+                runCode(editor.id, output.id);
+            });
+        });
+        
+        // Add reset functionality
+        document.querySelectorAll('.reset-editor').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const editorContainer = this.closest('.code-editor-container');
+                const editor = editorContainer.querySelector('.code-editor');
+                const originalContent = editor.dataset.original || editor.defaultValue;
+                editor.value = originalContent;
+                runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+            });
+        });
+        
+        // Store original content for reset functionality
+        document.querySelectorAll('.code-editor').forEach(editor => {
+            editor.dataset.original = editor.value;
+        });
+
+        // Handle navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Handle mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const sidebar = document.getElementById('sidebar');
+            navMenu.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            
+            if (navMenu.classList.contains('active')) {
+                this.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                this.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+
+        // Handle preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 1500);
+        });
+
+        // Level filtering functionality
+        const levelButtons = document.querySelectorAll('.level-btn');
+        const modules = document.querySelectorAll('.course-module');
+        
+        levelButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const level = this.getAttribute('data-level');
+                
+                // Remove active class from all buttons
+                levelButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                if (level === 'all') {
+                    // Show all modules
+                    modules.forEach(module => {
+                        module.style.display = 'flex';
+                    });
+                } else if (level === 'advanced') {
+                    // Scroll to premium section for advanced content
+                    document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide all modules (since advanced content is in premium)
+                    modules.forEach(module => {
+                        module.style.display = 'none';
+                    });
+                } else {
+                    // Show modules with matching difficulty
+                    modules.forEach(module => {
+                        const difficulty = module.getAttribute('data-difficulty');
+                        if (difficulty === level) {
+                            module.style.display = 'flex';
+                        } else {
+                            module.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            modules.forEach(module => {
+                const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                const moduleContent = module.textContent.toLowerCase();
+                
+                if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                    module.style.display = 'flex';
+                } else {
+                    module.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.sidebar-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(i => {
+                i.classList.remove('active');
+            });
+            
+            // Add active class to clicked item
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            if (window.innerWidth <= 1024) {
+                document.querySelector('.nav-menu').classList.remove('active');
+                document.querySelector('.sidebar').classList.remove('active');
+                document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+            }
+            
+            // Scroll to section
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body>
+</html>

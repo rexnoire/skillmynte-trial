@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Fundamentals | SkillMynte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="sm_favicon_64 (1).png">
+    <link rel="stylesheet" href="free data science course .css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Interactive Course...</p>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-chart-bar"></i>
+                SKILLMYNTE
+            </a>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Practice</a>
+                <a href="#" class="nav-link">Projects</a>
+                
+                <div class="courses-dropdown">
+                    <button class="courses-btn">
+                        <i class="fas fa-book-open"></i> Jump to Module
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#module1" class="dropdown-item">
+                            <i class="fab fa-python python-icon"></i> Python Basics
+                        </a>
+                        <a href="#module2" class="dropdown-item">
+                            <i class="fas fa-table pandas-icon"></i> DataFrames & Series
+                        </a>
+                        <a href="#module3" class="dropdown-item">
+                            <i class="fas fa-chart-line matplotlib-icon"></i> Data Visualization
+                        </a>
+                        <a href="#module4" class="dropdown-item">
+                            <i class="fas fa-calculator numpy-icon"></i> NumPy Arrays
+                        </a>
+                        <a href="#module5" class="dropdown-item">
+                            <i class="fas fa-project-diagram ml-icon"></i> Machine Learning
+                        </a>
+                        <a href="#module6" class="dropdown-item">
+                            <i class="fas fa-chart-bar stats-icon"></i> Statistical Analysis
+                        </a>
+                        <a href="#playground" class="dropdown-item">
+                            <i class="fas fa-laptop-code"></i> Practice Playground
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Premium Course Navigation -->
+    <div class="course-navigation">
+        <div class="course-nav-container">
+            <div class="course-category">
+                <button class="category-btn">
+                    <i class="fas fa-layer-group"></i> Categories
+                </button>
+                <div class="category-dropdown">
+                    <a href="#" class="category-item">
+                        <i class="fab fa-python python-icon"></i> Python & Data Science
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-brain ml-icon"></i> Machine Learning
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-database data-icon"></i> Databases
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-chart-bar stats-icon"></i> Statistics
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-cloud"></i> Cloud Computing
+                    </a>
+                    <a href="#" class="category-item">
+                        <i class="fas fa-code"></i> Programming
+                    </a>
+                </div>
+            </div>
+            
+            <div class="course-levels">
+                <button class="level-btn active" data-level="all">All Levels</button>
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced" id="advanced-btn">Advanced</button>
+            </div>
+            
+            <div class="course-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search courses...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <a href="#module1" class="sidebar-item active completed">
+            <i class="fab fa-python python-icon"></i>
+            <span>Module 1: Python Basics</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module2" class="sidebar-item completed">
+            <i class="fas fa-table pandas-icon"></i>
+            <span>Module 2: DataFrames & Series</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module3" class="sidebar-item completed">
+            <i class="fas fa-chart-line matplotlib-icon"></i>
+            <span>Module 3: Data Visualization</span>
+            <span class="progress-indicator"><i class="fas fa-check"></i></span>
+        </a>
+        <a href="#module4" class="sidebar-item">
+            <i class="fas fa-calculator numpy-icon"></i>
+            <span>Module 4: NumPy Arrays</span>
+            <span class="progress-indicator">4</span>
+        </a>
+        <a href="#module5" class="sidebar-item">
+            <i class="fas fa-project-diagram ml-icon"></i>
+            <span>Module 5: Machine Learning</span>
+            <span class="progress-indicator">5</span>
+        </a>
+        <a href="#module6" class="sidebar-item">
+            <i class="fas fa-chart-bar stats-icon"></i>
+            <span>Module 6: Statistical Analysis</span>
+            <span class="progress-indicator">6</span>
+        </a>
+        <a href="#playground" class="sidebar-item">
+            <i class="fas fa-laptop-code"></i>
+            <span>Practice Playground</span>
+        </a>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <!-- Module 1 -->
+            <div class="course-module" id="module1" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>PYTHON BASICS</h1>
+                    <h3>Learn the fundamental concepts of Python programming</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="module-icon" alt="Python Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 1: <span>Python Fundamentals</span></h1>
+                    <p>Python is a versatile programming language widely used in data science for its simplicity and powerful libraries. In this module, you'll learn the basic syntax, data types, and control structures that form the foundation of Python programming.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-1" spellcheck="false"># Python Basics for Data Science
+print("Welcome to Data Science with Python!")
+
+# Variables and Data Types
+name = "Data Analyst"
+age = 28
+height = 5.9
+is_programmer = True
+
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Height: {height}")
+print(f"Is Programmer: {is_programmer}")
+
+# Lists - Ordered, mutable collection
+fruits = ["apple", "banana", "cherry", "date"]
+print(f"\nFruits: {fruits}")
+print(f"First fruit: {fruits[0]}")
+
+# Dictionaries - Key-value pairs
+person = {
+    "name": "Alice",
+    "age": 30,
+    "city": "Data City"
+}
+print(f"\nPerson: {person}")
+print(f"City: {person['city']}")
+
+# Control Structures
+print("\n--- Control Structures ---")
+for fruit in fruits:
+    print(f"I like {fruit}")
+
+# Conditional statements
+temperature = 25
+if temperature > 30:
+    print("It's hot outside!")
+elif temperature > 20:
+    print("Perfect weather for data analysis!")
+else:
+    print("It's cool outside!")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-1', 'output-1')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-1"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Python uses simple, readable syntax with indentation for code blocks</li>
+                                <li>Variables don't need explicit declaration - Python infers the type</li>
+                                <li>Common data types include integers, floats, strings, booleans, lists, and dictionaries</li>
+                                <li>Lists are ordered, mutable collections that can hold different data types</li>
+                                <li>Dictionaries store data as key-value pairs for efficient lookup</li>
+                                <li>Control structures (if/else, for loops) help manage program flow</li>
+                                <li>f-strings provide a convenient way to format strings with variables</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 2 -->
+            <div class="course-module" id="module2" data-aos="fade-up" data-difficulty="beginner">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATAFRAMES & SERIES</h1>
+                    <h3>Learn to work with Pandas for data manipulation</h3>
+                    <span class="difficulty">Beginner</span>
+                    <img src="https://pandas.pydata.org/static/img/pandas_white.svg" class="module-icon" alt="Pandas Icon" style="background: #150458; padding: 10px; border-radius: 10px;">
+                </div>
+                <div class="course-one">
+                    <h1>Module 2: <span>Pandas DataFrames and Series</span></h1>
+                    <p>Pandas is the most popular Python library for data manipulation and analysis. It provides powerful data structures like DataFrames (2D tables) and Series (1D arrays) that make working with structured data intuitive and efficient.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-2" spellcheck="false">import pandas as pd
+
+# Creating a Series (1D array)
+print("--- Pandas Series ---")
+temperatures = pd.Series([22, 25, 19, 30, 27], 
+                         index=['Mon', 'Tue', 'Wed', 'Thu', 'Fri'])
+print(temperatures)
+print(f"Wednesday temperature: {temperatures['Wed']}Â°C")
+
+# Creating a DataFrame (2D table)
+print("\n--- Pandas DataFrame ---")
+data = {
+    'Name': ['Alice', 'Bob', 'Charlie', 'Diana'],
+    'Age': [25, 30, 35, 28],
+    'City': ['New York', 'London', 'Tokyo', 'Paris'],
+    'Salary': [50000, 60000, 70000, 55000]
+}
+
+df = pd.DataFrame(data)
+print("Original DataFrame:")
+print(df)
+
+# Basic DataFrame operations
+print(f"\nDataFrame shape: {df.shape}")
+print(f"Column names: {list(df.columns)}")
+print(f"\nFirst 2 rows:")
+print(df.head(2))
+
+# Filtering data
+print("\n--- Filtering Data ---")
+high_earners = df[df['Salary'] > 55000]
+print("People earning more than 55,000:")
+print(high_earners)
+
+# Adding a new column
+df['Bonus'] = df['Salary'] * 0.1
+print("\nDataFrame with Bonus column:")
+print(df)
+
+# Basic statistics
+print("\n--- Basic Statistics ---")
+print(f"Average salary: ${df['Salary'].mean():.2f}")
+print(f"Maximum age: {df['Age'].max()}")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-2', 'output-2')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-2"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Pandas Series are one-dimensional labeled arrays that can hold any data type</li>
+                                <li>DataFrames are two-dimensional labeled data structures with columns of potentially different types</li>
+                                <li>Use <code>pd.DataFrame()</code> to create DataFrames from dictionaries, lists, or other data sources</li>
+                                <li>The <code>head()</code> method displays the first few rows of a DataFrame</li>
+                                <li>You can filter DataFrames using boolean conditions</li>
+                                <li>New columns can be added by assigning values to a new column name</li>
+                                <li>Pandas provides many built-in methods for statistical analysis (<code>mean()</code>, <code>max()</code>, etc.)</li>
+                                <li>DataFrames automatically align data based on index labels</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 3 -->
+            <div class="course-module" id="module3" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>DATA VISUALIZATION</h1>
+                    <h3>Learn to create insightful charts and graphs</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://matplotlib.org/stable/_static/logo2_compressed.svg" class="module-icon" alt="Matplotlib Icon" style="background: white; padding: 10px;">
+                </div>
+                <div class="course-one">
+                    <h1>Module 3: <span>Data Visualization with Matplotlib</span></h1>
+                    <p>Data visualization is crucial for understanding patterns, trends, and relationships in data. Matplotlib is Python's primary plotting library that provides a flexible foundation for creating various types of charts and graphs.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-3" spellcheck="false">import matplotlib.pyplot as plt
+import numpy as np
+
+# Sample data
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+sales = [120, 150, 130, 170, 190, 200]
+expenses = [80, 90, 85, 100, 110, 120]
+
+# Create a figure with subplots
+fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(15, 4))
+
+# Line chart
+ax1.plot(months, sales, marker='o', linewidth=2, label='Sales')
+ax1.plot(months, expenses, marker='s', linewidth=2, label='Expenses')
+ax1.set_title('Sales vs Expenses')
+ax1.set_xlabel('Months')
+ax1.set_ylabel('Amount ($)')
+ax1.legend()
+ax1.grid(True, linestyle='--', alpha=0.7)
+
+# Bar chart
+categories = ['Product A', 'Product B', 'Product C']
+revenue = [45, 30, 25]
+ax2.bar(categories, revenue, color=['#04fc42', '#03c734', '#02a126'])
+ax2.set_title('Product Revenue')
+ax2.set_ylabel('Revenue (%)')
+
+# Pie chart
+ax3.pie(revenue, labels=categories, autopct='%1.1f%%', startangle=90)
+ax3.set_title('Revenue Distribution')
+
+plt.tight_layout()
+plt.show()
+
+# Additional visualization example
+print("\n--- Statistical Visualization ---")
+# Generate sample data
+np.random.seed(42)
+data1 = np.random.normal(50, 15, 100)
+data2 = np.random.normal(70, 10, 100)
+
+fig2, (ax4, ax5) = plt.subplots(1, 2, figsize=(12, 4))
+
+# Histogram
+ax4.hist(data1, bins=15, alpha=0.7, label='Dataset 1')
+ax4.hist(data2, bins=15, alpha=0.7, label='Dataset 2')
+ax4.set_title('Distribution Comparison')
+ax4.set_xlabel('Values')
+ax4.set_ylabel('Frequency')
+ax4.legend()
+
+# Box plot
+ax5.boxplot([data1, data2], labels=['Dataset 1', 'Dataset 2'])
+ax5.set_title('Box Plot Comparison')
+
+plt.tight_layout()
+plt.show()</textarea>
+                        <button class="run-btn" onclick="runCode('editor-3', 'output-3')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-3"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Matplotlib is the foundational plotting library for Python</li>
+                                <li>Use <code>plt.subplots()</code> to create multiple charts in one figure</li>
+                                <li>Line charts are ideal for showing trends over time</li>
+                                <li>Bar charts effectively compare categorical data</li>
+                                <li>Pie charts show proportional relationships between categories</li>
+                                <li>Histograms display the distribution of numerical data</li>
+                                <li>Box plots summarize data distribution through quartiles</li>
+                                <li>Always label your axes and provide clear titles for readability</li>
+                                <li>Use <code>plt.tight_layout()</code> to automatically adjust subplot parameters</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 4 -->
+            <div class="course-module" id="module4" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>NUMPY ARRAYS</h1>
+                    <h3>Learn numerical computing with NumPy</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://numpy.org/images/logo.svg" class="module-icon" alt="NumPy Icon" style="background: #4D77CF; padding: 10px; border-radius: 10px;">
+                </div>
+                <div class="course-one">
+                    <h1>Module 4: <span>Numerical Computing with NumPy</span></h1>
+                    <p>NumPy is the fundamental package for scientific computing in Python. It provides support for large, multi-dimensional arrays and matrices, along with a collection of mathematical functions to operate on these arrays efficiently.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-4" spellcheck="false">import numpy as np
+
+print("--- NumPy Array Basics ---")
+# Creating arrays
+arr1 = np.array([1, 2, 3, 4, 5])
+arr2 = np.array([[1, 2, 3], [4, 5, 6]])
+
+print(f"1D Array: {arr1}")
+print(f"2D Array:\n{arr2}")
+print(f"Shape of 2D array: {arr2.shape}")
+print(f"Data type: {arr2.dtype}")
+
+# Array creation functions
+print("\n--- Special Arrays ---")
+zeros_arr = np.zeros((3, 3))
+ones_arr = np.ones((2, 4))
+range_arr = np.arange(0, 10, 2)  # Start, stop, step
+random_arr = np.random.rand(3, 3)  # 3x3 random values
+
+print(f"Zeros array:\n{zeros_arr}")
+print(f"Ones array:\n{ones_arr}")
+print(f"Range array: {range_arr}")
+print(f"Random array:\n{random_arr}")
+
+# Array operations
+print("\n--- Array Operations ---")
+a = np.array([10, 20, 30, 40])
+b = np.array([2, 3, 4, 5])
+
+print(f"Array a: {a}")
+print(f"Array b: {b}")
+print(f"a + b = {a + b}")
+print(f"a * b = {a * b}")
+print(f"a / b = {a / b}")
+print(f"a ** 2 = {a ** 2}")
+
+# Statistical operations
+print("\n--- Statistical Operations ---")
+data = np.random.normal(50, 10, 100)  # Normal distribution
+
+print(f"Mean: {np.mean(data):.2f}")
+print(f"Median: {np.median(data):.2f}")
+print(f"Standard Deviation: {np.std(data):.2f}")
+print(f"Minimum: {np.min(data):.2f}")
+print(f"Maximum: {np.max(data):.2f}")
+
+# Array indexing and slicing
+print("\n--- Array Indexing and Slicing ---")
+matrix = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+print(f"Original matrix:\n{matrix}")
+print(f"Element at [1,2]: {matrix[1, 2]}")
+print(f"First row: {matrix[0, :]}")
+print(f"Second column: {matrix[:, 1]}")
+print(f"Submatrix (first 2 rows, last 2 columns):\n{matrix[:2, 1:]}")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-4', 'output-4')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-4"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>NumPy arrays are more efficient than Python lists for numerical operations</li>
+                                <li>Arrays can have multiple dimensions (1D, 2D, 3D, etc.)</li>
+                                <li>Use <code>np.array()</code> to create arrays from Python lists</li>
+                                <li><code>np.zeros()</code>, <code>np.ones()</code>, and <code>np.arange()</code> create arrays with specific patterns</li>
+                                <li>NumPy supports element-wise operations on arrays (no need for loops)</li>
+                                <li>Arrays have a <code>shape</code> attribute that describes their dimensions</li>
+                                <li>Indexing and slicing work similarly to Python lists but with multiple dimensions</li>
+                                <li>NumPy provides extensive mathematical and statistical functions</li>
+                                <li>NumPy arrays are the foundation for many other data science libraries</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 5 -->
+            <div class="course-module" id="module5" data-aos="fade-up" data-difficulty="advanced">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>MACHINE LEARNING</h1>
+                    <h3>Introduction to machine learning algorithms</h3>
+                    <span class="difficulty">Advanced</span>
+                    <img src="https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png" class="module-icon" alt="Machine Learning Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 5: <span>Machine Learning Fundamentals</span></h1>
+                    <p>Machine learning enables computers to learn from data without being explicitly programmed. This module introduces key concepts and algorithms using scikit-learn, Python's premier machine learning library.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-5" spellcheck="false"># Machine Learning Example with Scikit-learn
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_squared_error, r2_score
+import numpy as np
+import matplotlib.pyplot as plt
+
+print("--- Linear Regression Example ---")
+# Generate sample data
+np.random.seed(42)
+X = 2 * np.random.rand(100, 1)  # Feature
+y = 4 + 3 * X + np.random.randn(100, 1)  # Target with noise
+
+print(f"Feature shape: {X.shape}")
+print(f"Target shape: {y.shape}")
+
+# Split data into training and testing sets
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+print(f"Training set size: {X_train.shape[0]}")
+print(f"Testing set size: {X_test.shape[0]}")
+
+# Create and train the model
+model = LinearRegression()
+model.fit(X_train, y_train)
+
+# Make predictions
+y_pred = model.predict(X_test)
+
+# Evaluate the model
+mse = mean_squared_error(y_test, y_pred)
+r2 = r2_score(y_test, y_pred)
+
+print(f"Model Coefficients: {model.coef_[0][0]:.2f}")
+print(f"Model Intercept: {model.intercept_[0]:.2f}")
+print(f"Mean Squared Error: {mse:.2f}")
+print(f"R-squared Score: {r2:.2f}")
+
+# Visualization
+plt.figure(figsize=(10, 6))
+plt.scatter(X_test, y_test, color='blue', label='Actual data')
+plt.plot(X_test, y_pred, color='red', linewidth=2, label='Regression line')
+plt.xlabel('Feature (X)')
+plt.ylabel('Target (y)')
+plt.title('Linear Regression Results')
+plt.legend()
+plt.grid(True, linestyle='--', alpha=0.7)
+plt.show()
+
+# Classification Example
+print("\n--- Classification Example ---")
+from sklearn.datasets import make_classification
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, confusion_matrix
+
+# Generate classification data
+X_clf, y_clf = make_classification(n_samples=100, n_features=2, n_redundant=0, 
+                                   n_informative=2, n_clusters_per_class=1, 
+                                   random_state=42)
+
+# Split data
+X_train_clf, X_test_clf, y_train_clf, y_test_clf = train_test_split(
+    X_clf, y_clf, test_size=0.3, random_state=42)
+
+# Train classifier
+clf = LogisticRegression()
+clf.fit(X_train_clf, y_train_clf)
+
+# Predictions
+y_pred_clf = clf.predict(X_test_clf)
+accuracy = accuracy_score(y_test_clf, y_pred_clf)
+
+print(f"Classification Accuracy: {accuracy:.2f}")
+print("Confusion Matrix:")
+print(confusion_matrix(y_test_clf, y_pred_clf))</textarea>
+                        <button class="run-btn" onclick="runCode('editor-5', 'output-5')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-5"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Machine learning involves training algorithms to make predictions or decisions</li>
+                                <li>Scikit-learn provides consistent APIs for various ML algorithms</li>
+                                <li>Always split data into training and testing sets to evaluate model performance</li>
+                                <li>Linear regression predicts continuous values based on input features</li>
+                                <li>Logistic regression is used for classification problems (binary outcomes)</li>
+                                <li>Mean squared error measures the average squared difference between predicted and actual values</li>
+                                <li>R-squared score indicates how well the model explains the variance in the data</li>
+                                <li>Accuracy score measures classification performance</li>
+                                <li>Confusion matrix shows detailed classification results</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Module 6 -->
+            <div class="course-module" id="module6" data-aos="fade-up" data-difficulty="intermediate">
+                <div class="premium-badge">
+                    <i class="fas fa-crown"></i> Premium Content
+                </div>
+                <div class="course-three">
+                    <h1>STATISTICAL ANALYSIS</h1>
+                    <h3>Learn statistical methods for data analysis</h3>
+                    <span class="difficulty">Intermediate</span>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" class="module-icon" alt="Statistics Icon">
+                </div>
+                <div class="course-one">
+                    <h1>Module 6: <span>Statistical Analysis with Python</span></h1>
+                    <p>Statistical analysis is fundamental to data science, helping us understand data distributions, relationships, and make inferences. This module covers essential statistical concepts and their implementation in Python.</p>
+                    
+                    <h3>Try It Yourself:</h3>
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="editor-6" spellcheck="false">import numpy as np
+import scipy.stats as stats
+import matplotlib.pyplot as plt
+
+print("--- Descriptive Statistics ---")
+# Generate sample data
+np.random.seed(42)
+data = np.random.normal(100, 15, 1000)  # Normal distribution
+
+print(f"Sample size: {len(data)}")
+print(f"Mean: {np.mean(data):.2f}")
+print(f"Median: {np.median(data):.2f}")
+print(f"Standard Deviation: {np.std(data):.2f}")
+print(f"Variance: {np.var(data):.2f}")
+print(f"Range: {np.ptp(data):.2f}")  # Peak-to-peak (max-min)
+
+# Percentiles
+print(f"25th Percentile: {np.percentile(data, 25):.2f}")
+print(f"75th Percentile: {np.percentile(data, 75):.2f}")
+
+# Hypothesis Testing
+print("\n--- Hypothesis Testing ---")
+# Two sample t-test
+group1 = np.random.normal(100, 15, 50)
+group2 = np.random.normal(105, 15, 50)
+
+t_stat, p_value = stats.ttest_ind(group1, group2)
+print(f"T-statistic: {t_stat:.4f}")
+print(f"P-value: {p_value:.4f}")
+
+if p_value < 0.05:
+    print("Significant difference between groups (p < 0.05)")
+else:
+    print("No significant difference between groups (p >= 0.05)")
+
+# Correlation Analysis
+print("\n--- Correlation Analysis ---")
+x = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+y = np.array([2, 4, 5, 4, 5, 7, 8, 9, 10, 12])
+
+correlation = np.corrcoef(x, y)[0, 1]
+print(f"Correlation coefficient: {correlation:.4f}")
+
+# Probability Distributions
+print("\n--- Probability Distributions ---")
+# Normal distribution
+x_normal = np.linspace(-4, 4, 100)
+y_normal = stats.norm.pdf(x_normal)
+
+plt.figure(figsize=(12, 4))
+
+plt.subplot(1, 3, 1)
+plt.plot(x_normal, y_normal)
+plt.title('Normal Distribution')
+plt.xlabel('x')
+plt.ylabel('Probability Density')
+
+# Binomial distribution
+n, p = 10, 0.5
+x_binom = np.arange(0, n+1)
+y_binom = stats.binom.pmf(x_binom, n, p)
+
+plt.subplot(1, 3, 2)
+plt.bar(x_binom, y_binom)
+plt.title('Binomial Distribution (n=10, p=0.5)')
+plt.xlabel('Number of Successes')
+plt.ylabel('Probability')
+
+# Poisson distribution
+lambda_param = 3
+x_poisson = np.arange(0, 15)
+y_poisson = stats.poisson.pmf(x_poisson, lambda_param)
+
+plt.subplot(1, 3, 3)
+plt.bar(x_poisson, y_poisson)
+plt.title('Poisson Distribution (Î»=3)')
+plt.xlabel('Number of Events')
+plt.ylabel('Probability')
+
+plt.tight_layout()
+plt.show()
+
+# Confidence Intervals
+print("\n--- Confidence Intervals ---")
+sample_mean = np.mean(data)
+sample_std = np.std(data, ddof=1)  # Sample standard deviation
+n = len(data)
+
+# 95% confidence interval
+ci_low, ci_high = stats.norm.interval(0.95, loc=sample_mean, scale=sample_std/np.sqrt(n))
+print(f"95% Confidence Interval: ({ci_low:.2f}, {ci_high:.2f})")</textarea>
+                        <button class="run-btn" onclick="runCode('editor-6', 'output-6')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="output-6"></div>
+                        
+                        <div class="course-five">
+                            <h3>Key Points:</h3>
+                            <ul>
+                                <li>Descriptive statistics summarize and describe data characteristics</li>
+                                <li>Hypothesis testing helps determine if observed differences are statistically significant</li>
+                                <li>Correlation measures the relationship between two variables (-1 to 1)</li>
+                                <li>Probability distributions describe how values are distributed</li>
+                                <li>The normal distribution is fundamental in statistics (bell curve)</li>
+                                <li>Binomial distribution models binary outcomes (success/failure)</li>
+                                <li>Poisson distribution models rare event counts</li>
+                                <li>Confidence intervals estimate the range where a population parameter likely falls</li>
+                                <li>A p-value < 0.05 typically indicates statistical significance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Playground -->
+            <div class="course-module" id="playground" data-aos="fade-up">
+                <div class="course-three">
+                    <h1>PRACTICE PLAYGROUND</h1>
+                    <h3>Experiment with what you've learned</h3>
+                    <i class="fas fa-laptop-code course-icon" style="color: var(--primary);"></i>
+                </div>
+                <div class="course-one">
+                    <h1>Your Data Science Playground: <span>Try Your Own Code</span></h1>
+                    <p>Use this space to experiment with everything you've learned. Try combining different data science concepts and see the results in real-time! This is your sandbox to practice and explore.</p>
+                    
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <div class="editor-tabs">
+                                <div class="editor-tab active">Python</div>
+                            </div>
+                            <div class="editor-actions">
+                                <button title="Run Code" class="run-editor">
+                                    <i class="fas fa-play"></i> Run
+                                </button>
+                                <button title="Reset Code" class="reset-editor">
+                                    <i class="fas fa-redo"></i> Reset
+                                </button>
+                            </div>
+                        </div>
+                        <textarea class="code-editor" id="playground-editor" spellcheck="false"># Data Science Playground
+# Try your own code here!
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+print("Welcome to the Data Science Playground!")
+print("Try creating your own data science projects below.")
+
+# Example: Create a simple dataset
+data = {
+    'Month': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+    'Sales': [120, 150, 130, 170, 190, 200],
+    'Expenses': [80, 90, 85, 100, 110, 120]
+}
+
+df = pd.DataFrame(data)
+df['Profit'] = df['Sales'] - df['Expenses']
+
+print("\nSample Business Data:")
+print(df)
+
+# Basic analysis
+print(f"\nTotal Sales: ${df['Sales'].sum()}")
+print(f"Average Profit: ${df['Profit'].mean():.2f}")
+print(f"Best Month: {df.loc[df['Profit'].idxmax(), 'Month']}")
+
+# Simple visualization
+plt.figure(figsize=(10, 5))
+plt.plot(df['Month'], df['Sales'], marker='o', label='Sales')
+plt.plot(df['Month'], df['Expenses'], marker='s', label='Expenses')
+plt.plot(df['Month'], df['Profit'], marker='^', label='Profit')
+plt.title('Business Performance')
+plt.xlabel('Month')
+plt.ylabel('Amount ($)')
+plt.legend()
+plt.grid(True, linestyle='--', alpha=0.7)
+plt.show()
+
+print("\nNow try creating your own data science project!")
+print("Ideas:")
+print("- Analyze a dataset of your choice")
+print("- Build a predictive model")
+print("- Create custom visualizations")
+print("- Perform statistical analysis")</textarea>
+                        <button class="run-btn" onclick="runCode('playground-editor', 'playground-output')">
+                            <i class="fas fa-play"></i> Run Code
+                        </button>
+                        
+                        <div class="output-title">
+                            <i class="fas fa-desktop"></i> Live Preview
+                        </div>
+                        <div class="preview-container" id="playground-output"></div>
+                    </div>
+                    
+                    <div class="course-five">
+                        <h3>Challenge Exercises:</h3>
+                        <ol>
+                            <li>Create a dataset analyzing COVID-19 trends with:
+                                <ul>
+                                    <li>Daily cases and deaths</li>
+                                    <li>Moving averages</li>
+                                    <li>Growth rate calculations</li>
+                                </ul>
+                            </li>
+                            <li>Build a customer segmentation model using:
+                                <ul>
+                                    <li>K-means clustering</li>
+                                    <li>Principal Component Analysis (PCA)</li>
+                                    <li>Visualization of clusters</li>
+                                </ul>
+                            </li>
+                            <li>Analyze stock market data with:
+                                <ul>
+                                    <li>Price trends and volatility</li>
+                                    <li>Correlation between different stocks</li>
+                                    <li>Simple trading strategy backtesting</li>
+                                </ul>
+                            </li>
+                            <li>Create a sentiment analysis project:
+                                <ul>
+                                    <li>Text preprocessing</li>
+                                    <li>Feature extraction</li>
+                                    <li>Classification model training</li>
+                                </ul>
+                            </li>
+                            <li>Build a time series forecasting model:
+                                <ul>
+                                    <li>Data decomposition (trend, seasonality)</li>
+                                    <li>ARIMA modeling</li>
+                                    <li>Forecast evaluation</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        
+                        <h3>Tips & Resources:</h3>
+                        <ul>
+                            <li>Use pandas for data manipulation and cleaning</li>
+                            <li>Matplotlib and Seaborn for data visualization</li>
+                            <li>Scikit-learn for machine learning algorithms</li>
+                            <li>NumPy for numerical computations</li>
+                            <li>Always validate your models with test data</li>
+                            <li>Document your analysis process and findings</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Subscription CTA -->
+            <div class="premium-subscription" id="premium-subscription" data-aos="fade-up">
+                <h2>Unlock Premium SkillMynte Content</h2>
+                <p>Upgrade to SkillMynte Pro for exclusive courses, advanced projects, and personalized learning paths</p>
+                
+                <div class="premium-features">
+                    <div class="premium-feature">
+                        <i class="fas fa-gem"></i>
+                        <h3>Premium Courses</h3>
+                        <p>Access our entire library of advanced courses and exclusive content</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Certification</h3>
+                        <p>Earn industry-recognized certificates to showcase your skills</p>
+                    </div>
+                    <div class="premium-feature">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Mentorship</h3>
+                        <p>Get personalized guidance from industry experts</p>
+                    </div>
+                </div>
+                
+                <div class="pricing-options">
+                    <div class="pricing-option">
+                        <h3>Monthly</h3>
+                        <div class="price">₦2,500<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option" style="border-color: var(--gold); transform: scale(1.05);">
+                        <h3>Annual <span style="background: var(--gold); color: #000; padding: 0.2rem 0.5rem; border-radius: 20px; font-size: 0.8rem; margin-left: 0.5rem;">Best Value</span></h3>
+                        <div class="price">₦25,000<span>/year</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                    
+                    <div class="pricing-option">
+                        <h3>Lifetime</h3>
+                        <div class="price">₦800,000<span>/once</span></div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All Premium Courses</li>
+                            <li><i class="fas fa-check"></i> Practice Projects</li>
+                            <li><i class="fas fa-check"></i> Community Access</li>
+                            <li><i class="fas fa-check"></i> Certificates</li>
+                            <li><i class="fas fa-check"></i> Personal AI Assistant</li>
+                        </ul>
+                        <a href="premium courses.html"><button class="pricing-btn">Get Started</button></a>
+                    </div>
+                </div>
+                
+                <button class="premium-cta-btn">
+                    <i class="fas fa-rocket"></i> Upgrade to SkillMynte Pro
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SkillMynte</h3>
+                        <p>SkillMynte is a premium learning platform dedicated to helping data scientists of all levels master data analysis, machine learning, and statistical methods through interactive courses and hands-on practice.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61581069862024"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/SkillMynte_AI?t=CcoQtjWZGGOXqfTfrsufjQ&s=09"><i class="fab fa-twitter"></i></a>
+                            <a href="https://youtube.com/@skillmynte?si=LmX2MjSKU3N1Xa5S"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.instagram.com/skillmynte_ai?igsh=MTd1YWpjdXV1OHhrbA=="><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Practice</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Popular Courses</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Data Science Fundamentals</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Python for Data Analysis</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Machine Learning Mastery</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Statistical Methods</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Data Visualization</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-envelope"></i>Skillmynteofficial@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillMynte. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the data science community</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // Function to run code in preview
+        function runCode(editorId, outputId) {
+            const editor = document.getElementById(editorId);
+            const output = document.getElementById(outputId);
+            
+            try {
+                // For Python code, we'll simulate execution with a simple output
+                const code = editor.value;
+                
+                // Extract print statements and simulate execution
+                const printMatches = code.match(/print\(([^)]+)\)/g) || [];
+                let outputText = '';
+                
+                printMatches.forEach(printStmt => {
+                    // Extract content inside print()
+                    const content = printStmt.match(/print\((.*)\)/)[1];
+                    
+                    // Simple simulation of f-string evaluation
+                    let evaluatedContent = content;
+                    if (content.includes('f"')) {
+                        evaluatedContent = content.replace(/f"([^"]*)"/g, (match, p1) => {
+                            return p1.replace(/\{([^}]+)\}/g, (m, p2) => {
+                                // Simple variable substitution simulation
+                                if (p2.includes('mean') || p2.includes('max') || p2.includes('sum')) {
+                                    return '42.00'; // Placeholder for calculated values
+                                }
+                                return p2;
+                            });
+                        });
+                    }
+                    
+                    outputText += evaluatedContent.replace(/['"]/g, '') + '\n';
+                });
+                
+                // If no print statements, show a default message
+                if (outputText === '') {
+                    outputText = "Code executed successfully. Add print() statements to see output.";
+                }
+                
+                output.innerHTML = `<pre style="white-space: pre-wrap; font-family: 'Fira Code', monospace;">${outputText}</pre>`;
+            } catch (error) {
+                output.innerHTML = `<div style="color: red; padding: 1rem;">Error: ${error.message}</div>`;
+            }
+        }
+        
+        // Initialize all editors with their default output
+        document.addEventListener('DOMContentLoaded', function() {
+            // Run all code editors on load
+            runCode('editor-1', 'output-1');
+            runCode('editor-2', 'output-2');
+            runCode('editor-3', 'output-3');
+            runCode('editor-4', 'output-4');
+            runCode('editor-5', 'output-5');
+            runCode('editor-6', 'output-6');
+            runCode('playground-editor', 'playground-output');
+            
+            // Add event listeners to all run buttons in editor headers
+            document.querySelectorAll('.run-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const output = editorContainer.querySelector('.preview-container');
+                    runCode(editor.id, output.id);
+                });
+            });
+            
+            // Add reset functionality
+            document.querySelectorAll('.reset-editor').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const editorContainer = this.closest('.code-editor-container');
+                    const editor = editorContainer.querySelector('.code-editor');
+                    const originalContent = editor.dataset.original || editor.defaultValue;
+                    editor.value = originalContent;
+                    runCode(editor.id, editorContainer.querySelector('.preview-container').id);
+                });
+            });
+            
+            // Store original content for reset functionality
+            document.querySelectorAll('.code-editor').forEach(editor => {
+                editor.dataset.original = editor.value;
+            });
+
+            // Handle navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            // Handle mobile menu toggle
+            document.getElementById('menuToggle').addEventListener('click', function() {
+                const navMenu = document.querySelector('.nav-menu');
+                const sidebar = document.getElementById('sidebar');
+                navMenu.classList.toggle('active');
+                sidebar.classList.toggle('active');
+                
+                if (navMenu.classList.contains('active')) {
+                    this.innerHTML = '<i class="fas fa-times"></i>';
+                } else {
+                    this.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+
+            // Handle preloader
+            window.addEventListener('load', function() {
+                const preloader = document.getElementById('preloader');
+                setTimeout(function() {
+                    preloader.classList.add('fade-out');
+                }, 1500);
+            });
+
+            // Level filtering functionality
+            const levelButtons = document.querySelectorAll('.level-btn');
+            const modules = document.querySelectorAll('.course-module');
+            
+            levelButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const level = this.getAttribute('data-level');
+                    
+                    // Remove active class from all buttons
+                    levelButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    if (level === 'all') {
+                        // Show all modules
+                        modules.forEach(module => {
+                            module.style.display = 'flex';
+                        });
+                    } else if (level === 'advanced') {
+                        // Scroll to premium section for advanced content
+                        document.getElementById('premium-subscription').scrollIntoView({ behavior: 'smooth' });
+                        
+                        // Hide all modules (since advanced content is in premium)
+                        modules.forEach(module => {
+                            module.style.display = 'none';
+                        });
+                    } else {
+                        // Show modules with matching difficulty
+                        modules.forEach(module => {
+                            const difficulty = module.getAttribute('data-difficulty');
+                            if (difficulty === level) {
+                                module.style.display = 'flex';
+                            } else {
+                                module.style.display = 'none';
+                            }
+                        });
+                    }
+                });
+            });
+
+            // Search functionality
+            const searchInput = document.getElementById('search-input');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                modules.forEach(module => {
+                    const moduleTitle = module.querySelector('h1').textContent.toLowerCase();
+                    const moduleContent = module.textContent.toLowerCase();
+                    
+                    if (moduleTitle.includes(searchTerm) || moduleContent.includes(searchTerm)) {
+                        module.style.display = 'flex';
+                    } else {
+                        module.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Smooth scrolling for sidebar links
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all items
+                document.querySelectorAll('.sidebar-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                // Add active class to clicked item
+                this.classList.add('active');
+                
+                // Close mobile menu if open
+                if (window.innerWidth <= 1024) {
+                    document.querySelector('.nav-menu').classList.remove('active');
+                    document.querySelector('.sidebar').classList.remove('active');
+                    document.querySelector('.menu-toggle').innerHTML = '<i class="fas fa-bars"></i>';
+                }
+                
+                // Scroll to section
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
